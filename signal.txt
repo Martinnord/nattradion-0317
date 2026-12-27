@@ -1,4 +1,4 @@
-[2207] Det blir svårt att slå publikrekord när förstapriset är en regnrock i barnstorlek.
+[2208] Det blir svårt att slå publikrekord när förstapriset är en tom ram med ett fingeravtryck.
 
 Lokalderbyt
-92,2 MHz · +07 s · Ljus 0
+92,2 MHz · +08 s · Ljus 1
