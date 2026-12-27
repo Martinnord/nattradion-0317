@@ -1,4 +1,4 @@
-[7540] Piloten rapporterar att han delar luftrum med en genomskinlig bowlingkula.
+[7541] Piloten rapporterar att han delar luftrum med en bucklig trumpet.
 
 Flygledningen
-97,5 MHz · +40 s · Ljus 0
+97,5 MHz · +41 s · Ljus 1
