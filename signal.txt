@@ -1,4 +1,4 @@
-[9755] Flaskposten innehöll vägbeskrivningen till ett däck från en radiobil.
+[9756] Flaskposten innehöll vägbeskrivningen till en hel servis för en enda person.
 
 Brev från havet
-99,7 MHz · +55 s · Ljus 0
+99,7 MHz · +56 s · Ljus 0
