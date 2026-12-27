@@ -1,4 +1,4 @@
-[6460] Varje gång jag sluter ögonen ser jag en handskriven väderprognos.
+[6461] Varje gång jag sluter ögonen ser jag ett vykort från nästa torsdag.
 
 Sömnlösa själar
-96,4 MHz · +60 s · Ljus 0
+96,4 MHz · +61 s · Ljus 0
