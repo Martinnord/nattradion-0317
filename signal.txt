@@ -1,4 +1,4 @@
-[7432] Bil nio söker en passagerare som glömde en oanvänd parkeringsbot i baksätet.
+[7433] Bil nio söker en passagerare som glömde en skiva med bara extranummer i baksätet.
 
 Taxiväxeln
-97,4 MHz · +32 s · Ljus 1
+97,4 MHz · +33 s · Ljus 1
