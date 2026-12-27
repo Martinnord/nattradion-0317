@@ -1,4 +1,4 @@
-[9768] Flaskposten innehöll vägbeskrivningen till ett paket danska wienerbröd.
+[9769] Flaskposten innehöll vägbeskrivningen till en burk tystnad från biblioteket.
 
 Brev från havet
-99,7 MHz · +68 s · Ljus 0
+99,7 MHz · +69 s · Ljus 1
