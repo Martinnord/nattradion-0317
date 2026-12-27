@@ -1,4 +1,4 @@
-[3938] Om ni hör ett brak är det bara vinden som har fått tag i en skiva med bara extranummer.
+[3939] Om ni hör ett brak är det bara vinden som har fått tag i ett kvitto på fyra timmars sömn.
 
 Stormvarning
-93,9 MHz · +38 s · Ljus 0
+93,9 MHz · +39 s · Ljus 3
