@@ -1,4 +1,4 @@
-[0478] Konduktören vägrar stanna tåget en gång till för en fjärrkontroll till grannens hiss.
+[0479] Konduktören vägrar stanna tåget en gång till för en oöppnad burk måndagsregn.
 
 Spår 4
-90,4 MHz · +78 s · Ljus 0
+90,4 MHz · +79 s · Ljus 0
