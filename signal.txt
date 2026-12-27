@@ -1,4 +1,4 @@
-[7980] Lärlingen skulle hämta en hylsnyckel och kom tillbaka med ett körkort för en kundvagn.
+[7981] Lärlingen skulle hämta en hylsnyckel och kom tillbaka med ett fotografi av fotografen.
 
 Verkstadskaffe
-97,9 MHz · +80 s · Ljus 0
+97,9 MHz · +81 s · Ljus 0
