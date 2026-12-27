@@ -1,4 +1,4 @@
-[8637] I nästa modell hoppas vi kunna bygga in en skiva med bara extranummer.
+[8638] I nästa modell hoppas vi kunna bygga in ett kvitto på fyra timmars sömn.
 
 Teknikhörnan
-98,6 MHz · +37 s · Ljus 0
+98,6 MHz · +38 s · Ljus 0
