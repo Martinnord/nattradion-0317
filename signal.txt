@@ -1,4 +1,4 @@
-[2480] Hela klacken reste sig när lagkaptenen höll upp en handskriven väderprognos.
+[2481] Hela klacken reste sig när lagkaptenen höll upp ett vykort från nästa torsdag.
 
 Bortalaget
-92,4 MHz · +80 s · Ljus 1
+92,4 MHz · +81 s · Ljus 1
