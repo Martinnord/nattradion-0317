@@ -1,4 +1,4 @@
-[9710] Flaskposten innehöll vägbeskrivningen till ett frisörkvitto i en peruk.
+[9711] Flaskposten innehöll vägbeskrivningen till ett vykort utan framsida.
 
 Brev från havet
-99,7 MHz · +10 s · Ljus 0
+99,7 MHz · +11 s · Ljus 0
