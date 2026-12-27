@@ -1,4 +1,4 @@
-[8032] En fullvuxen grävling kan lätt släpa hem en handskriven väderprognos.
+[8033] En fullvuxen grävling kan lätt släpa hem ett vykort från nästa torsdag.
 
 Nattens fakta
-98,0 MHz · +32 s · Ljus 3
+98,0 MHz · +33 s · Ljus 3
