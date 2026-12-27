@@ -1,4 +1,4 @@
-[2435] Hela klacken reste sig när lagkaptenen höll upp en namnskylt där det står VIKARIE.
+[2436] Hela klacken reste sig när lagkaptenen höll upp en röd knapp med texten KANSKE.
 
 Bortalaget
-92,4 MHz · +35 s · Ljus 1
+92,4 MHz · +36 s · Ljus 1
