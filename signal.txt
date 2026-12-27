@@ -1,4 +1,4 @@
-[7435] Bil nio söker en passagerare som glömde en nummerlapp till en stängd kö i baksätet.
+[7436] Bil nio söker en passagerare som glömde en signaturmelodi på burk i baksätet.
 
 Taxiväxeln
-97,4 MHz · +35 s · Ljus 1
+97,4 MHz · +36 s · Ljus 1
