@@ -1,4 +1,4 @@
-[8382] Under vintern bygger den här arten helst sitt bo kring en väska full av hotelltvål.
+[8383] Under vintern bygger den här arten helst sitt bo kring en handskriven väderprognos.
 
 Naturmorgon
-98,3 MHz · +82 s · Ljus 1
+98,3 MHz · +83 s · Ljus 0
