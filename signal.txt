@@ -1,4 +1,4 @@
-[5229] Den hemliga bilagan består i sin helhet av en karta där alla vägar leder till Kirseberg.
+[5230] Den hemliga bilagan består i sin helhet av en ficklampa som lyser bakåt.
 
 Stadsarkivet
-95,2 MHz · +29 s · Ljus 0
+95,2 MHz · +30 s · Ljus 0
