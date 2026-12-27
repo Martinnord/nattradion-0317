@@ -1,4 +1,4 @@
-[9314] Jag ser dig i ett grönt rum med en regnrock i barnstorlek i famnen.
+[9315] Jag ser dig i ett grönt rum med en tom ram med ett fingeravtryck i famnen.
 
 Tredje ögat
-99,3 MHz · +14 s · Ljus 0
+99,3 MHz · +15 s · Ljus 1
