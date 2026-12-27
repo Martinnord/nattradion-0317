@@ -1,4 +1,4 @@
-[9747] Flaskposten innehöll vägbeskrivningen till en trasig klocka som går rätt på söndagar.
+[9748] Flaskposten innehöll vägbeskrivningen till en fjäder från en mekanisk tupp.
 
 Brev från havet
-99,7 MHz · +47 s · Ljus 0
+99,7 MHz · +48 s · Ljus 0
