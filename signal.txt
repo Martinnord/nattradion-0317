@@ -1,4 +1,4 @@
-[7025] Chauffören undrar om han får ta ut dubbel taxa för en avgjutning av ett handslag.
+[7026] Chauffören undrar om han får ta ut dubbel taxa för en dammsugare med eget postnummer.
 
 Nattbussen
-97,0 MHz · +25 s · Ljus 0
+97,0 MHz · +26 s · Ljus 0
