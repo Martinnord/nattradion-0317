@@ -1,4 +1,4 @@
-[8461] Det ryms faktiskt en regnrock i barnstorlek i ett helt vanligt badkar.
+[8462] Det ryms faktiskt en tom ram med ett fingeravtryck i ett helt vanligt badkar.
 
 Nattens experiment
-98,4 MHz · +61 s · Ljus 1
+98,4 MHz · +62 s · Ljus 0
