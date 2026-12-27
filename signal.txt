@@ -1,4 +1,4 @@
-[7871] Tullen vill veta hur man deklarerar en karta där alla vägar leder till Kirseberg på danska.
+[7872] Tullen vill veta hur man deklarerar en ficklampa som lyser bakåt på danska.
 
 Färjeradion
-97,8 MHz · +71 s · Ljus 1
+97,8 MHz · +72 s · Ljus 1
