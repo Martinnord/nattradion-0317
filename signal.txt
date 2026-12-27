@@ -1,4 +1,4 @@
-[8405] Det ryms faktiskt en nummerlapp till en stängd kö i ett helt vanligt badkar.
+[8406] Det ryms faktiskt en signaturmelodi på burk i ett helt vanligt badkar.
 
 Nattens experiment
-98,4 MHz · +05 s · Ljus 0
+98,4 MHz · +06 s · Ljus 0
