@@ -1,4 +1,4 @@
-[9721] Flaskposten innehöll vägbeskrivningen till en handskriven väderprognos.
+[9722] Flaskposten innehöll vägbeskrivningen till ett vykort från nästa torsdag.
 
 Brev från havet
-99,7 MHz · +21 s · Ljus 0
+99,7 MHz · +22 s · Ljus 0
