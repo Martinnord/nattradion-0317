@@ -1,4 +1,4 @@
-[7420] Bil nio söker en passagerare som glömde ett vykort utan framsida i baksätet.
+[7421] Bil nio söker en passagerare som glömde en termos med havsutsikt i baksätet.
 
 Taxiväxeln
-97,4 MHz · +20 s · Ljus 0
+97,4 MHz · +21 s · Ljus 0
