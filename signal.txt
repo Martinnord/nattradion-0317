@@ -1,4 +1,4 @@
-[9078] Att drömma om en helikopter av tändstickor betyder att du har glömt tvättiden.
+[9079] Att drömma om en slips med inbyggd kompass betyder att du har glömt tvättiden.
 
 Drömtydaren
-99,0 MHz · +78 s · Ljus 0
+99,0 MHz · +79 s · Ljus 1
