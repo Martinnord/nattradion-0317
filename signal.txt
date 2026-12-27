@@ -1,4 +1,4 @@
-[7940] Lärlingen skulle hämta en hylsnyckel och kom tillbaka med en cykelsadel med säkerhetsbälte.
+[7941] Lärlingen skulle hämta en hylsnyckel och kom tillbaka med en trasig klocka som går rätt på söndagar.
 
 Verkstadskaffe
-97,9 MHz · +40 s · Ljus 1
+97,9 MHz · +41 s · Ljus 1
