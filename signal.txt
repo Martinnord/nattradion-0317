@@ -1,4 +1,4 @@
-[3946] Om ni hör ett brak är det bara vinden som har fått tag i en tom chokladask med dubbla bottnar.
+[3947] Om ni hör ett brak är det bara vinden som har fått tag i en cykel med två ringklockor.
 
 Stormvarning
-93,9 MHz · +46 s · Ljus 0
+93,9 MHz · +47 s · Ljus 3
