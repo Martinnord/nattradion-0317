@@ -1,4 +1,4 @@
-[1716] Min sista kund betalade med en namnskylt där det står VIKARIE och bad om växel i småmynt.
+[1717] Min sista kund betalade med en röd knapp med texten KANSKE och bad om växel i småmynt.
 
 Nattöppet
-91,7 MHz · +16 s · Ljus 0
+91,7 MHz · +17 s · Ljus 0
