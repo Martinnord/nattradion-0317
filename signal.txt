@@ -1,4 +1,4 @@
-[8373] Under vintern bygger den här arten helst sitt bo kring ett vykort utan framsida.
+[8374] Under vintern bygger den här arten helst sitt bo kring en termos med havsutsikt.
 
 Naturmorgon
-98,3 MHz · +73 s · Ljus 0
+98,3 MHz · +74 s · Ljus 1
