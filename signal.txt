@@ -1,4 +1,4 @@
-[3172] Haglet över stan visade sig vid närmare granskning vara en karta där alla vägar leder till Kirseberg.
+[3173] Haglet över stan visade sig vid närmare granskning vara en ficklampa som lyser bakåt.
 
 Lokalt väder
-93,1 MHz · +72 s · Ljus 3
+93,1 MHz · +73 s · Ljus 3
