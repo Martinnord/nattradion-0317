@@ -1,4 +1,4 @@
-[9181] Varje natt vid midnatt ställer någon en tom ram med ett fingeravtryck utanför min dörr.
+[9182] Varje natt vid midnatt ställer någon en avgjutning av ett handslag utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +81 s · Ljus 1
+99,1 MHz · +82 s · Ljus 0
