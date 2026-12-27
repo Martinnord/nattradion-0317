@@ -1,4 +1,4 @@
-[7063] Chauffören undrar om han får ta ut dubbel taxa för ett vykort från nästa torsdag.
+[7064] Chauffören undrar om han får ta ut dubbel taxa för en oanvänd parkeringsbot.
 
 Nattbussen
-97,0 MHz · +63 s · Ljus 0
+97,0 MHz · +64 s · Ljus 0
