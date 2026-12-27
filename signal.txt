@@ -1,4 +1,4 @@
-[4315] Vi börjar med att skissa konturerna av en cykel med två ringklockor.
+[4316] Vi börjar med att skissa konturerna av ett armbandsur med fyra visare.
 
 Målarstunden
-94,3 MHz · +15 s · Ljus 3
+94,3 MHz · +16 s · Ljus 3
