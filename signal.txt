@@ -1,4 +1,4 @@
-[8285] Astronauterna har begärt tillstånd att ta med en mörkläggningsgardin med titthål i kapseln.
+[8286] Astronauterna har begärt tillstånd att ta med en gul telefonkatalog i kapseln.
 
 Rymdradion
-98,2 MHz · +85 s · Ljus 1
+98,2 MHz · +86 s · Ljus 0
