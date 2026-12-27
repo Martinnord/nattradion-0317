@@ -1,4 +1,4 @@
-[8603] I nästa modell hoppas vi kunna bygga in ett komplett luciatåg i miniatyr.
+[8604] I nästa modell hoppas vi kunna bygga in ett par självlysande raggsockor.
 
 Teknikhörnan
-98,6 MHz · +03 s · Ljus 0
+98,6 MHz · +04 s · Ljus 0
