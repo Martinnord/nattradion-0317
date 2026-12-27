@@ -1,4 +1,4 @@
-[5308] På blanketten ska man kryssa i om man har tillgång till en hel servis för en enda person.
+[5309] På blanketten ska man kryssa i om man har tillgång till ett par otvättade målvaktshandskar.
 
 Väntrummet
-95,3 MHz · +08 s · Ljus 0
+95,3 MHz · +09 s · Ljus 0
