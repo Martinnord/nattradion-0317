@@ -1,4 +1,4 @@
-[9060] Att drömma om en bandspelare med scenskräck betyder att du har glömt tvättiden.
+[9061] Att drömma om ett rörpostbrev adresserat till havet betyder att du har glömt tvättiden.
 
 Drömtydaren
-99,0 MHz · +60 s · Ljus 0
+99,0 MHz · +61 s · Ljus 1
