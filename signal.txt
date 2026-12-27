@@ -1,4 +1,4 @@
-[9732] Flaskposten innehöll vägbeskrivningen till en tom chokladask med dubbla bottnar.
+[9733] Flaskposten innehöll vägbeskrivningen till en cykel med två ringklockor.
 
 Brev från havet
-99,7 MHz · +32 s · Ljus 0
+99,7 MHz · +33 s · Ljus 0
