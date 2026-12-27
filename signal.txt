@@ -1,4 +1,4 @@
-[8868] Ingen har tidigare försökt simma över sundet med en handskriven väderprognos.
+[8869] Ingen har tidigare försökt simma över sundet med ett vykort från nästa torsdag.
 
 Världsrekord
-98,8 MHz · +68 s · Ljus 0
+98,8 MHz · +69 s · Ljus 2
