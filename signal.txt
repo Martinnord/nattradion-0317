@@ -1,4 +1,4 @@
-[8672] I nästa modell hoppas vi kunna bygga in en fjärrkontroll till grannens hiss.
+[8673] I nästa modell hoppas vi kunna bygga in en oöppnad burk måndagsregn.
 
 Teknikhörnan
-98,6 MHz · +72 s · Ljus 0
+98,6 MHz · +73 s · Ljus 1
