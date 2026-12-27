@@ -1,4 +1,4 @@
-[5232] Den hemliga bilagan består i sin helhet av en helikopter av tändstickor.
+[5233] Den hemliga bilagan består i sin helhet av en slips med inbyggd kompass.
 
 Stadsarkivet
-95,2 MHz · +32 s · Ljus 0
+95,2 MHz · +33 s · Ljus 0
