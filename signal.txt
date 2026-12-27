@@ -1,4 +1,4 @@
-[0325] Om någon saknar en oanvänd parkeringsbot så vet vi nu vilken hund som tog grejerna.
+[0326] Om någon saknar en skiva med bara extranummer så vet vi nu vilken hund som tog grejerna.
 
 Fyndjouren
-90,3 MHz · +25 s · Ljus 0
+90,3 MHz · +26 s · Ljus 0
