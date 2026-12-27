@@ -1,4 +1,4 @@
-[9776] Flaskposten innehöll vägbeskrivningen till en namnskylt där det står VIKARIE.
+[9777] Flaskposten innehöll vägbeskrivningen till en röd knapp med texten KANSKE.
 
 Brev från havet
-99,7 MHz · +76 s · Ljus 1
+99,7 MHz · +77 s · Ljus 0
