@@ -1,4 +1,4 @@
-[7400] Bil nio söker en passagerare som glömde ett par självlysande raggsockor i baksätet.
+[7401] Bil nio söker en passagerare som glömde en vas med vissna kvitton i baksätet.
 
 Taxiväxeln
-97,4 MHz · +00 s · Ljus 0
+97,4 MHz · +01 s · Ljus 0
