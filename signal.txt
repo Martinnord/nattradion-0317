@@ -1,4 +1,4 @@
-[1650] Betalar kontant för en signaturmelodi på burk om leverans kan ske före frukost.
+[1651] Betalar kontant för en dansk femkrona utan hål om leverans kan ske före frukost.
 
 Köp och sälj
-91,6 MHz · +50 s · Ljus 0
+91,6 MHz · +51 s · Ljus 0
