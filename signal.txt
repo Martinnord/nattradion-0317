@@ -1,4 +1,4 @@
-[7564] Piloten rapporterar att han delar luftrum med en trasig neonskylt där bara Ö lyser.
+[7565] Piloten rapporterar att han delar luftrum med en bit av en spiraltrappa.
 
 Flygledningen
-97,5 MHz · +64 s · Ljus 1
+97,5 MHz · +65 s · Ljus 1
