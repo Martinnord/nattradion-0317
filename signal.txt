@@ -1,4 +1,4 @@
-[1722] Min sista kund betalade med en regnrock i barnstorlek och bad om växel i småmynt.
+[1723] Min sista kund betalade med en tom ram med ett fingeravtryck och bad om växel i småmynt.
 
 Nattöppet
-91,7 MHz · +22 s · Ljus 2
+91,7 MHz · +23 s · Ljus 0
