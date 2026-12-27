@@ -1,4 +1,4 @@
-[8426] Det ryms faktiskt en trasig klocka som går rätt på söndagar i ett helt vanligt badkar.
+[8427] Det ryms faktiskt en fjäder från en mekanisk tupp i ett helt vanligt badkar.
 
 Nattens experiment
-98,4 MHz · +26 s · Ljus 1
+98,4 MHz · +27 s · Ljus 0
