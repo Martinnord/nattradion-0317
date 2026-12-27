@@ -1,4 +1,4 @@
-[1649] Betalar kontant för en nummerlapp till en stängd kö om leverans kan ske före frukost.
+[1650] Betalar kontant för en signaturmelodi på burk om leverans kan ske före frukost.
 
 Köp och sälj
-91,6 MHz · +49 s · Ljus 0
+91,6 MHz · +50 s · Ljus 0
