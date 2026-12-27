@@ -1,4 +1,4 @@
-[5579] I den föreslagna hyran ingår varmvatten och en välstruken karta över Köpenhamn.
+[5580] I den föreslagna hyran ingår varmvatten och en karta där alla vägar leder till Kirseberg.
 
 Bostadskön
-95,5 MHz · +79 s · Ljus 0
+95,5 MHz · +80 s · Ljus 1
