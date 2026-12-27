@@ -1,4 +1,4 @@
-[5341] På blanketten ska man kryssa i om man har tillgång till en kastrull med ljuddämpare.
+[5342] På blanketten ska man kryssa i om man har tillgång till ett komplett luciatåg i miniatyr.
 
 Väntrummet
-95,3 MHz · +41 s · Ljus 0
+95,3 MHz · +42 s · Ljus 0
