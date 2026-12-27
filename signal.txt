@@ -1,4 +1,4 @@
-[5306] På blanketten ska man kryssa i om man har tillgång till en metronom utan taktkänsla.
+[5307] På blanketten ska man kryssa i om man har tillgång till ett däck från en radiobil.
 
 Väntrummet
-95,3 MHz · +06 s · Ljus 0
+95,3 MHz · +07 s · Ljus 0
