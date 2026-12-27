@@ -1,4 +1,4 @@
-[8680] I nästa modell hoppas vi kunna bygga in ett kilo reservdelar till ett gökur.
+[8681] I nästa modell hoppas vi kunna bygga in ett paket danska wienerbröd.
 
 Teknikhörnan
-98,6 MHz · +80 s · Ljus 2
+98,6 MHz · +81 s · Ljus 0
