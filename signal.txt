@@ -1,4 +1,4 @@
-[5310] På blanketten ska man kryssa i om man har tillgång till ett pärlhalsband av socker.
+[5311] På blanketten ska man kryssa i om man har tillgång till en fjärrkontroll till grannens hiss.
 
 Väntrummet
-95,3 MHz · +10 s · Ljus 0
+95,3 MHz · +11 s · Ljus 0
