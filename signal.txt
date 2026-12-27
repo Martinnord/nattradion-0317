@@ -1,4 +1,4 @@
-[8425] Det ryms faktiskt en cykelsadel med säkerhetsbälte i ett helt vanligt badkar.
+[8426] Det ryms faktiskt en trasig klocka som går rätt på söndagar i ett helt vanligt badkar.
 
 Nattens experiment
-98,4 MHz · +25 s · Ljus 0
+98,4 MHz · +26 s · Ljus 1
