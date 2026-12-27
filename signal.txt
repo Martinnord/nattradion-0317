@@ -1,4 +1,4 @@
-[8292] Astronauterna har begärt tillstånd att ta med en trasig klocka som går rätt på söndagar i kapseln.
+[8293] Astronauterna har begärt tillstånd att ta med en fjäder från en mekanisk tupp i kapseln.
 
 Rymdradion
-98,2 MHz · +92 s · Ljus 0
+98,2 MHz · +93 s · Ljus 0
