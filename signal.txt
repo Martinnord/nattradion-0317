@@ -1,4 +1,4 @@
-[7501] Piloten rapporterar att han delar luftrum med ett förfalskat diplom i ärlighet.
+[7502] Piloten rapporterar att han delar luftrum med en namnskylt där det står VIKARIE.
 
 Flygledningen
-97,5 MHz · +01 s · Ljus 0
+97,5 MHz · +02 s · Ljus 3
