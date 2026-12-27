@@ -1,4 +1,4 @@
-[9700] Flaskposten innehöll vägbeskrivningen till ett piano som saknar alla svarta tangenter.
+[9701] Flaskposten innehöll vägbeskrivningen till ett oinspelat avsnitt av nyheterna.
 
 Brev från havet
-99,7 MHz · +00 s · Ljus 0
+99,7 MHz · +01 s · Ljus 0
