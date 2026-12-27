@@ -1,4 +1,4 @@
-[7439] Bil nio söker en passagerare som glömde en äggklocka som går på övertid i baksätet.
+[7440] Bil nio söker en passagerare som glömde en sälformad badmössa i baksätet.
 
 Taxiväxeln
-97,4 MHz · +39 s · Ljus 0
+97,4 MHz · +40 s · Ljus 0
