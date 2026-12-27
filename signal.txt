@@ -1,4 +1,4 @@
-[3540] Solen går snart upp bakom vad som ser ut som en karta där alla vägar leder till Kirseberg.
+[3541] Solen går snart upp bakom vad som ser ut som en ficklampa som lyser bakåt.
 
 Morgonrodnad
-93,5 MHz · +40 s · Ljus 0
+93,5 MHz · +41 s · Ljus 0
