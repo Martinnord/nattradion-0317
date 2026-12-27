@@ -1,4 +1,4 @@
-[7313] Kunden vill helst att vi monterar en handskriven väderprognos på pakethållaren.
+[7314] Kunden vill helst att vi monterar ett vykort från nästa torsdag på pakethållaren.
 
 Cykeljouren
-97,3 MHz · +13 s · Ljus 0
+97,3 MHz · +14 s · Ljus 0
