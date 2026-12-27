@@ -1,4 +1,4 @@
-[9739] Flaskposten innehöll vägbeskrivningen till en bit av en spiraltrappa.
+[9740] Flaskposten innehöll vägbeskrivningen till en mörkläggningsgardin med titthål.
 
 Brev från havet
-99,7 MHz · +39 s · Ljus 0
+99,7 MHz · +40 s · Ljus 1
