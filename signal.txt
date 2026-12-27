@@ -1,4 +1,4 @@
-[8682] I nästa modell hoppas vi kunna bygga in en burk tystnad från biblioteket.
+[8683] I nästa modell hoppas vi kunna bygga in ett vykort med utsikt över en vägg.
 
 Teknikhörnan
-98,6 MHz · +82 s · Ljus 0
+98,6 MHz · +83 s · Ljus 0
