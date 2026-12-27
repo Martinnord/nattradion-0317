@@ -1,4 +1,4 @@
-[2482] Hela klacken reste sig när lagkaptenen höll upp en oanvänd parkeringsbot.
+[2483] Hela klacken reste sig när lagkaptenen höll upp en skiva med bara extranummer.
 
 Bortalaget
-92,4 MHz · +82 s · Ljus 1
+92,4 MHz · +83 s · Ljus 1
