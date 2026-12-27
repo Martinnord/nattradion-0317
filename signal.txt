@@ -1,4 +1,4 @@
-[8600] I nästa modell hoppas vi kunna bygga in ett fotografi av fotografen.
+[8601] I nästa modell hoppas vi kunna bygga in ett provrör med kvällssol.
 
 Teknikhörnan
-98,6 MHz · +00 s · Ljus 1
+98,6 MHz · +01 s · Ljus 0
