@@ -1,4 +1,4 @@
-[3900] Om ni hör ett brak är det bara vinden som har fått tag i ett körkort för en kundvagn.
+[3901] Om ni hör ett brak är det bara vinden som har fått tag i ett fotografi av fotografen.
 
 Stormvarning
-93,9 MHz · +00 s · Ljus 0
+93,9 MHz · +01 s · Ljus 0
