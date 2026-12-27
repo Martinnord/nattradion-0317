@@ -1,4 +1,4 @@
-[4367] Vi börjar med att skissa konturerna av en dammsugare med eget postnummer.
+[4368] Vi börjar med att skissa konturerna av ett körkort för en kundvagn.
 
 Målarstunden
-94,3 MHz · +67 s · Ljus 3
+94,3 MHz · +68 s · Ljus 3
