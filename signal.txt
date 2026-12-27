@@ -1,4 +1,4 @@
-[7520] Piloten rapporterar att han delar luftrum med en karta där alla vägar leder till Kirseberg.
+[7521] Piloten rapporterar att han delar luftrum med en ficklampa som lyser bakåt.
 
 Flygledningen
-97,5 MHz · +20 s · Ljus 0
+97,5 MHz · +21 s · Ljus 0
