@@ -1,4 +1,4 @@
-[4321] Vi börjar med att skissa konturerna av en bit av en spiraltrappa.
+[4322] Vi börjar med att skissa konturerna av en mörkläggningsgardin med titthål.
 
 Målarstunden
-94,3 MHz · +21 s · Ljus 0
+94,3 MHz · +22 s · Ljus 0
