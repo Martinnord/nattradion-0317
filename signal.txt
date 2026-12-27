@@ -1,4 +1,4 @@
-[3656] Kaptenen bad om en bogserbåt och fick en välstruken karta över Köpenhamn.
+[3657] Kaptenen bad om en bogserbåt och fick en karta där alla vägar leder till Kirseberg.
 
 Hamnlotsen
-93,6 MHz · +56 s · Ljus 0
+93,6 MHz · +57 s · Ljus 0
