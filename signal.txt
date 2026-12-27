@@ -1,4 +1,4 @@
-[9108] Varje natt vid midnatt ställer någon ett frisörkvitto i en peruk utanför min dörr.
+[9109] Varje natt vid midnatt ställer någon ett vykort utan framsida utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +08 s · Ljus 0
+99,1 MHz · +09 s · Ljus 1
