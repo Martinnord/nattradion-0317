@@ -1,4 +1,4 @@
-[1767] Min sista kund betalade med en signaturmelodi på burk och bad om växel i småmynt.
+[1768] Min sista kund betalade med en dansk femkrona utan hål och bad om växel i småmynt.
 
 Nattöppet
-91,7 MHz · +67 s · Ljus 1
+91,7 MHz · +68 s · Ljus 3
