@@ -1,4 +1,4 @@
-[2491] Hela klacken reste sig när lagkaptenen höll upp en tom chokladask med dubbla bottnar.
+[2492] Hela klacken reste sig när lagkaptenen höll upp en cykel med två ringklockor.
 
 Bortalaget
-92,4 MHz · +91 s · Ljus 1
+92,4 MHz · +92 s · Ljus 1
