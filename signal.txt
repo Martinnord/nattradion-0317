@@ -1,4 +1,4 @@
-[8435] Det ryms faktiskt en hel servis för en enda person i ett helt vanligt badkar.
+[8436] Det ryms faktiskt ett par otvättade målvaktshandskar i ett helt vanligt badkar.
 
 Nattens experiment
-98,4 MHz · +35 s · Ljus 1
+98,4 MHz · +36 s · Ljus 0
