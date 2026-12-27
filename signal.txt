@@ -1,4 +1,4 @@
-[8383] Under vintern bygger den här arten helst sitt bo kring en handskriven väderprognos.
+[8384] Under vintern bygger den här arten helst sitt bo kring ett vykort från nästa torsdag.
 
 Naturmorgon
-98,3 MHz · +83 s · Ljus 0
+98,3 MHz · +84 s · Ljus 1
