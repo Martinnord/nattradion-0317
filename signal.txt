@@ -1,4 +1,4 @@
-[8668] I nästa modell hoppas vi kunna bygga in ett däck från en radiobil.
+[8669] I nästa modell hoppas vi kunna bygga in en hel servis för en enda person.
 
 Teknikhörnan
-98,6 MHz · +68 s · Ljus 0
+98,6 MHz · +69 s · Ljus 1
