@@ -1,4 +1,4 @@
-[5863] Sorteringsguiden saknar tyvärr ett kapitel om en nummerlapp till en stängd kö.
+[5864] Sorteringsguiden saknar tyvärr ett kapitel om en signaturmelodi på burk.
 
 Renhållningen
-95,8 MHz · +63 s · Ljus 1
+95,8 MHz · +64 s · Ljus 0
