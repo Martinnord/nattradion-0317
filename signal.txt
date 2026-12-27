@@ -1,4 +1,4 @@
-[0484] Konduktören vägrar stanna tåget en gång till för ett frikort till stadens alla tvättstugor.
+[0485] Konduktören vägrar stanna tåget en gång till för ett glas vatten från ett isberg.
 
 Spår 4
-90,4 MHz · +84 s · Ljus 0
+90,4 MHz · +85 s · Ljus 1
