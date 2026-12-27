@@ -1,4 +1,4 @@
-[9153] Varje natt vid midnatt ställer någon ett däck från en radiobil utanför min dörr.
+[9154] Varje natt vid midnatt ställer någon en hel servis för en enda person utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +53 s · Ljus 0
+99,1 MHz · +54 s · Ljus 1
