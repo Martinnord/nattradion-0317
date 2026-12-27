@@ -1,4 +1,4 @@
-[7552] Piloten rapporterar att han delar luftrum med en nummerlapp till en stängd kö.
+[7553] Piloten rapporterar att han delar luftrum med en signaturmelodi på burk.
 
 Flygledningen
-97,5 MHz · +52 s · Ljus 1
+97,5 MHz · +53 s · Ljus 1
