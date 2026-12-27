@@ -1,4 +1,4 @@
-[1489] Tre banker har redan godkänt ett piano som saknar alla svarta tangenter som säkerhet för lånet.
+[1490] Tre banker har redan godkänt ett oinspelat avsnitt av nyheterna som säkerhet för lånet.
 
 Affärsnytt
-91,4 MHz · +89 s · Ljus 0
+91,4 MHz · +90 s · Ljus 0
