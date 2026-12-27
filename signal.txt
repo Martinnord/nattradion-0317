@@ -1,4 +1,4 @@
-[9109] Varje natt vid midnatt ställer någon ett vykort utan framsida utanför min dörr.
+[9110] Varje natt vid midnatt ställer någon en termos med havsutsikt utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +09 s · Ljus 1
+99,1 MHz · +10 s · Ljus 0
