@@ -1,4 +1,4 @@
-[9459] Hissen öppnades på en okänd våning där två män vaktade ett frisörkvitto i en peruk.
+[9460] Hissen öppnades på en okänd våning där två män vaktade ett vykort utan framsida.
 
 Källarplanet
-99,4 MHz · +59 s · Ljus 0
+99,4 MHz · +60 s · Ljus 1
