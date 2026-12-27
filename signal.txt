@@ -1,4 +1,4 @@
-[7573] Piloten rapporterar att han delar luftrum med en trasig klocka som går rätt på söndagar.
+[7574] Piloten rapporterar att han delar luftrum med en fjäder från en mekanisk tupp.
 
 Flygledningen
-97,5 MHz · +73 s · Ljus 0
+97,5 MHz · +74 s · Ljus 1
