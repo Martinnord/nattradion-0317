@@ -1,4 +1,4 @@
-[7845] Tullen vill veta hur man deklarerar ett paket danska wienerbröd på danska.
+[7846] Tullen vill veta hur man deklarerar en burk tystnad från biblioteket på danska.
 
 Färjeradion
-97,8 MHz · +45 s · Ljus 1
+97,8 MHz · +46 s · Ljus 1
