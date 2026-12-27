@@ -1,4 +1,4 @@
-[7433] Bil nio söker en passagerare som glömde en skiva med bara extranummer i baksätet.
+[7434] Bil nio söker en passagerare som glömde ett kvitto på fyra timmars sömn i baksätet.
 
 Taxiväxeln
-97,4 MHz · +33 s · Ljus 1
+97,4 MHz · +34 s · Ljus 1
