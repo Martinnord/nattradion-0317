@@ -1,4 +1,4 @@
-[7547] Piloten rapporterar att han delar luftrum med en handskriven väderprognos.
+[7548] Piloten rapporterar att han delar luftrum med ett vykort från nästa torsdag.
 
 Flygledningen
-97,5 MHz · +47 s · Ljus 1
+97,5 MHz · +48 s · Ljus 1
