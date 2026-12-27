@@ -1,4 +1,4 @@
-[3980] Om ni hör ett brak är det bara vinden som har fått tag i ett glas vatten från ett isberg.
+[3981] Om ni hör ett brak är det bara vinden som har fått tag i ett kilo reservdelar till ett gökur.
 
 Stormvarning
-93,9 MHz · +80 s · Ljus 3
+93,9 MHz · +81 s · Ljus 3
