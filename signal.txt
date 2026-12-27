@@ -1,4 +1,4 @@
-[7549] Piloten rapporterar att han delar luftrum med en oanvänd parkeringsbot.
+[7550] Piloten rapporterar att han delar luftrum med en skiva med bara extranummer.
 
 Flygledningen
-97,5 MHz · +49 s · Ljus 1
+97,5 MHz · +50 s · Ljus 1
