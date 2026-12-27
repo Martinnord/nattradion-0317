@@ -1,4 +1,4 @@
-[8593] Enligt mina beräkningar kan vi hejda jordens rotation med en helikopter av tändstickor.
+[8594] Enligt mina beräkningar kan vi hejda jordens rotation med en slips med inbyggd kompass.
 
 Fråga professorn
-98,5 MHz · +93 s · Ljus 0
+98,5 MHz · +94 s · Ljus 0
