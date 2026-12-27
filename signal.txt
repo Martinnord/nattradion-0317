@@ -1,4 +1,4 @@
-[3820] På väderradarn har lågtrycket exakt samma form som en oanvänd parkeringsbot.
+[3821] På väderradarn har lågtrycket exakt samma form som en skiva med bara extranummer.
 
 Nattmolnet
-93,8 MHz · +20 s · Ljus 3
+93,8 MHz · +21 s · Ljus 0
