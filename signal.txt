@@ -1,4 +1,4 @@
-[3895] På väderradarn har lågtrycket exakt samma form som en slips med inbyggd kompass.
+[3896] På väderradarn har lågtrycket exakt samma form som ett kassabiträde i naturlig storlek av papp.
 
 Nattmolnet
-93,8 MHz · +95 s · Ljus 0
+93,8 MHz · +96 s · Ljus 3
