@@ -1,4 +1,4 @@
-[5384] På blanketten ska man kryssa i om man har tillgång till en tom chokladask med dubbla bottnar.
+[5385] På blanketten ska man kryssa i om man har tillgång till en cykel med två ringklockor.
 
 Väntrummet
-95,3 MHz · +84 s · Ljus 0
+95,3 MHz · +85 s · Ljus 0
