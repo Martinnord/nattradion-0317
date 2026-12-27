@@ -1,4 +1,4 @@
-[9724] Flaskposten innehöll vägbeskrivningen till en skiva med bara extranummer.
+[9725] Flaskposten innehöll vägbeskrivningen till ett kvitto på fyra timmars sömn.
 
 Brev från havet
-99,7 MHz · +24 s · Ljus 0
+99,7 MHz · +25 s · Ljus 1
