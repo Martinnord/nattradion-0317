@@ -1,4 +1,4 @@
-[8220] Astronauterna har begärt tillstånd att ta med ett förfalskat diplom i ärlighet i kapseln.
+[8221] Astronauterna har begärt tillstånd att ta med en namnskylt där det står VIKARIE i kapseln.
 
 Rymdradion
-98,2 MHz · +20 s · Ljus 0
+98,2 MHz · +21 s · Ljus 1
