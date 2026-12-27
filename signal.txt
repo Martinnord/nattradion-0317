@@ -1,4 +1,4 @@
-[1653] Betalar kontant för en äggklocka som går på övertid om leverans kan ske före frukost.
+[1654] Betalar kontant för en sälformad badmössa om leverans kan ske före frukost.
 
 Köp och sälj
-91,6 MHz · +53 s · Ljus 0
+91,6 MHz · +54 s · Ljus 0
