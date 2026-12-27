@@ -1,4 +1,4 @@
-[8395] Under vintern bygger den här arten helst sitt bo kring en cykel med två ringklockor.
+[8396] Under vintern bygger den här arten helst sitt bo kring ett armbandsur med fyra visare.
 
 Naturmorgon
-98,3 MHz · +95 s · Ljus 0
+98,3 MHz · +96 s · Ljus 1
