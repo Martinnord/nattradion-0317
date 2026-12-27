@@ -1,4 +1,4 @@
-[3936] Om ni hör ett brak är det bara vinden som har fått tag i ett vykort från nästa torsdag.
+[3937] Om ni hör ett brak är det bara vinden som har fått tag i en oanvänd parkeringsbot.
 
 Stormvarning
-93,9 MHz · +36 s · Ljus 3
+93,9 MHz · +37 s · Ljus 0
