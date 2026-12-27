@@ -1,4 +1,4 @@
-[3894] På väderradarn har lågtrycket exakt samma form som en helikopter av tändstickor.
+[3895] På väderradarn har lågtrycket exakt samma form som en slips med inbyggd kompass.
 
 Nattmolnet
-93,8 MHz · +94 s · Ljus 0
+93,8 MHz · +95 s · Ljus 0
