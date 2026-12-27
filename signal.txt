@@ -1,4 +1,4 @@
-[2210] Det blir svårt att slå publikrekord när förstapriset är en dammsugare med eget postnummer.
+[2211] Det blir svårt att slå publikrekord när förstapriset är ett körkort för en kundvagn.
 
 Lokalderbyt
-92,2 MHz · +10 s · Ljus 1
+92,2 MHz · +11 s · Ljus 2
