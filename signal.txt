@@ -1,4 +1,4 @@
-[1605] Betalar kontant för en regnrock i barnstorlek om leverans kan ske före frukost.
+[1606] Betalar kontant för en tom ram med ett fingeravtryck om leverans kan ske före frukost.
 
 Köp och sälj
-91,6 MHz · +05 s · Ljus 2
+91,6 MHz · +06 s · Ljus 2
