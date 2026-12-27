@@ -1,4 +1,4 @@
-[2102] Tränaren vägrar förklara varför han har en karta där alla vägar leder till Kirseberg i sitt skåp.
+[2103] Tränaren vägrar förklara varför han har en ficklampa som lyser bakåt i sitt skåp.
 
 Omklädningsrummet
-92,1 MHz · +02 s · Ljus 1
+92,1 MHz · +03 s · Ljus 1
