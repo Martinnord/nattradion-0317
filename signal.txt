@@ -1,4 +1,4 @@
-[7495] Bil nio söker en passagerare som glömde ett körkort för en kundvagn i baksätet.
+[7496] Bil nio söker en passagerare som glömde ett fotografi av fotografen i baksätet.
 
 Taxiväxeln
-97,4 MHz · +95 s · Ljus 0
+97,4 MHz · +96 s · Ljus 3
