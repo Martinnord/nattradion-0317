@@ -1,4 +1,4 @@
-[7427] Bil nio söker en passagerare som glömde en dykarklocka av papier-maché i baksätet.
+[7428] Bil nio söker en passagerare som glömde en nalle med dansk brytning i baksätet.
 
 Taxiväxeln
-97,4 MHz · +27 s · Ljus 1
+97,4 MHz · +28 s · Ljus 0
