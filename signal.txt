@@ -1,4 +1,4 @@
-[3905] Om ni hör ett brak är det bara vinden som har fått tag i ett par självlysande raggsockor.
+[3906] Om ni hör ett brak är det bara vinden som har fått tag i en vas med vissna kvitton.
 
 Stormvarning
-93,9 MHz · +05 s · Ljus 0
+93,9 MHz · +06 s · Ljus 0
