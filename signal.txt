@@ -1,4 +1,4 @@
-[8667] I nästa modell hoppas vi kunna bygga in en metronom utan taktkänsla.
+[8668] I nästa modell hoppas vi kunna bygga in ett däck från en radiobil.
 
 Teknikhörnan
-98,6 MHz · +67 s · Ljus 0
+98,6 MHz · +68 s · Ljus 0
