@@ -1,4 +1,4 @@
-[5377] På blanketten ska man kryssa i om man har tillgång till ett kvitto på fyra timmars sömn.
+[5378] På blanketten ska man kryssa i om man har tillgång till en nummerlapp till en stängd kö.
 
 Väntrummet
-95,3 MHz · +77 s · Ljus 0
+95,3 MHz · +78 s · Ljus 0
