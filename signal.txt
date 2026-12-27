@@ -1,4 +1,4 @@
-[4329] Vi börjar med att skissa konturerna av en trasig klocka som går rätt på söndagar.
+[4330] Vi börjar med att skissa konturerna av en fjäder från en mekanisk tupp.
 
 Målarstunden
-94,3 MHz · +29 s · Ljus 0
+94,3 MHz · +30 s · Ljus 0
