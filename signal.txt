@@ -1,4 +1,4 @@
-[9174] Varje natt vid midnatt ställer någon en namnskylt där det står VIKARIE utanför min dörr.
+[9175] Varje natt vid midnatt ställer någon en röd knapp med texten KANSKE utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +74 s · Ljus 1
+99,1 MHz · +75 s · Ljus 2
