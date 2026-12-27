@@ -1,4 +1,4 @@
-[5380] På blanketten ska man kryssa i om man har tillgång till en dansk femkrona utan hål.
+[5381] På blanketten ska man kryssa i om man har tillgång till en porträttmålning av en fiskpinne.
 
 Väntrummet
-95,3 MHz · +80 s · Ljus 0
+95,3 MHz · +81 s · Ljus 0
