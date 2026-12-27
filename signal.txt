@@ -1,4 +1,4 @@
-[2103] Tränaren vägrar förklara varför han har en ficklampa som lyser bakåt i sitt skåp.
+[2104] Tränaren vägrar förklara varför han har ett par armbågar i marsipan i sitt skåp.
 
 Omklädningsrummet
-92,1 MHz · +03 s · Ljus 1
+92,1 MHz · +04 s · Ljus 0
