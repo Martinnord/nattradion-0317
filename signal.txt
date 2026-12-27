@@ -1,4 +1,4 @@
-[8354] Under vintern bygger den här arten helst sitt bo kring en vas med vissna kvitton.
+[8355] Under vintern bygger den här arten helst sitt bo kring en välstruken karta över Köpenhamn.
 
 Naturmorgon
-98,3 MHz · +54 s · Ljus 0
+98,3 MHz · +55 s · Ljus 1
