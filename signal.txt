@@ -1,4 +1,4 @@
-[8662] I nästa modell hoppas vi kunna bygga in en ensam rullskridsko.
+[8663] I nästa modell hoppas vi kunna bygga in en pälsfodrad brandsläckare.
 
 Teknikhörnan
-98,6 MHz · +62 s · Ljus 0
+98,6 MHz · +63 s · Ljus 0
