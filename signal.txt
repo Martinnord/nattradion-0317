@@ -1,4 +1,4 @@
-[0388] Om någon saknar ett körkort för en kundvagn så vet vi nu vilken hund som tog grejerna.
+[0389] Om någon saknar ett fotografi av fotografen så vet vi nu vilken hund som tog grejerna.
 
 Fyndjouren
-90,3 MHz · +88 s · Ljus 0
+90,3 MHz · +89 s · Ljus 0
