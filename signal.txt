@@ -1,4 +1,10 @@
-[3424] Vi tar tacksamt emot tips om hur man bogserar en ficklampa som lyser bakåt.
+[3425] Ni trodde väggen var tjock. Jag kunde hela ert hemnummer utantill.
 
-Kustbevakningen
-93,4 MHz · +24 s · Ljus 0
+Sune · taxibil 12
+93,4 MHz · +25 s · Ljus 0
+
+Sune. Grannen med den röda taxin. Du hör hur hans löständer smäller när han skrattar.
+
+”Jag körde Lo till färjeläget den natten. Hon klev aldrig ombord. Hon gav mig en radio och bad mig vänta en halv minut på 94,6 MHz.”
+
+Tips → Frekvenserna börjar på 90,0. 94,6 är kanal 46. De sista två siffrorna är antalet sekunder.
