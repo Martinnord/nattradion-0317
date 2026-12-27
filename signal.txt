@@ -1,4 +1,4 @@
-[9127] Varje natt vid midnatt ställer någon en porträttmålning av en fiskpinne utanför min dörr.
+[9128] Varje natt vid midnatt ställer någon en äggklocka som går på övertid utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +27 s · Ljus 2
+99,1 MHz · +28 s · Ljus 2
