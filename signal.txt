@@ -1,4 +1,4 @@
-[7448] Bil nio söker en passagerare som glömde en bit av en spiraltrappa i baksätet.
+[7449] Bil nio söker en passagerare som glömde en mörkläggningsgardin med titthål i baksätet.
 
 Taxiväxeln
-97,4 MHz · +48 s · Ljus 1
+97,4 MHz · +49 s · Ljus 1
