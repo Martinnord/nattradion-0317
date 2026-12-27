@@ -1,4 +1,4 @@
-[5908] Inspektören hittade en metronom utan taktkänsla där p-skivan borde ha legat.
+[5909] Inspektören hittade ett däck från en radiobil där p-skivan borde ha legat.
 
 Parkeringstimmen
-95,9 MHz · +08 s · Ljus 2
+95,9 MHz · +09 s · Ljus 2
