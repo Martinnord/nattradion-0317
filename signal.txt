@@ -1,4 +1,4 @@
-[7438] Bil nio söker en passagerare som glömde en porträttmålning av en fiskpinne i baksätet.
+[7439] Bil nio söker en passagerare som glömde en äggklocka som går på övertid i baksätet.
 
 Taxiväxeln
-97,4 MHz · +38 s · Ljus 0
+97,4 MHz · +39 s · Ljus 0
