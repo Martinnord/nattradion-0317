@@ -1,4 +1,4 @@
-[3903] Om ni hör ett brak är det bara vinden som har fått tag i en kastrull med ljuddämpare.
+[3904] Om ni hör ett brak är det bara vinden som har fått tag i ett komplett luciatåg i miniatyr.
 
 Stormvarning
-93,9 MHz · +03 s · Ljus 3
+93,9 MHz · +04 s · Ljus 0
