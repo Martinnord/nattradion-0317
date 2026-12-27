@@ -1,4 +1,4 @@
-[0402] Konduktören vägrar stanna tåget en gång till för en tom ram med ett fingeravtryck.
+[0403] Konduktören vägrar stanna tåget en gång till för en avgjutning av ett handslag.
 
 Spår 4
-90,4 MHz · +02 s · Ljus 0
+90,4 MHz · +03 s · Ljus 0
