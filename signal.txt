@@ -1,4 +1,4 @@
-[2456] Hela klacken reste sig när lagkaptenen höll upp en helikopter av tändstickor.
+[2457] Hela klacken reste sig när lagkaptenen höll upp en slips med inbyggd kompass.
 
 Bortalaget
-92,4 MHz · +56 s · Ljus 1
+92,4 MHz · +57 s · Ljus 1
