@@ -1,4 +1,4 @@
-[9184] Varje natt vid midnatt ställer någon ett körkort för en kundvagn utanför min dörr.
+[9185] Varje natt vid midnatt ställer någon ett fotografi av fotografen utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +84 s · Ljus 0
+99,1 MHz · +85 s · Ljus 0
