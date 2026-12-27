@@ -1,4 +1,4 @@
-[8676] I nästa modell hoppas vi kunna bygga in en biljett till gårdagens matiné.
+[8677] I nästa modell hoppas vi kunna bygga in en bilradio som fångar tankar.
 
 Teknikhörnan
-98,6 MHz · +76 s · Ljus 2
+98,6 MHz · +77 s · Ljus 2
