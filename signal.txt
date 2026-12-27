@@ -1,4 +1,4 @@
-[8401] Det ryms faktiskt ett vykort från nästa torsdag i ett helt vanligt badkar.
+[8402] Det ryms faktiskt en oanvänd parkeringsbot i ett helt vanligt badkar.
 
 Nattens experiment
-98,4 MHz · +01 s · Ljus 1
+98,4 MHz · +02 s · Ljus 1
