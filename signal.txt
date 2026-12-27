@@ -1,4 +1,4 @@
-[8606] I nästa modell hoppas vi kunna bygga in en välstruken karta över Köpenhamn.
+[8607] I nästa modell hoppas vi kunna bygga in en karta där alla vägar leder till Kirseberg.
 
 Teknikhörnan
-98,6 MHz · +06 s · Ljus 0
+98,6 MHz · +07 s · Ljus 1
