@@ -1,4 +1,4 @@
-[2201] Det blir svårt att slå publikrekord när förstapriset är en namnskylt där det står VIKARIE.
+[2202] Det blir svårt att slå publikrekord när förstapriset är en röd knapp med texten KANSKE.
 
 Lokalderbyt
-92,2 MHz · +01 s · Ljus 1
+92,2 MHz · +02 s · Ljus 1
