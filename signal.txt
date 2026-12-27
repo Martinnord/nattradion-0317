@@ -1,4 +1,4 @@
-[5336] På blanketten ska man kryssa i om man har tillgång till en avgjutning av ett handslag.
+[5337] På blanketten ska man kryssa i om man har tillgång till en dammsugare med eget postnummer.
 
 Väntrummet
-95,3 MHz · +36 s · Ljus 0
+95,3 MHz · +37 s · Ljus 0
