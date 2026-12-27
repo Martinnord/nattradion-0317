@@ -1,4 +1,4 @@
-[8607] I nästa modell hoppas vi kunna bygga in en karta där alla vägar leder till Kirseberg.
+[8608] I nästa modell hoppas vi kunna bygga in en ficklampa som lyser bakåt.
 
 Teknikhörnan
-98,6 MHz · +07 s · Ljus 1
+98,6 MHz · +08 s · Ljus 1
