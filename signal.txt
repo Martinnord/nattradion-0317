@@ -1,4 +1,4 @@
-[7964] Lärlingen skulle hämta en hylsnyckel och kom tillbaka med ett vykort med utsikt över en vägg.
+[7965] Lärlingen skulle hämta en hylsnyckel och kom tillbaka med en påse omärkta husnycklar.
 
 Verkstadskaffe
-97,9 MHz · +64 s · Ljus 1
+97,9 MHz · +65 s · Ljus 1
