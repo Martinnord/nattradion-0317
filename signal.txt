@@ -1,4 +1,4 @@
-[7462] Bil nio söker en passagerare som glömde en flaska parfym som luktar buss i baksätet.
+[7463] Bil nio söker en passagerare som glömde en metronom utan taktkänsla i baksätet.
 
 Taxiväxeln
-97,4 MHz · +62 s · Ljus 0
+97,4 MHz · +63 s · Ljus 0
