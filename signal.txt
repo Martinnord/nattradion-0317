@@ -1,4 +1,4 @@
-[8635] I nästa modell hoppas vi kunna bygga in ett vykort från nästa torsdag.
+[8636] I nästa modell hoppas vi kunna bygga in en oanvänd parkeringsbot.
 
 Teknikhörnan
-98,6 MHz · +35 s · Ljus 0
+98,6 MHz · +36 s · Ljus 1
