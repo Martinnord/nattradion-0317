@@ -1,4 +1,4 @@
-[7512] Piloten rapporterar att han delar luftrum med ett körkort för en kundvagn.
+[7513] Piloten rapporterar att han delar luftrum med ett fotografi av fotografen.
 
 Flygledningen
-97,5 MHz · +12 s · Ljus 0
+97,5 MHz · +13 s · Ljus 0
