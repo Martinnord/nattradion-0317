@@ -1,4 +1,4 @@
-[8654] I nästa modell hoppas vi kunna bygga in en gul telefonkatalog.
+[8655] I nästa modell hoppas vi kunna bygga in en sänglampa från en sovvagn.
 
 Teknikhörnan
-98,6 MHz · +54 s · Ljus 0
+98,6 MHz · +55 s · Ljus 1
