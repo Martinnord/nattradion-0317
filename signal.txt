@@ -1,4 +1,4 @@
-[5359] På blanketten ska man kryssa i om man har tillgång till en ringmärkt badanka.
+[5360] På blanketten ska man kryssa i om man har tillgång till en förlovningsring från en tuggummiautomat.
 
 Väntrummet
-95,3 MHz · +59 s · Ljus 0
+95,3 MHz · +60 s · Ljus 0
