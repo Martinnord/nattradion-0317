@@ -1,4 +1,4 @@
-[3911] Om ni hör ett brak är det bara vinden som har fått tag i en helikopter av tändstickor.
+[3912] Om ni hör ett brak är det bara vinden som har fått tag i en slips med inbyggd kompass.
 
 Stormvarning
-93,9 MHz · +11 s · Ljus 3
+93,9 MHz · +12 s · Ljus 3
