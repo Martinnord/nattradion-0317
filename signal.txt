@@ -1,4 +1,4 @@
-[9131] Varje natt vid midnatt ställer någon en cykel med två ringklockor utanför min dörr.
+[9132] Varje natt vid midnatt ställer någon ett armbandsur med fyra visare utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +31 s · Ljus 2
+99,1 MHz · +32 s · Ljus 2
