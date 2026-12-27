@@ -1,4 +1,4 @@
-[8636] I nästa modell hoppas vi kunna bygga in en oanvänd parkeringsbot.
+[8637] I nästa modell hoppas vi kunna bygga in en skiva med bara extranummer.
 
 Teknikhörnan
-98,6 MHz · +36 s · Ljus 1
+98,6 MHz · +37 s · Ljus 0
