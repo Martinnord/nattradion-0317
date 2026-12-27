@@ -1,4 +1,4 @@
-[5860] Sorteringsguiden saknar tyvärr ett kapitel om en oanvänd parkeringsbot.
+[5861] Sorteringsguiden saknar tyvärr ett kapitel om en skiva med bara extranummer.
 
 Renhållningen
-95,8 MHz · +60 s · Ljus 1
+95,8 MHz · +61 s · Ljus 1
