@@ -1,4 +1,4 @@
-[0488] Konduktören vägrar stanna tåget en gång till för en burk tystnad från biblioteket.
+[0489] Konduktören vägrar stanna tåget en gång till för ett vykort med utsikt över en vägg.
 
 Spår 4
-90,4 MHz · +88 s · Ljus 0
+90,4 MHz · +89 s · Ljus 0
