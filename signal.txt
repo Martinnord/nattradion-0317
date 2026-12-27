@@ -1,4 +1,4 @@
-[8650] I nästa modell hoppas vi kunna bygga in en hemlig bilaga till tv-tablån.
+[8651] I nästa modell hoppas vi kunna bygga in en trasig neonskylt där bara Ö lyser.
 
 Teknikhörnan
-98,6 MHz · +50 s · Ljus 0
+98,6 MHz · +51 s · Ljus 1
