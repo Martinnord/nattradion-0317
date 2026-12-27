@@ -1,4 +1,4 @@
-[8050] En fullvuxen grävling kan lätt släpa hem en bit av en spiraltrappa.
+[8051] En fullvuxen grävling kan lätt släpa hem en mörkläggningsgardin med titthål.
 
 Nattens fakta
-98,0 MHz · +50 s · Ljus 3
+98,0 MHz · +51 s · Ljus 3
