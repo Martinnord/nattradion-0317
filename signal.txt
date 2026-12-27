@@ -1,4 +1,4 @@
-[5837] Sorteringsguiden saknar tyvärr ett kapitel om ett piano som saknar alla svarta tangenter.
+[5838] Sorteringsguiden saknar tyvärr ett kapitel om ett oinspelat avsnitt av nyheterna.
 
 Renhållningen
-95,8 MHz · +37 s · Ljus 1
+95,8 MHz · +38 s · Ljus 1
