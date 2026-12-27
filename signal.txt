@@ -1,4 +1,4 @@
-[2449] Hela klacken reste sig när lagkaptenen höll upp ett komplett luciatåg i miniatyr.
+[2450] Hela klacken reste sig när lagkaptenen höll upp ett par självlysande raggsockor.
 
 Bortalaget
-92,4 MHz · +49 s · Ljus 1
+92,4 MHz · +50 s · Ljus 1
