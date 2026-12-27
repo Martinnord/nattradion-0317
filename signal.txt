@@ -1,4 +1,4 @@
-[1472] Tre banker har redan godkänt en tom ram med ett fingeravtryck som säkerhet för lånet.
+[1473] Tre banker har redan godkänt en avgjutning av ett handslag som säkerhet för lånet.
 
 Affärsnytt
-91,4 MHz · +72 s · Ljus 0
+91,4 MHz · +73 s · Ljus 0
