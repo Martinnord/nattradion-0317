@@ -1,4 +1,4 @@
-[8001] En fullvuxen grävling kan lätt släpa hem ett komplett luciatåg i miniatyr.
+[8002] En fullvuxen grävling kan lätt släpa hem ett par självlysande raggsockor.
 
 Nattens fakta
-98,0 MHz · +01 s · Ljus 0
+98,0 MHz · +02 s · Ljus 3
