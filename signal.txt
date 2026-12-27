@@ -1,4 +1,4 @@
-[8652] I nästa modell hoppas vi kunna bygga in en bit av en spiraltrappa.
+[8653] I nästa modell hoppas vi kunna bygga in en mörkläggningsgardin med titthål.
 
 Teknikhörnan
-98,6 MHz · +52 s · Ljus 0
+98,6 MHz · +53 s · Ljus 1
