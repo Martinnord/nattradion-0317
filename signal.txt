@@ -1,4 +1,4 @@
-[7473] Bil nio söker en passagerare som glömde en bilradio som fångar tankar i baksätet.
+[7474] Bil nio söker en passagerare som glömde ett frikort till stadens alla tvättstugor i baksätet.
 
 Taxiväxeln
-97,4 MHz · +73 s · Ljus 0
+97,4 MHz · +74 s · Ljus 1
