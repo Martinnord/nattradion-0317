@@ -1,4 +1,4 @@
-[7464] Bil nio söker en passagerare som glömde ett däck från en radiobil i baksätet.
+[7465] Bil nio söker en passagerare som glömde en hel servis för en enda person i baksätet.
 
 Taxiväxeln
-97,4 MHz · +64 s · Ljus 1
+97,4 MHz · +65 s · Ljus 1
