@@ -1,4 +1,4 @@
-[5331] På blanketten ska man kryssa i om man har tillgång till en bandspelare med scenskräck.
+[5332] På blanketten ska man kryssa i om man har tillgång till ett rörpostbrev adresserat till havet.
 
 Väntrummet
-95,3 MHz · +31 s · Ljus 0
+95,3 MHz · +32 s · Ljus 0
