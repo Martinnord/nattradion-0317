@@ -1,4 +1,4 @@
-[5600] Vi är nu fyra hushåll som kräver en helikopter av tändstickor på innergården.
+[5601] Vi är nu fyra hushåll som kräver en slips med inbyggd kompass på innergården.
 
 Medborgarförslag
-95,6 MHz · +00 s · Ljus 0
+95,6 MHz · +01 s · Ljus 0
