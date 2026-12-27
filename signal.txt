@@ -1,4 +1,4 @@
-[1631] Betalar kontant för en förlovningsring från en tuggummiautomat om leverans kan ske före frukost.
+[1632] Betalar kontant för en plastros som behöver vatten om leverans kan ske före frukost.
 
 Köp och sälj
-91,6 MHz · +31 s · Ljus 2
+91,6 MHz · +32 s · Ljus 2
