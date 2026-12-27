@@ -1,4 +1,4 @@
-[9178] Varje natt vid midnatt ställer någon ett rörpostbrev adresserat till havet utanför min dörr.
+[9179] Varje natt vid midnatt ställer någon ett stämpelkort för nattfjärilar utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +78 s · Ljus 0
+99,1 MHz · +79 s · Ljus 2
