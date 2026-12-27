@@ -1,4 +1,4 @@
-[2067] Domaren bryter spelet sedan någon kastat in en namnskylt där det står VIKARIE på planen.
+[2068] Domaren bryter spelet sedan någon kastat in en röd knapp med texten KANSKE på planen.
 
 Matchreferat
-92,0 MHz · +67 s · Ljus 1
+92,0 MHz · +68 s · Ljus 3
