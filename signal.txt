@@ -1,4 +1,4 @@
-[2085] Domaren bryter spelet sedan någon kastat in en karta där alla vägar leder till Kirseberg på planen.
+[2086] Domaren bryter spelet sedan någon kastat in en ficklampa som lyser bakåt på planen.
 
 Matchreferat
-92,0 MHz · +85 s · Ljus 1
+92,0 MHz · +86 s · Ljus 1
