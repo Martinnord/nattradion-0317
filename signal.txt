@@ -1,4 +1,4 @@
-[7419] Bil nio söker en passagerare som glömde ett frisörkvitto i en peruk i baksätet.
+[7420] Bil nio söker en passagerare som glömde ett vykort utan framsida i baksätet.
 
 Taxiväxeln
-97,4 MHz · +19 s · Ljus 0
+97,4 MHz · +20 s · Ljus 0
