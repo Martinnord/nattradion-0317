@@ -1,4 +1,4 @@
-[5340] På blanketten ska man kryssa i om man har tillgång till ett provrör med kvällssol.
+[5341] På blanketten ska man kryssa i om man har tillgång till en kastrull med ljuddämpare.
 
 Väntrummet
-95,3 MHz · +40 s · Ljus 0
+95,3 MHz · +41 s · Ljus 0
