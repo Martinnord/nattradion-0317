@@ -1,4 +1,4 @@
-[9760] Flaskposten innehöll vägbeskrivningen till en oöppnad burk måndagsregn.
+[9761] Flaskposten innehöll vägbeskrivningen till en påse skånsk luft.
 
 Brev från havet
-99,7 MHz · +60 s · Ljus 1
+99,7 MHz · +61 s · Ljus 0
