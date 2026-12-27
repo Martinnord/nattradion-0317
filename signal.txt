@@ -1,4 +1,4 @@
-[2442] Hela klacken reste sig när lagkaptenen höll upp en tom ram med ett fingeravtryck.
+[2443] Hela klacken reste sig när lagkaptenen höll upp en avgjutning av ett handslag.
 
 Bortalaget
-92,4 MHz · +42 s · Ljus 1
+92,4 MHz · +43 s · Ljus 1
