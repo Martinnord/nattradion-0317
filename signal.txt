@@ -1,4 +1,4 @@
-[1107] Min blivande man ska ha humor, körkort och en burk tystnad från biblioteket.
+[1108] Min blivande man ska ha humor, körkort och ett vykort med utsikt över en vägg.
 
 Heta linjen
-91,1 MHz · +07 s · Ljus 0
+91,1 MHz · +08 s · Ljus 1
