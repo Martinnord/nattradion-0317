@@ -1,4 +1,4 @@
-[3830] På väderradarn har lågtrycket exakt samma form som en cykel med två ringklockor.
+[3831] På väderradarn har lågtrycket exakt samma form som ett armbandsur med fyra visare.
 
 Nattmolnet
-93,8 MHz · +30 s · Ljus 3
+93,8 MHz · +31 s · Ljus 3
