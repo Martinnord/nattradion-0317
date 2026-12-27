@@ -1,4 +1,4 @@
-[7073] Chauffören undrar om han får ta ut dubbel taxa för en tom chokladask med dubbla bottnar.
+[7074] Chauffören undrar om han får ta ut dubbel taxa för en cykel med två ringklockor.
 
 Nattbussen
-97,0 MHz · +73 s · Ljus 0
+97,0 MHz · +74 s · Ljus 0
