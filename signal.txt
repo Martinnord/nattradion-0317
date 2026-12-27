@@ -1,4 +1,4 @@
-[9759] Flaskposten innehöll vägbeskrivningen till en fjärrkontroll till grannens hiss.
+[9760] Flaskposten innehöll vägbeskrivningen till en oöppnad burk måndagsregn.
 
 Brev från havet
-99,7 MHz · +59 s · Ljus 0
+99,7 MHz · +60 s · Ljus 1
