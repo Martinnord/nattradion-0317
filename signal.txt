@@ -1,4 +1,4 @@
-[2104] Tränaren vägrar förklara varför han har ett par armbågar i marsipan i sitt skåp.
+[2105] Tränaren vägrar förklara varför han har en helikopter av tändstickor i sitt skåp.
 
 Omklädningsrummet
-92,1 MHz · +04 s · Ljus 0
+92,1 MHz · +05 s · Ljus 0
