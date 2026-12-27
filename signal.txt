@@ -1,4 +1,4 @@
-[8610] I nästa modell hoppas vi kunna bygga in en helikopter av tändstickor.
+[8611] I nästa modell hoppas vi kunna bygga in en slips med inbyggd kompass.
 
 Teknikhörnan
-98,6 MHz · +10 s · Ljus 0
+98,6 MHz · +11 s · Ljus 0
