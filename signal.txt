@@ -1,4 +1,4 @@
-[5323] På blanketten ska man kryssa i om man har tillgång till en påse omärkta husnycklar.
+[5324] På blanketten ska man kryssa i om man har tillgång till en uppblåsbar länsstyrelse.
 
 Väntrummet
-95,3 MHz · +23 s · Ljus 0
+95,3 MHz · +24 s · Ljus 3
