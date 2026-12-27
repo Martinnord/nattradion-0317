@@ -1,4 +1,4 @@
-[2185] Tränaren vägrar förklara varför han har en röd knapp med texten KANSKE i sitt skåp.
+[2186] Tränaren vägrar förklara varför han har en hel årgång av en tidning som aldrig kom ut i sitt skåp.
 
 Omklädningsrummet
-92,1 MHz · +85 s · Ljus 1
+92,1 MHz · +86 s · Ljus 1
