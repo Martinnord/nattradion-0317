@@ -1,4 +1,4 @@
-[8205] Astronauterna har begärt tillstånd att ta med en oöppnad burk måndagsregn i kapseln.
+[8206] Astronauterna har begärt tillstånd att ta med en påse skånsk luft i kapseln.
 
 Rymdradion
-98,2 MHz · +05 s · Ljus 0
+98,2 MHz · +06 s · Ljus 1
