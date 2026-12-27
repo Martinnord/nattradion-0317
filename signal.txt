@@ -1,4 +1,4 @@
-[9419] Hissen öppnades på en okänd våning där två män vaktade ett vykort med utsikt över en vägg.
+[9420] Hissen öppnades på en okänd våning där två män vaktade en påse omärkta husnycklar.
 
 Källarplanet
-99,4 MHz · +19 s · Ljus 1
+99,4 MHz · +20 s · Ljus 0
