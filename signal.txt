@@ -1,4 +1,4 @@
-[7010] Chauffören undrar om han får ta ut dubbel taxa för en burk tystnad från biblioteket.
+[7011] Chauffören undrar om han får ta ut dubbel taxa för ett vykort med utsikt över en vägg.
 
 Nattbussen
-97,0 MHz · +10 s · Ljus 0
+97,0 MHz · +11 s · Ljus 0
