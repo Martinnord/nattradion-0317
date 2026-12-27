@@ -1,4 +1,4 @@
-[8633] I nästa modell hoppas vi kunna bygga in en väska full av hotelltvål.
+[8634] I nästa modell hoppas vi kunna bygga in en handskriven väderprognos.
 
 Teknikhörnan
-98,6 MHz · +33 s · Ljus 0
+98,6 MHz · +34 s · Ljus 0
