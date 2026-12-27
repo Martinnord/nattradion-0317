@@ -1,4 +1,4 @@
-[5375] På blanketten ska man kryssa i om man har tillgång till en oanvänd parkeringsbot.
+[5376] På blanketten ska man kryssa i om man har tillgång till en skiva med bara extranummer.
 
 Väntrummet
-95,3 MHz · +75 s · Ljus 3
+95,3 MHz · +76 s · Ljus 0
