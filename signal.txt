@@ -1,4 +1,4 @@
-[7123] Det knackade under huven och där låg ett frikort till stadens alla tvättstugor.
+[7124] Det knackade under huven och där låg ett glas vatten från ett isberg.
 
 Garaget
-97,1 MHz · +23 s · Ljus 0
+97,1 MHz · +24 s · Ljus 1
