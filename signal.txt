@@ -1,4 +1,4 @@
-[9720] Flaskposten innehöll vägbeskrivningen till en väska full av hotelltvål.
+[9721] Flaskposten innehöll vägbeskrivningen till en handskriven väderprognos.
 
 Brev från havet
-99,7 MHz · +20 s · Ljus 0
+99,7 MHz · +21 s · Ljus 0
