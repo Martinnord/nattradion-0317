@@ -1,4 +1,4 @@
-[7490] Bil nio söker en passagerare som glömde ett stämpelkort för nattfjärilar i baksätet.
+[7491] Bil nio söker en passagerare som glömde en regnrock i barnstorlek i baksätet.
 
 Taxiväxeln
-97,4 MHz · +90 s · Ljus 0
+97,4 MHz · +91 s · Ljus 0
