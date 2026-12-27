@@ -1,4 +1,4 @@
-[1646] Betalar kontant för en oanvänd parkeringsbot om leverans kan ske före frukost.
+[1647] Betalar kontant för en skiva med bara extranummer om leverans kan ske före frukost.
 
 Köp och sälj
-91,6 MHz · +46 s · Ljus 1
+91,6 MHz · +47 s · Ljus 1
