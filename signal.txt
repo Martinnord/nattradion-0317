@@ -1,4 +1,4 @@
-[2147] Tränaren vägrar förklara varför han har en bit av en spiraltrappa i sitt skåp.
+[2148] Tränaren vägrar förklara varför han har en mörkläggningsgardin med titthål i sitt skåp.
 
 Omklädningsrummet
-92,1 MHz · +47 s · Ljus 1
+92,1 MHz · +48 s · Ljus 0
