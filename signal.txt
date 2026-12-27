@@ -1,4 +1,4 @@
-[0282] Kvar på bandet efter sista planet låg en helikopter av tändstickor.
+[0283] Kvar på bandet efter sista planet låg en slips med inbyggd kompass.
 
 Väskbandet
-90,2 MHz · +82 s · Ljus 0
+90,2 MHz · +83 s · Ljus 0
