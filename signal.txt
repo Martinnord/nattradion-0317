@@ -1,4 +1,4 @@
-[4304] Vi börjar med att skissa konturerna av ett vykort från nästa torsdag.
+[4305] Vi börjar med att skissa konturerna av en oanvänd parkeringsbot.
 
 Målarstunden
-94,3 MHz · +04 s · Ljus 0
+94,3 MHz · +05 s · Ljus 0
