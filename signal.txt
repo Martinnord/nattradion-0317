@@ -1,4 +1,4 @@
-[4328] Vi börjar med att skissa konturerna av en cykelsadel med säkerhetsbälte.
+[4329] Vi börjar med att skissa konturerna av en trasig klocka som går rätt på söndagar.
 
 Målarstunden
-94,3 MHz · +28 s · Ljus 3
+94,3 MHz · +29 s · Ljus 0
