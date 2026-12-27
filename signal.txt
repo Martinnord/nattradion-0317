@@ -1,4 +1,4 @@
-[1644] Betalar kontant för en handskriven väderprognos om leverans kan ske före frukost.
+[1645] Betalar kontant för ett vykort från nästa torsdag om leverans kan ske före frukost.
 
 Köp och sälj
-91,6 MHz · +44 s · Ljus 2
+91,6 MHz · +45 s · Ljus 1
