@@ -1,4 +1,4 @@
-[3935] Om ni hör ett brak är det bara vinden som har fått tag i en handskriven väderprognos.
+[3936] Om ni hör ett brak är det bara vinden som har fått tag i ett vykort från nästa torsdag.
 
 Stormvarning
-93,9 MHz · +35 s · Ljus 3
+93,9 MHz · +36 s · Ljus 3
