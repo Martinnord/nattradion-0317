@@ -1,4 +1,4 @@
-[7052] Chauffören undrar om han får ta ut dubbel taxa för ett vykort utan framsida.
+[7053] Chauffören undrar om han får ta ut dubbel taxa för en termos med havsutsikt.
 
 Nattbussen
-97,0 MHz · +52 s · Ljus 0
+97,0 MHz · +53 s · Ljus 0
