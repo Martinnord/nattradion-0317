@@ -1,4 +1,4 @@
-[8646] I nästa modell hoppas vi kunna bygga in en cykel med två ringklockor.
+[8647] I nästa modell hoppas vi kunna bygga in ett armbandsur med fyra visare.
 
 Teknikhörnan
-98,6 MHz · +46 s · Ljus 0
+98,6 MHz · +47 s · Ljus 1
