@@ -1,4 +1,4 @@
-[5317] På blanketten ska man kryssa i om man har tillgång till ett frikort till stadens alla tvättstugor.
+[5318] På blanketten ska man kryssa i om man har tillgång till ett glas vatten från ett isberg.
 
 Väntrummet
-95,3 MHz · +17 s · Ljus 0
+95,3 MHz · +18 s · Ljus 0
