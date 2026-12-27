@@ -1,4 +1,4 @@
-[5975] Inspektören hittade en handskriven väderprognos där p-skivan borde ha legat.
+[5976] Inspektören hittade ett vykort från nästa torsdag där p-skivan borde ha legat.
 
 Parkeringstimmen
-95,9 MHz · +75 s · Ljus 3
+95,9 MHz · +76 s · Ljus 2
