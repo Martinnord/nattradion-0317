@@ -1,4 +1,4 @@
-[2208] Det blir svårt att slå publikrekord när förstapriset är en tom ram med ett fingeravtryck.
+[2209] Det blir svårt att slå publikrekord när förstapriset är en avgjutning av ett handslag.
 
 Lokalderbyt
-92,2 MHz · +08 s · Ljus 1
+92,2 MHz · +09 s · Ljus 1
