@@ -1,4 +1,4 @@
-[7492] Bil nio söker en passagerare som glömde en tom ram med ett fingeravtryck i baksätet.
+[7493] Bil nio söker en passagerare som glömde en avgjutning av ett handslag i baksätet.
 
 Taxiväxeln
-97,4 MHz · +92 s · Ljus 0
+97,4 MHz · +93 s · Ljus 0
