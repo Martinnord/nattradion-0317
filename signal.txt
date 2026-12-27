@@ -1,4 +1,4 @@
-[8695] I nästa modell hoppas vi kunna bygga in en regnrock i barnstorlek.
+[8696] I nästa modell hoppas vi kunna bygga in en tom ram med ett fingeravtryck.
 
 Teknikhörnan
-98,6 MHz · +95 s · Ljus 0
+98,6 MHz · +96 s · Ljus 0
