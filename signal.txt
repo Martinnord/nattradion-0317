@@ -1,4 +1,4 @@
-[4378] Vi börjar med att skissa konturerna av ett par armbågar i marsipan.
+[4379] Vi börjar med att skissa konturerna av en helikopter av tändstickor.
 
 Målarstunden
-94,3 MHz · +78 s · Ljus 0
+94,3 MHz · +79 s · Ljus 3
