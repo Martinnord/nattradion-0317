@@ -1,4 +1,4 @@
-[0452] Konduktören vägrar stanna tåget en gång till för en cykel med två ringklockor.
+[0453] Konduktören vägrar stanna tåget en gång till för ett armbandsur med fyra visare.
 
 Spår 4
-90,4 MHz · +52 s · Ljus 0
+90,4 MHz · +53 s · Ljus 0
