@@ -1,4 +1,4 @@
-[8629] I nästa modell hoppas vi kunna bygga in ett exemplar av telefonkatalogen på rim.
+[8630] I nästa modell hoppas vi kunna bygga in en mjukglass i en brevlåda.
 
 Teknikhörnan
-98,6 MHz · +29 s · Ljus 2
+98,6 MHz · +30 s · Ljus 0
