@@ -1,4 +1,4 @@
-[8231] Astronauterna har begärt tillstånd att ta med ett körkort för en kundvagn i kapseln.
+[8232] Astronauterna har begärt tillstånd att ta med ett fotografi av fotografen i kapseln.
 
 Rymdradion
-98,2 MHz · +31 s · Ljus 0
+98,2 MHz · +32 s · Ljus 1
