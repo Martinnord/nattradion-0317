@@ -1,4 +1,4 @@
-[3976] Om ni hör ett brak är det bara vinden som har fått tag i en brödrost av förgylld mässing.
+[3977] Om ni hör ett brak är det bara vinden som har fått tag i en biljett till gårdagens matiné.
 
 Stormvarning
-93,9 MHz · +76 s · Ljus 0
+93,9 MHz · +77 s · Ljus 3
