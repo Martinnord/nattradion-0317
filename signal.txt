@@ -1,4 +1,4 @@
-[7915] Lärlingen skulle hämta en hylsnyckel och kom tillbaka med en handskriven väderprognos.
+[7916] Lärlingen skulle hämta en hylsnyckel och kom tillbaka med ett vykort från nästa torsdag.
 
 Verkstadskaffe
-97,9 MHz · +15 s · Ljus 0
+97,9 MHz · +16 s · Ljus 0
