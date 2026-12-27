@@ -1,4 +1,4 @@
-[1645] Betalar kontant för ett vykort från nästa torsdag om leverans kan ske före frukost.
+[1646] Betalar kontant för en oanvänd parkeringsbot om leverans kan ske före frukost.
 
 Köp och sälj
-91,6 MHz · +45 s · Ljus 1
+91,6 MHz · +46 s · Ljus 1
