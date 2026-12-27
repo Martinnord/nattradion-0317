@@ -1,4 +1,4 @@
-[5869] Sorteringsguiden saknar tyvärr ett kapitel om en tom chokladask med dubbla bottnar.
+[5870] Sorteringsguiden saknar tyvärr ett kapitel om en cykel med två ringklockor.
 
 Renhållningen
-95,8 MHz · +69 s · Ljus 0
+95,8 MHz · +70 s · Ljus 0
