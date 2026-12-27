@@ -1,4 +1,4 @@
-[7486] Bil nio söker en passagerare som glömde en röd knapp med texten KANSKE i baksätet.
+[7487] Bil nio söker en passagerare som glömde en hel årgång av en tidning som aldrig kom ut i baksätet.
 
 Taxiväxeln
-97,4 MHz · +86 s · Ljus 0
+97,4 MHz · +87 s · Ljus 0
