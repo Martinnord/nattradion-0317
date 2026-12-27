@@ -1,4 +1,4 @@
-[7511] Piloten rapporterar att han delar luftrum med en dammsugare med eget postnummer.
+[7512] Piloten rapporterar att han delar luftrum med ett körkort för en kundvagn.
 
 Flygledningen
-97,5 MHz · +11 s · Ljus 0
+97,5 MHz · +12 s · Ljus 0
