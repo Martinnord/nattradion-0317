@@ -1,4 +1,4 @@
-[5820] Sorteringsguiden saknar tyvärr ett kapitel om en tom ram med ett fingeravtryck.
+[5821] Sorteringsguiden saknar tyvärr ett kapitel om en avgjutning av ett handslag.
 
 Renhållningen
-95,8 MHz · +20 s · Ljus 0
+95,8 MHz · +21 s · Ljus 3
