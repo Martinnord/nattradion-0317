@@ -1,4 +1,4 @@
-[8239] Astronauterna har begärt tillstånd att ta med en karta där alla vägar leder till Kirseberg i kapseln.
+[8240] Astronauterna har begärt tillstånd att ta med en ficklampa som lyser bakåt i kapseln.
 
 Rymdradion
-98,2 MHz · +39 s · Ljus 1
+98,2 MHz · +40 s · Ljus 1
