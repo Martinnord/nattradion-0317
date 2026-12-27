@@ -1,4 +1,4 @@
-[8608] I nästa modell hoppas vi kunna bygga in en ficklampa som lyser bakåt.
+[8609] I nästa modell hoppas vi kunna bygga in ett par armbågar i marsipan.
 
 Teknikhörnan
-98,6 MHz · +08 s · Ljus 1
+98,6 MHz · +09 s · Ljus 1
