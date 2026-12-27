@@ -1,4 +1,4 @@
-[8049] En fullvuxen grävling kan lätt släpa hem en trasig neonskylt där bara Ö lyser.
+[8050] En fullvuxen grävling kan lätt släpa hem en bit av en spiraltrappa.
 
 Nattens fakta
-98,0 MHz · +49 s · Ljus 3
+98,0 MHz · +50 s · Ljus 3
