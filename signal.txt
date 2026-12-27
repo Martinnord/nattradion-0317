@@ -1,4 +1,4 @@
-[5327] På blanketten ska man kryssa i om man har tillgång till ett förfalskat diplom i ärlighet.
+[5328] På blanketten ska man kryssa i om man har tillgång till en namnskylt där det står VIKARIE.
 
 Väntrummet
-95,3 MHz · +27 s · Ljus 3
+95,3 MHz · +28 s · Ljus 2
