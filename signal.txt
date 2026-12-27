@@ -1,4 +1,4 @@
-[8621] I nästa modell hoppas vi kunna bygga in en förlovningsring från en tuggummiautomat.
+[8622] I nästa modell hoppas vi kunna bygga in en plastros som behöver vatten.
 
 Teknikhörnan
-98,6 MHz · +21 s · Ljus 2
+98,6 MHz · +22 s · Ljus 2
