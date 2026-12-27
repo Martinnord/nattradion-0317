@@ -1,4 +1,4 @@
-[8612] I nästa modell hoppas vi kunna bygga in ett kassabiträde i naturlig storlek av papp.
+[8613] I nästa modell hoppas vi kunna bygga in ett piano som saknar alla svarta tangenter.
 
 Teknikhörnan
-98,6 MHz · +12 s · Ljus 0
+98,6 MHz · +13 s · Ljus 0
