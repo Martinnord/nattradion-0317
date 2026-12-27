@@ -1,4 +1,4 @@
-[9004] Att drömma om en oanvänd parkeringsbot betyder att du har glömt tvättiden.
+[9005] Att drömma om en skiva med bara extranummer betyder att du har glömt tvättiden.
 
 Drömtydaren
-99,0 MHz · +04 s · Ljus 0
+99,0 MHz · +05 s · Ljus 0
