@@ -1,4 +1,4 @@
-[7067] Chauffören undrar om han får ta ut dubbel taxa för en nummerlapp till en stängd kö.
+[7068] Chauffören undrar om han får ta ut dubbel taxa för en signaturmelodi på burk.
 
 Nattbussen
-97,0 MHz · +67 s · Ljus 0
+97,0 MHz · +68 s · Ljus 0
