@@ -1,4 +1,4 @@
-[5361] På blanketten ska man kryssa i om man har tillgång till en plastros som behöver vatten.
+[5362] På blanketten ska man kryssa i om man har tillgång till ett frisörkvitto i en peruk.
 
 Väntrummet
-95,3 MHz · +61 s · Ljus 0
+95,3 MHz · +62 s · Ljus 0
