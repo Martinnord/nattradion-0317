@@ -1,4 +1,4 @@
-[9711] Flaskposten innehöll vägbeskrivningen till ett vykort utan framsida.
+[9712] Flaskposten innehöll vägbeskrivningen till en termos med havsutsikt.
 
 Brev från havet
-99,7 MHz · +11 s · Ljus 0
+99,7 MHz · +12 s · Ljus 0
