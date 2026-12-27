@@ -1,4 +1,4 @@
-[5830] Sorteringsguiden saknar tyvärr ett kapitel om en välstruken karta över Köpenhamn.
+[5831] Sorteringsguiden saknar tyvärr ett kapitel om en karta där alla vägar leder till Kirseberg.
 
 Renhållningen
-95,8 MHz · +30 s · Ljus 0
+95,8 MHz · +31 s · Ljus 3
