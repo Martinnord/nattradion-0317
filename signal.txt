@@ -1,4 +1,4 @@
-[9717] Flaskposten innehöll vägbeskrivningen till en mjukglass i en brevlåda.
+[9718] Flaskposten innehöll vägbeskrivningen till en dykarklocka av papier-maché.
 
 Brev från havet
-99,7 MHz · +17 s · Ljus 1
+99,7 MHz · +18 s · Ljus 0
