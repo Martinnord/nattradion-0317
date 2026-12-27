@@ -1,4 +1,4 @@
-[7468] Bil nio söker en passagerare som glömde en fjärrkontroll till grannens hiss i baksätet.
+[7469] Bil nio söker en passagerare som glömde en oöppnad burk måndagsregn i baksätet.
 
 Taxiväxeln
-97,4 MHz · +68 s · Ljus 1
+97,4 MHz · +69 s · Ljus 1
