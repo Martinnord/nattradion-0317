@@ -1,4 +1,4 @@
-[8660] I nästa modell hoppas vi kunna bygga in en trasig klocka som går rätt på söndagar.
+[8661] I nästa modell hoppas vi kunna bygga in en fjäder från en mekanisk tupp.
 
 Teknikhörnan
-98,6 MHz · +60 s · Ljus 0
+98,6 MHz · +61 s · Ljus 1
