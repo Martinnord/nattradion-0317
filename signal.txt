@@ -1,4 +1,4 @@
-[7026] Chauffören undrar om han får ta ut dubbel taxa för en dammsugare med eget postnummer.
+[7027] Chauffören undrar om han får ta ut dubbel taxa för ett körkort för en kundvagn.
 
 Nattbussen
-97,0 MHz · +26 s · Ljus 0
+97,0 MHz · +27 s · Ljus 0
