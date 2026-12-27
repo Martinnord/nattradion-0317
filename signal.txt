@@ -1,4 +1,4 @@
-[9192] Varje natt vid midnatt ställer någon en karta där alla vägar leder till Kirseberg utanför min dörr.
+[9193] Varje natt vid midnatt ställer någon en ficklampa som lyser bakåt utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +92 s · Ljus 0
+99,1 MHz · +93 s · Ljus 0
