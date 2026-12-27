@@ -1,4 +1,4 @@
-[1656] Betalar kontant för en cykel med två ringklockor om leverans kan ske före frukost.
+[1657] Betalar kontant för ett armbandsur med fyra visare om leverans kan ske före frukost.
 
 Köp och sälj
-91,6 MHz · +56 s · Ljus 0
+91,6 MHz · +57 s · Ljus 0
