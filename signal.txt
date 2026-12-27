@@ -1,4 +1,4 @@
-[9003] Att drömma om ett vykort från nästa torsdag betyder att du har glömt tvättiden.
+[9004] Att drömma om en oanvänd parkeringsbot betyder att du har glömt tvättiden.
 
 Drömtydaren
-99,0 MHz · +03 s · Ljus 1
+99,0 MHz · +04 s · Ljus 0
