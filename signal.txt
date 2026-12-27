@@ -1,4 +1,4 @@
-[3953] Om ni hör ett brak är det bara vinden som har fått tag i en bit av en spiraltrappa.
+[3954] Om ni hör ett brak är det bara vinden som har fått tag i en mörkläggningsgardin med titthål.
 
 Stormvarning
-93,9 MHz · +53 s · Ljus 3
+93,9 MHz · +54 s · Ljus 3
