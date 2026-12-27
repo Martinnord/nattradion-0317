@@ -1,4 +1,4 @@
-[3912] Om ni hör ett brak är det bara vinden som har fått tag i en slips med inbyggd kompass.
+[3913] Om ni hör ett brak är det bara vinden som har fått tag i ett kassabiträde i naturlig storlek av papp.
 
 Stormvarning
-93,9 MHz · +12 s · Ljus 3
+93,9 MHz · +13 s · Ljus 3
