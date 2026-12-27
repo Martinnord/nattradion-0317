@@ -1,4 +1,4 @@
-[8214] Astronauterna har begärt tillstånd att ta med en burk tystnad från biblioteket i kapseln.
+[8215] Astronauterna har begärt tillstånd att ta med ett vykort med utsikt över en vägg i kapseln.
 
 Rymdradion
-98,2 MHz · +14 s · Ljus 1
+98,2 MHz · +15 s · Ljus 0
