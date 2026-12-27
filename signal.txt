@@ -1,4 +1,4 @@
-[3931] Om ni hör ett brak är det bara vinden som har fått tag i en mjukglass i en brevlåda.
+[3932] Om ni hör ett brak är det bara vinden som har fått tag i en dykarklocka av papier-maché.
 
 Stormvarning
-93,9 MHz · +31 s · Ljus 3
+93,9 MHz · +32 s · Ljus 3
