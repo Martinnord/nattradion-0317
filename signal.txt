@@ -1,4 +1,4 @@
-[1689] Betalar kontant för ett glas vatten från ett isberg om leverans kan ske före frukost.
+[1690] Betalar kontant för ett kilo reservdelar till ett gökur om leverans kan ske före frukost.
 
 Köp och sälj
-91,6 MHz · +89 s · Ljus 0
+91,6 MHz · +90 s · Ljus 0
