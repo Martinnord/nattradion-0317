@@ -1,4 +1,4 @@
-[9102] Varje natt vid midnatt ställer någon ett gammalt pass för en undulat utanför min dörr.
+[9103] Varje natt vid midnatt ställer någon ett cykellås långt som en taxikö utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +02 s · Ljus 1
+99,1 MHz · +03 s · Ljus 0
