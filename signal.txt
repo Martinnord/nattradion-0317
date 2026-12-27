@@ -1,4 +1,4 @@
-[3960] Om ni hör ett brak är det bara vinden som har fått tag i en cykelsadel med säkerhetsbälte.
+[3961] Om ni hör ett brak är det bara vinden som har fått tag i en trasig klocka som går rätt på söndagar.
 
 Stormvarning
-93,9 MHz · +60 s · Ljus 3
+93,9 MHz · +61 s · Ljus 3
