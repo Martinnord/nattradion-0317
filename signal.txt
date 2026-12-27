@@ -1,4 +1,4 @@
-[8698] I nästa modell hoppas vi kunna bygga in en dammsugare med eget postnummer.
+[8699] I nästa modell hoppas vi kunna bygga in ett körkort för en kundvagn.
 
 Teknikhörnan
-98,6 MHz · +98 s · Ljus 0
+98,6 MHz · +99 s · Ljus 0
