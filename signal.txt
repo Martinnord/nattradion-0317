@@ -1,4 +1,4 @@
-[7050] Chauffören undrar om han får ta ut dubbel taxa för en plastros som behöver vatten.
+[7051] Chauffören undrar om han får ta ut dubbel taxa för ett frisörkvitto i en peruk.
 
 Nattbussen
-97,0 MHz · +50 s · Ljus 0
+97,0 MHz · +51 s · Ljus 0
