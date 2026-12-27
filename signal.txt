@@ -1,4 +1,4 @@
-[7550] Piloten rapporterar att han delar luftrum med en skiva med bara extranummer.
+[7551] Piloten rapporterar att han delar luftrum med ett kvitto på fyra timmars sömn.
 
 Flygledningen
-97,5 MHz · +50 s · Ljus 1
+97,5 MHz · +51 s · Ljus 1
