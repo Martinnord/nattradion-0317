@@ -1,4 +1,4 @@
-[1692] Betalar kontant för en burk tystnad från biblioteket om leverans kan ske före frukost.
+[1693] Betalar kontant för ett vykort med utsikt över en vägg om leverans kan ske före frukost.
 
 Köp och sälj
-91,6 MHz · +92 s · Ljus 0
+91,6 MHz · +93 s · Ljus 0
