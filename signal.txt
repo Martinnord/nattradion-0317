@@ -1,4 +1,4 @@
-[7440] Bil nio söker en passagerare som glömde en sälformad badmössa i baksätet.
+[7441] Bil nio söker en passagerare som glömde en tom chokladask med dubbla bottnar i baksätet.
 
 Taxiväxeln
-97,4 MHz · +40 s · Ljus 0
+97,4 MHz · +41 s · Ljus 1
