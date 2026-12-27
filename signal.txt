@@ -1,4 +1,4 @@
-[7003] Chauffören undrar om han får ta ut dubbel taxa för en brödrost av förgylld mässing.
+[7004] Chauffören undrar om han får ta ut dubbel taxa för en biljett till gårdagens matiné.
 
 Nattbussen
-97,0 MHz · +03 s · Ljus 3
+97,0 MHz · +04 s · Ljus 0
