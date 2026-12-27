@@ -1,4 +1,4 @@
-[7414] Bil nio söker en passagerare som glömde ett cykellås långt som en taxikö i baksätet.
+[7415] Bil nio söker en passagerare som glömde ett par blöta träskor i baksätet.
 
 Taxiväxeln
-97,4 MHz · +14 s · Ljus 0
+97,4 MHz · +15 s · Ljus 0
