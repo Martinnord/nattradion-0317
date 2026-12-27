@@ -1,4 +1,4 @@
-[1265] Trettio spänn är ett skambud för ett frisörkvitto i en peruk.
+[1266] Trettio spänn är ett skambud för ett vykort utan framsida.
 
 Direktauktion
-91,2 MHz · +65 s · Ljus 0
+91,2 MHz · +66 s · Ljus 3
