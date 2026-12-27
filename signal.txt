@@ -1,4 +1,4 @@
-[9212] Ur kuvertet föll först ett hårstrå och sedan en helikopter av tändstickor.
+[9213] Ur kuvertet föll först ett hårstrå och sedan en slips med inbyggd kompass.
 
 Okänd avsändare
-99,2 MHz · +12 s · Ljus 1
+99,2 MHz · +13 s · Ljus 0
