@@ -1,4 +1,4 @@
-[1503] Chefen blev märkbart blek när jag värderade en helikopter av tändstickor högre än hans bil.
+[1504] Chefen blev märkbart blek när jag värderade en slips med inbyggd kompass högre än hans bil.
 
 Pantbanken
-91,5 MHz · +03 s · Ljus 0
+91,5 MHz · +04 s · Ljus 0
