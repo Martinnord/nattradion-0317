@@ -1,4 +1,4 @@
-[1620] Betalar kontant för en helikopter av tändstickor om leverans kan ske före frukost.
+[1621] Betalar kontant för en slips med inbyggd kompass om leverans kan ske före frukost.
 
 Köp och sälj
-91,6 MHz · +20 s · Ljus 2
+91,6 MHz · +21 s · Ljus 2
