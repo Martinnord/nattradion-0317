@@ -1,4 +1,4 @@
-[8230] Astronauterna har begärt tillstånd att ta med en dammsugare med eget postnummer i kapseln.
+[8231] Astronauterna har begärt tillstånd att ta med ett körkort för en kundvagn i kapseln.
 
 Rymdradion
-98,2 MHz · +30 s · Ljus 1
+98,2 MHz · +31 s · Ljus 0
