@@ -1,4 +1,4 @@
-[9795] Flaskposten innehöll vägbeskrivningen till en ficklampa som lyser bakåt.
+[9796] Flaskposten innehöll vägbeskrivningen till ett par armbågar i marsipan.
 
 Brev från havet
-99,7 MHz · +95 s · Ljus 0
+99,7 MHz · +96 s · Ljus 0
