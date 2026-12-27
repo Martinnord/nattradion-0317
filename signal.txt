@@ -1,4 +1,4 @@
-[5313] På blanketten ska man kryssa i om man har tillgång till en påse skånsk luft.
+[5314] På blanketten ska man kryssa i om man har tillgång till en brödrost av förgylld mässing.
 
 Väntrummet
-95,3 MHz · +13 s · Ljus 0
+95,3 MHz · +14 s · Ljus 0
