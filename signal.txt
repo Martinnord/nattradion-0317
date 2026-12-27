@@ -1,4 +1,4 @@
-[9144] Varje natt vid midnatt ställer någon en cykelsadel med säkerhetsbälte utanför min dörr.
+[9145] Varje natt vid midnatt ställer någon en trasig klocka som går rätt på söndagar utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +44 s · Ljus 0
+99,1 MHz · +45 s · Ljus 0
