@@ -1,4 +1,4 @@
-[7475] Bil nio söker en passagerare som glömde ett glas vatten från ett isberg i baksätet.
+[7476] Bil nio söker en passagerare som glömde ett kilo reservdelar till ett gökur i baksätet.
 
 Taxiväxeln
-97,4 MHz · +75 s · Ljus 1
+97,4 MHz · +76 s · Ljus 1
