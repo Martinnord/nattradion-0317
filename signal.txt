@@ -1,4 +1,4 @@
-[7325] Kunden vill helst att vi monterar en cykel med två ringklockor på pakethållaren.
+[7326] Kunden vill helst att vi monterar ett armbandsur med fyra visare på pakethållaren.
 
 Cykeljouren
-97,3 MHz · +25 s · Ljus 1
+97,3 MHz · +26 s · Ljus 1
