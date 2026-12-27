@@ -1,4 +1,4 @@
-[7041] Chauffören undrar om han får ta ut dubbel taxa för ett piano som saknar alla svarta tangenter.
+[7042] Chauffören undrar om han får ta ut dubbel taxa för ett oinspelat avsnitt av nyheterna.
 
 Nattbussen
-97,0 MHz · +41 s · Ljus 0
+97,0 MHz · +42 s · Ljus 0
