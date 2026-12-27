@@ -1,4 +1,4 @@
-[3923] Om ni hör ett brak är det bara vinden som har fått tag i en plastros som behöver vatten.
+[3924] Om ni hör ett brak är det bara vinden som har fått tag i ett frisörkvitto i en peruk.
 
 Stormvarning
-93,9 MHz · +23 s · Ljus 3
+93,9 MHz · +24 s · Ljus 3
