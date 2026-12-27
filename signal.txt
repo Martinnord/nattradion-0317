@@ -1,4 +1,4 @@
-[7456] Bil nio söker en passagerare som glömde en trasig klocka som går rätt på söndagar i baksätet.
+[7457] Bil nio söker en passagerare som glömde en fjäder från en mekanisk tupp i baksätet.
 
 Taxiväxeln
-97,4 MHz · +56 s · Ljus 1
+97,4 MHz · +57 s · Ljus 1
