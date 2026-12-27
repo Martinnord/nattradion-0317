@@ -1,4 +1,4 @@
-[9106] Varje natt vid midnatt ställer någon en förlovningsring från en tuggummiautomat utanför min dörr.
+[9107] Varje natt vid midnatt ställer någon en plastros som behöver vatten utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +06 s · Ljus 1
+99,1 MHz · +07 s · Ljus 0
