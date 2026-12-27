@@ -1,4 +1,4 @@
-[2406] Hela klacken reste sig när lagkaptenen höll upp en trasig klocka som går rätt på söndagar.
+[2407] Hela klacken reste sig när lagkaptenen höll upp en fjäder från en mekanisk tupp.
 
 Bortalaget
-92,4 MHz · +06 s · Ljus 1
+92,4 MHz · +07 s · Ljus 1
