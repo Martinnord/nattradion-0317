@@ -1,4 +1,4 @@
-[9010] Att drömma om en porträttmålning av en fiskpinne betyder att du har glömt tvättiden.
+[9011] Att drömma om en äggklocka som går på övertid betyder att du har glömt tvättiden.
 
 Drömtydaren
-99,0 MHz · +10 s · Ljus 0
+99,0 MHz · +11 s · Ljus 1
