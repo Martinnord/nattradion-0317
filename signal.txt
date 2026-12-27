@@ -1,4 +1,4 @@
-[8200] Astronauterna har begärt tillstånd att ta med ett däck från en radiobil i kapseln.
+[8201] Astronauterna har begärt tillstånd att ta med en hel servis för en enda person i kapseln.
 
 Rymdradion
-98,2 MHz · +00 s · Ljus 1
+98,2 MHz · +01 s · Ljus 1
