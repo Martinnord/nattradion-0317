@@ -1,4 +1,4 @@
-[5347] På blanketten ska man kryssa i om man har tillgång till en ficklampa som lyser bakåt.
+[5348] På blanketten ska man kryssa i om man har tillgång till ett par armbågar i marsipan.
 
 Väntrummet
-95,3 MHz · +47 s · Ljus 0
+95,3 MHz · +48 s · Ljus 0
