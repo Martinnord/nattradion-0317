@@ -1,4 +1,4 @@
-[5382] På blanketten ska man kryssa i om man har tillgång till en äggklocka som går på övertid.
+[5383] På blanketten ska man kryssa i om man har tillgång till en sälformad badmössa.
 
 Väntrummet
-95,3 MHz · +82 s · Ljus 0
+95,3 MHz · +83 s · Ljus 0
