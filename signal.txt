@@ -1,4 +1,4 @@
-[3889] På väderradarn har lågtrycket exakt samma form som en vas med vissna kvitton.
+[3890] På väderradarn har lågtrycket exakt samma form som en välstruken karta över Köpenhamn.
 
 Nattmolnet
-93,8 MHz · +89 s · Ljus 1
+93,8 MHz · +90 s · Ljus 3
