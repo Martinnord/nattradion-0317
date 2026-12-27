@@ -1,4 +1,4 @@
-[9723] Flaskposten innehöll vägbeskrivningen till en oanvänd parkeringsbot.
+[9724] Flaskposten innehöll vägbeskrivningen till en skiva med bara extranummer.
 
 Brev från havet
-99,7 MHz · +23 s · Ljus 0
+99,7 MHz · +24 s · Ljus 0
