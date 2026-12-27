@@ -1,4 +1,4 @@
-[7824] Tullen vill veta hur man deklarerar en trasig klocka som går rätt på söndagar på danska.
+[7825] Tullen vill veta hur man deklarerar en fjäder från en mekanisk tupp på danska.
 
 Färjeradion
-97,8 MHz · +24 s · Ljus 1
+97,8 MHz · +25 s · Ljus 1
