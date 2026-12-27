@@ -1,4 +1,4 @@
-[7491] Bil nio söker en passagerare som glömde en regnrock i barnstorlek i baksätet.
+[7492] Bil nio söker en passagerare som glömde en tom ram med ett fingeravtryck i baksätet.
 
 Taxiväxeln
-97,4 MHz · +91 s · Ljus 0
+97,4 MHz · +92 s · Ljus 0
