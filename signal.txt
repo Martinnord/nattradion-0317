@@ -1,4 +1,4 @@
-[7455] Bil nio söker en passagerare som glömde en cykelsadel med säkerhetsbälte i baksätet.
+[7456] Bil nio söker en passagerare som glömde en trasig klocka som går rätt på söndagar i baksätet.
 
 Taxiväxeln
-97,4 MHz · +55 s · Ljus 1
+97,4 MHz · +56 s · Ljus 1
