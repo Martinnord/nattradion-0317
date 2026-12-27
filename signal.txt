@@ -1,4 +1,4 @@
-[2428] Hela klacken reste sig när lagkaptenen höll upp en burk tystnad från biblioteket.
+[2429] Hela klacken reste sig när lagkaptenen höll upp ett vykort med utsikt över en vägg.
 
 Bortalaget
-92,4 MHz · +28 s · Ljus 1
+92,4 MHz · +29 s · Ljus 1
