@@ -1,4 +1,4 @@
-[3984] Om ni hör ett brak är det bara vinden som har fått tag i ett vykort med utsikt över en vägg.
+[3985] Om ni hör ett brak är det bara vinden som har fått tag i en påse omärkta husnycklar.
 
 Stormvarning
-93,9 MHz · +84 s · Ljus 3
+93,9 MHz · +85 s · Ljus 3
