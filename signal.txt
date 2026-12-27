@@ -1,4 +1,4 @@
-[2091] Domaren bryter spelet sedan någon kastat in ett piano som saknar alla svarta tangenter på planen.
+[2092] Domaren bryter spelet sedan någon kastat in ett oinspelat avsnitt av nyheterna på planen.
 
 Matchreferat
-92,0 MHz · +91 s · Ljus 0
+92,0 MHz · +92 s · Ljus 0
