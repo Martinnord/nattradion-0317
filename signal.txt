@@ -1,4 +1,4 @@
-[1691] Betalar kontant för ett paket danska wienerbröd om leverans kan ske före frukost.
+[1692] Betalar kontant för en burk tystnad från biblioteket om leverans kan ske före frukost.
 
 Köp och sälj
-91,6 MHz · +91 s · Ljus 0
+91,6 MHz · +92 s · Ljus 0
