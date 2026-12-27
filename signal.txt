@@ -1,4 +1,4 @@
-[8256] Astronauterna har begärt tillstånd att ta med ett vykort utan framsida i kapseln.
+[8257] Astronauterna har begärt tillstånd att ta med en termos med havsutsikt i kapseln.
 
 Rymdradion
-98,2 MHz · +56 s · Ljus 1
+98,2 MHz · +57 s · Ljus 0
