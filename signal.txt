@@ -1,4 +1,4 @@
-[9324] Jag ser dig i ett grönt rum med en vas med vissna kvitton i famnen.
+[9325] Jag ser dig i ett grönt rum med en välstruken karta över Köpenhamn i famnen.
 
 Tredje ögat
-99,3 MHz · +24 s · Ljus 0
+99,3 MHz · +25 s · Ljus 1
