@@ -1,4 +1,4 @@
-[7515] Piloten rapporterar att han delar luftrum med en kastrull med ljuddämpare.
+[7516] Piloten rapporterar att han delar luftrum med ett komplett luciatåg i miniatyr.
 
 Flygledningen
-97,5 MHz · +15 s · Ljus 0
+97,5 MHz · +16 s · Ljus 0
