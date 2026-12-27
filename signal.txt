@@ -1,4 +1,4 @@
-[5822] Sorteringsguiden saknar tyvärr ett kapitel om en dammsugare med eget postnummer.
+[5823] Sorteringsguiden saknar tyvärr ett kapitel om ett körkort för en kundvagn.
 
 Renhållningen
-95,8 MHz · +22 s · Ljus 3
+95,8 MHz · +23 s · Ljus 2
