@@ -1,4 +1,4 @@
-[8684] I nästa modell hoppas vi kunna bygga in en påse omärkta husnycklar.
+[8685] I nästa modell hoppas vi kunna bygga in en uppblåsbar länsstyrelse.
 
 Teknikhörnan
-98,6 MHz · +84 s · Ljus 1
+98,6 MHz · +85 s · Ljus 1
