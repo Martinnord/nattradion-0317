@@ -1,4 +1,4 @@
-[2457] Hela klacken reste sig när lagkaptenen höll upp en slips med inbyggd kompass.
+[2458] Hela klacken reste sig när lagkaptenen höll upp ett kassabiträde i naturlig storlek av papp.
 
 Bortalaget
-92,4 MHz · +57 s · Ljus 1
+92,4 MHz · +58 s · Ljus 1
