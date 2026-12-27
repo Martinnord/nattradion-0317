@@ -1,4 +1,4 @@
-[7001] Chauffören undrar om han får ta ut dubbel taxa för en oöppnad burk måndagsregn.
+[7002] Chauffören undrar om han får ta ut dubbel taxa för en påse skånsk luft.
 
 Nattbussen
-97,0 MHz · +01 s · Ljus 0
+97,0 MHz · +02 s · Ljus 3
