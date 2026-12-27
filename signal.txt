@@ -1,4 +1,4 @@
-[7097] Chauffören undrar om han får ta ut dubbel taxa för en hel servis för en enda person.
+[7098] Chauffören undrar om han får ta ut dubbel taxa för ett par otvättade målvaktshandskar.
 
 Nattbussen
-97,0 MHz · +97 s · Ljus 3
+97,0 MHz · +98 s · Ljus 0
