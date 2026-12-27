@@ -1,4 +1,4 @@
-[9122] Varje natt vid midnatt ställer någon en skiva med bara extranummer utanför min dörr.
+[9123] Varje natt vid midnatt ställer någon ett kvitto på fyra timmars sömn utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +22 s · Ljus 2
+99,1 MHz · +23 s · Ljus 2
