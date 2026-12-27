@@ -1,4 +1,4 @@
-[9160] Varje natt vid midnatt ställer någon en brödrost av förgylld mässing utanför min dörr.
+[9161] Varje natt vid midnatt ställer någon en biljett till gårdagens matiné utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +60 s · Ljus 1
+99,1 MHz · +61 s · Ljus 1
