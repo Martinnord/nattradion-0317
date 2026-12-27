@@ -1,4 +1,4 @@
-[1249] Trettio spänn är ett skambud för en karta där alla vägar leder till Kirseberg.
+[1250] Trettio spänn är ett skambud för en ficklampa som lyser bakåt.
 
 Direktauktion
-91,2 MHz · +49 s · Ljus 0
+91,2 MHz · +50 s · Ljus 0
