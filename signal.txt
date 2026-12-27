@@ -1,4 +1,4 @@
-[0443] Konduktören vägrar stanna tåget en gång till för en skiva med bara extranummer.
+[0444] Konduktören vägrar stanna tåget en gång till för ett kvitto på fyra timmars sömn.
 
 Spår 4
-90,4 MHz · +43 s · Ljus 0
+90,4 MHz · +44 s · Ljus 0
