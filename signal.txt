@@ -1,4 +1,4 @@
-[7989] Lärlingen skulle hämta en hylsnyckel och kom tillbaka med en ficklampa som lyser bakåt.
+[7990] Lärlingen skulle hämta en hylsnyckel och kom tillbaka med ett par armbågar i marsipan.
 
 Verkstadskaffe
-97,9 MHz · +89 s · Ljus 0
+97,9 MHz · +90 s · Ljus 0
