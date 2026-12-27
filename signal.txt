@@ -1,4 +1,4 @@
-[9482] Hissen öppnades på en okänd våning där två män vaktade en cykel med två ringklockor.
+[9483] Hissen öppnades på en okänd våning där två män vaktade ett armbandsur med fyra visare.
 
 Källarplanet
-99,4 MHz · +82 s · Ljus 0
+99,4 MHz · +83 s · Ljus 1
