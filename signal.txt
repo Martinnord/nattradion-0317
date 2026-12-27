@@ -1,4 +1,4 @@
-[8645] I nästa modell hoppas vi kunna bygga in en tom chokladask med dubbla bottnar.
+[8646] I nästa modell hoppas vi kunna bygga in en cykel med två ringklockor.
 
 Teknikhörnan
-98,6 MHz · +45 s · Ljus 0
+98,6 MHz · +46 s · Ljus 0
