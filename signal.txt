@@ -1,4 +1,4 @@
-[3975] Om ni hör ett brak är det bara vinden som har fått tag i en påse skånsk luft.
+[3976] Om ni hör ett brak är det bara vinden som har fått tag i en brödrost av förgylld mässing.
 
 Stormvarning
-93,9 MHz · +75 s · Ljus 0
+93,9 MHz · +76 s · Ljus 0
