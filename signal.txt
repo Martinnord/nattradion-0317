@@ -1,4 +1,4 @@
-[1634] Betalar kontant för ett vykort utan framsida om leverans kan ske före frukost.
+[1635] Betalar kontant för en termos med havsutsikt om leverans kan ske före frukost.
 
 Köp och sälj
-91,6 MHz · +34 s · Ljus 2
+91,6 MHz · +35 s · Ljus 2
