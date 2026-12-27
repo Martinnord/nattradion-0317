@@ -1,4 +1,4 @@
-[0466] Konduktören vägrar stanna tåget en gång till för en trasig klocka som går rätt på söndagar.
+[0467] Konduktören vägrar stanna tåget en gång till för en fjäder från en mekanisk tupp.
 
 Spår 4
-90,4 MHz · +66 s · Ljus 1
+90,4 MHz · +67 s · Ljus 0
