@@ -1,4 +1,4 @@
-[5311] På blanketten ska man kryssa i om man har tillgång till en fjärrkontroll till grannens hiss.
+[5312] På blanketten ska man kryssa i om man har tillgång till en oöppnad burk måndagsregn.
 
 Väntrummet
-95,3 MHz · +11 s · Ljus 0
+95,3 MHz · +12 s · Ljus 0
