@@ -1,4 +1,4 @@
-[1201] Trettio spänn är ett skambud för en cykelsadel med säkerhetsbälte.
+[1202] Trettio spänn är ett skambud för en trasig klocka som går rätt på söndagar.
 
 Direktauktion
-91,2 MHz · +01 s · Ljus 0
+91,2 MHz · +02 s · Ljus 0
