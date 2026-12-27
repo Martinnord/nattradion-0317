@@ -1,12 +1,12 @@
-[4698] Jag sa hej då till Sune, din idiot. Jag var ju på väg hem till dig.
+[4699] Någon har klippt bort slutet på hennes mening.
 
-Lo · den sparade tagningen
-94,6 MHz · +98 s · Ljus 0
+Limhamn · nattens sista avgång
+94,6 MHz · +99 s · Ljus 0
 
-Hon skrattar, och för första gången skrattar ingen annan röst med henne.
+På baksidan av körschemat har Sune skrivit med kulspets.
 
-”Spela min önskning nu. Så länge behöver jag för att ta mig uppför trappan.”
+”Jag sparade originalet precis före den här inspelningen. Öppna föregående version av signal.txt. Det är den enda kopian.”
 
-Studions tidur tar fyra siffror. Det räknar i sekunder. Fyll ut med nollor till vänster.
+En knapp fjädrar upp.
 
-Tips → Hon önskade tre minuter tystnad i första samtalet. Omvandla till sekunder och skriv svaret med fyra siffror.
+Tips → Gå en ruta bakåt med minusknappen. I Git kan du läsa föräldern till denna commit med ^:signal.txt.
