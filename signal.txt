@@ -1,4 +1,4 @@
-[4376] Vi börjar med att skissa konturerna av en karta där alla vägar leder till Kirseberg.
+[4377] Vi börjar med att skissa konturerna av en ficklampa som lyser bakåt.
 
 Målarstunden
-94,3 MHz · +76 s · Ljus 0
+94,3 MHz · +77 s · Ljus 0
