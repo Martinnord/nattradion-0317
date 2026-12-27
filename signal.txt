@@ -1,4 +1,4 @@
-[3873] På väderradarn har lågtrycket exakt samma form som en namnskylt där det står VIKARIE.
+[3874] På väderradarn har lågtrycket exakt samma form som en röd knapp med texten KANSKE.
 
 Nattmolnet
-93,8 MHz · +73 s · Ljus 3
+93,8 MHz · +74 s · Ljus 3
