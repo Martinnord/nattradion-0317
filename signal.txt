@@ -1,4 +1,4 @@
-[0328] Om någon saknar en nummerlapp till en stängd kö så vet vi nu vilken hund som tog grejerna.
+[0329] Om någon saknar en signaturmelodi på burk så vet vi nu vilken hund som tog grejerna.
 
 Fyndjouren
-90,3 MHz · +28 s · Ljus 0
+90,3 MHz · +29 s · Ljus 0
