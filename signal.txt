@@ -1,4 +1,4 @@
-[8677] I nästa modell hoppas vi kunna bygga in en bilradio som fångar tankar.
+[8678] I nästa modell hoppas vi kunna bygga in ett frikort till stadens alla tvättstugor.
 
 Teknikhörnan
-98,6 MHz · +77 s · Ljus 2
+98,6 MHz · +78 s · Ljus 0
