@@ -1,4 +1,4 @@
-[2235] Det blir svårt att slå publikrekord när förstapriset är ett frisörkvitto i en peruk.
+[2236] Det blir svårt att slå publikrekord när förstapriset är ett vykort utan framsida.
 
 Lokalderbyt
-92,2 MHz · +35 s · Ljus 1
+92,2 MHz · +36 s · Ljus 0
