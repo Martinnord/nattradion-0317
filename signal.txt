@@ -1,4 +1,4 @@
-[3660] Kaptenen bad om en bogserbåt och fick en helikopter av tändstickor.
+[3661] Kaptenen bad om en bogserbåt och fick en slips med inbyggd kompass.
 
 Hamnlotsen
-93,6 MHz · +60 s · Ljus 3
+93,6 MHz · +61 s · Ljus 3
