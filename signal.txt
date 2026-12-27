@@ -1,4 +1,4 @@
-[9130] Varje natt vid midnatt ställer någon en tom chokladask med dubbla bottnar utanför min dörr.
+[9131] Varje natt vid midnatt ställer någon en cykel med två ringklockor utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +30 s · Ljus 2
+99,1 MHz · +31 s · Ljus 2
