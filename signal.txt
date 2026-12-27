@@ -1,4 +1,4 @@
-[7524] Piloten rapporterar att han delar luftrum med en slips med inbyggd kompass.
+[7525] Piloten rapporterar att han delar luftrum med ett kassabiträde i naturlig storlek av papp.
 
 Flygledningen
-97,5 MHz · +24 s · Ljus 1
+97,5 MHz · +25 s · Ljus 1
