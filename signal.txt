@@ -1,4 +1,4 @@
-[2088] Domaren bryter spelet sedan någon kastat in en helikopter av tändstickor på planen.
+[2089] Domaren bryter spelet sedan någon kastat in en slips med inbyggd kompass på planen.
 
 Matchreferat
-92,0 MHz · +88 s · Ljus 0
+92,0 MHz · +89 s · Ljus 0
