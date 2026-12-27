@@ -1,4 +1,4 @@
-[1684] Betalar kontant för en påse skånsk luft om leverans kan ske före frukost.
+[1685] Betalar kontant för en brödrost av förgylld mässing om leverans kan ske före frukost.
 
 Köp och sälj
-91,6 MHz · +84 s · Ljus 0
+91,6 MHz · +85 s · Ljus 0
