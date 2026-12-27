@@ -1,4 +1,4 @@
-[5316] På blanketten ska man kryssa i om man har tillgång till en bilradio som fångar tankar.
+[5317] På blanketten ska man kryssa i om man har tillgång till ett frikort till stadens alla tvättstugor.
 
 Väntrummet
-95,3 MHz · +16 s · Ljus 0
+95,3 MHz · +17 s · Ljus 0
