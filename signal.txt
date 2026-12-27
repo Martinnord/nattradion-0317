@@ -1,4 +1,4 @@
-[7514] Piloten rapporterar att han delar luftrum med ett provrör med kvällssol.
+[7515] Piloten rapporterar att han delar luftrum med en kastrull med ljuddämpare.
 
 Flygledningen
-97,5 MHz · +14 s · Ljus 0
+97,5 MHz · +15 s · Ljus 0
