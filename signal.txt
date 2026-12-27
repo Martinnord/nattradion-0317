@@ -1,4 +1,4 @@
-[8460] Det ryms faktiskt ett stämpelkort för nattfjärilar i ett helt vanligt badkar.
+[8461] Det ryms faktiskt en regnrock i barnstorlek i ett helt vanligt badkar.
 
 Nattens experiment
-98,4 MHz · +60 s · Ljus 0
+98,4 MHz · +61 s · Ljus 1
