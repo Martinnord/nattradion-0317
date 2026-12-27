@@ -1,4 +1,4 @@
-[5318] På blanketten ska man kryssa i om man har tillgång till ett glas vatten från ett isberg.
+[5319] På blanketten ska man kryssa i om man har tillgång till ett kilo reservdelar till ett gökur.
 
 Väntrummet
-95,3 MHz · +18 s · Ljus 0
+95,3 MHz · +19 s · Ljus 0
