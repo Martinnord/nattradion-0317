@@ -1,4 +1,4 @@
-[0441] Konduktören vägrar stanna tåget en gång till för ett vykort från nästa torsdag.
+[0442] Konduktören vägrar stanna tåget en gång till för en oanvänd parkeringsbot.
 
 Spår 4
-90,4 MHz · +41 s · Ljus 0
+90,4 MHz · +42 s · Ljus 0
