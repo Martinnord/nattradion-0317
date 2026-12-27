@@ -1,4 +1,4 @@
-[9301] Jag ser dig i ett grönt rum med en burk tystnad från biblioteket i famnen.
+[9302] Jag ser dig i ett grönt rum med ett vykort med utsikt över en vägg i famnen.
 
 Tredje ögat
-99,3 MHz · +01 s · Ljus 0
+99,3 MHz · +02 s · Ljus 1
