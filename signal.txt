@@ -1,4 +1,4 @@
-[0401] Konduktören vägrar stanna tåget en gång till för en regnrock i barnstorlek.
+[0402] Konduktören vägrar stanna tåget en gång till för en tom ram med ett fingeravtryck.
 
 Spår 4
-90,4 MHz · +01 s · Ljus 0
+90,4 MHz · +02 s · Ljus 0
