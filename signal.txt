@@ -1,4 +1,4 @@
-[7530] Piloten rapporterar att han delar luftrum med ett gammalt pass för en undulat.
+[7531] Piloten rapporterar att han delar luftrum med ett cykellås långt som en taxikö.
 
 Flygledningen
-97,5 MHz · +30 s · Ljus 0
+97,5 MHz · +31 s · Ljus 1
