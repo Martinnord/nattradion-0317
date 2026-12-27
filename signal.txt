@@ -1,4 +1,4 @@
-[5314] På blanketten ska man kryssa i om man har tillgång till en brödrost av förgylld mässing.
+[5315] På blanketten ska man kryssa i om man har tillgång till en biljett till gårdagens matiné.
 
 Väntrummet
-95,3 MHz · +14 s · Ljus 0
+95,3 MHz · +15 s · Ljus 0
