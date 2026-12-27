@@ -1,4 +1,4 @@
-[7045] Chauffören undrar om han får ta ut dubbel taxa för ett gammalt pass för en undulat.
+[7046] Chauffören undrar om han får ta ut dubbel taxa för ett cykellås långt som en taxikö.
 
 Nattbussen
-97,0 MHz · +45 s · Ljus 0
+97,0 MHz · +46 s · Ljus 0
