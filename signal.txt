@@ -1,4 +1,4 @@
-[5320] På blanketten ska man kryssa i om man har tillgång till ett paket danska wienerbröd.
+[5321] På blanketten ska man kryssa i om man har tillgång till en burk tystnad från biblioteket.
 
 Väntrummet
-95,3 MHz · +20 s · Ljus 0
+95,3 MHz · +21 s · Ljus 0
