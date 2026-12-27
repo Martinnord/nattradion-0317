@@ -1,4 +1,4 @@
-[3969] Om ni hör ett brak är det bara vinden som har fått tag i ett däck från en radiobil.
+[3970] Om ni hör ett brak är det bara vinden som har fått tag i en hel servis för en enda person.
 
 Stormvarning
-93,9 MHz · +69 s · Ljus 3
+93,9 MHz · +70 s · Ljus 3
