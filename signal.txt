@@ -1,4 +1,4 @@
-[7404] Bil nio söker en passagerare som glömde en ficklampa som lyser bakåt i baksätet.
+[7405] Bil nio söker en passagerare som glömde ett par armbågar i marsipan i baksätet.
 
 Taxiväxeln
-97,4 MHz · +04 s · Ljus 0
+97,4 MHz · +05 s · Ljus 0
