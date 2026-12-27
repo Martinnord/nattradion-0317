@@ -1,4 +1,4 @@
-[5334] På blanketten ska man kryssa i om man har tillgång till en regnrock i barnstorlek.
+[5335] På blanketten ska man kryssa i om man har tillgång till en tom ram med ett fingeravtryck.
 
 Väntrummet
-95,3 MHz · +34 s · Ljus 0
+95,3 MHz · +35 s · Ljus 0
