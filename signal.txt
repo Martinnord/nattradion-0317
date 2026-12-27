@@ -1,4 +1,4 @@
-[8301] Under vintern bygger den här arten helst sitt bo kring en bit av en spiraltrappa.
+[8302] Under vintern bygger den här arten helst sitt bo kring en mörkläggningsgardin med titthål.
 
 Naturmorgon
-98,3 MHz · +01 s · Ljus 0
+98,3 MHz · +02 s · Ljus 0
