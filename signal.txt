@@ -1,4 +1,4 @@
-[5876] Sorteringsguiden saknar tyvärr ett kapitel om en bit av en spiraltrappa.
+[5877] Sorteringsguiden saknar tyvärr ett kapitel om en mörkläggningsgardin med titthål.
 
 Renhållningen
-95,8 MHz · +76 s · Ljus 3
+95,8 MHz · +77 s · Ljus 2
