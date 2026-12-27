@@ -1,4 +1,4 @@
-[4338] Vi börjar med att skissa konturerna av en hel servis för en enda person.
+[4339] Vi börjar med att skissa konturerna av ett par otvättade målvaktshandskar.
 
 Målarstunden
-94,3 MHz · +38 s · Ljus 0
+94,3 MHz · +39 s · Ljus 3
