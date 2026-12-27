@@ -1,4 +1,4 @@
-[9104] Varje natt vid midnatt ställer någon ett par blöta träskor utanför min dörr.
+[9105] Varje natt vid midnatt ställer någon en ringmärkt badanka utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +04 s · Ljus 0
+99,1 MHz · +05 s · Ljus 1
