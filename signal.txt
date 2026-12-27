@@ -1,4 +1,4 @@
-[9175] Varje natt vid midnatt ställer någon en röd knapp med texten KANSKE utanför min dörr.
+[9176] Varje natt vid midnatt ställer någon en hel årgång av en tidning som aldrig kom ut utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +75 s · Ljus 2
+99,1 MHz · +76 s · Ljus 0
