@@ -1,4 +1,4 @@
-[8623] I nästa modell hoppas vi kunna bygga in ett frisörkvitto i en peruk.
+[8624] I nästa modell hoppas vi kunna bygga in ett vykort utan framsida.
 
 Teknikhörnan
-98,6 MHz · +23 s · Ljus 2
+98,6 MHz · +24 s · Ljus 2
