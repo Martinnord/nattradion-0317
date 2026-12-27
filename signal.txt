@@ -1,4 +1,4 @@
-[3902] Om ni hör ett brak är det bara vinden som har fått tag i ett provrör med kvällssol.
+[3903] Om ni hör ett brak är det bara vinden som har fått tag i en kastrull med ljuddämpare.
 
 Stormvarning
-93,9 MHz · +02 s · Ljus 3
+93,9 MHz · +03 s · Ljus 3
