@@ -1,4 +1,4 @@
-[7470] Bil nio söker en passagerare som glömde en påse skånsk luft i baksätet.
+[7471] Bil nio söker en passagerare som glömde en brödrost av förgylld mässing i baksätet.
 
 Taxiväxeln
-97,4 MHz · +70 s · Ljus 1
+97,4 MHz · +71 s · Ljus 0
