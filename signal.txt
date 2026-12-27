@@ -1,4 +1,4 @@
-[1159] Min blivande man ska ha humor, körkort och en handskriven väderprognos.
+[1160] Min blivande man ska ha humor, körkort och ett vykort från nästa torsdag.
 
 Heta linjen
-91,1 MHz · +59 s · Ljus 1
+91,1 MHz · +60 s · Ljus 0
