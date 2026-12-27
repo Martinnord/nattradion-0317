@@ -1,4 +1,4 @@
-[6319] Vi turas om att bestämma vem som ska ärva en helikopter av tändstickor.
+[6320] Vi turas om att bestämma vem som ska ärva en slips med inbyggd kompass.
 
 Familjerådet
-96,3 MHz · +19 s · Ljus 2
+96,3 MHz · +20 s · Ljus 2
