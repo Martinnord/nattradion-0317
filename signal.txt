@@ -1,4 +1,4 @@
-[8464] Det ryms faktiskt en dammsugare med eget postnummer i ett helt vanligt badkar.
+[8465] Det ryms faktiskt ett körkort för en kundvagn i ett helt vanligt badkar.
 
 Nattens experiment
-98,4 MHz · +64 s · Ljus 1
+98,4 MHz · +65 s · Ljus 0
