@@ -1,4 +1,4 @@
-[9769] Flaskposten innehöll vägbeskrivningen till en burk tystnad från biblioteket.
+[9770] Flaskposten innehöll vägbeskrivningen till ett vykort med utsikt över en vägg.
 
 Brev från havet
-99,7 MHz · +69 s · Ljus 1
+99,7 MHz · +70 s · Ljus 0
