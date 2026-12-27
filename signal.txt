@@ -1,4 +1,4 @@
-[8341] Under vintern bygger den här arten helst sitt bo kring en bandspelare med scenskräck.
+[8342] Under vintern bygger den här arten helst sitt bo kring ett rörpostbrev adresserat till havet.
 
 Naturmorgon
-98,3 MHz · +41 s · Ljus 0
+98,3 MHz · +42 s · Ljus 0
