@@ -1,4 +1,4 @@
-[9770] Flaskposten innehöll vägbeskrivningen till ett vykort med utsikt över en vägg.
+[9771] Flaskposten innehöll vägbeskrivningen till en påse omärkta husnycklar.
 
 Brev från havet
-99,7 MHz · +70 s · Ljus 0
+99,7 MHz · +71 s · Ljus 2
