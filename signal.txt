@@ -1,4 +1,4 @@
-[1632] Betalar kontant för en plastros som behöver vatten om leverans kan ske före frukost.
+[1633] Betalar kontant för ett frisörkvitto i en peruk om leverans kan ske före frukost.
 
 Köp och sälj
-91,6 MHz · +32 s · Ljus 2
+91,6 MHz · +33 s · Ljus 2
