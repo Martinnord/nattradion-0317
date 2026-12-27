@@ -1,4 +1,4 @@
-[1647] Betalar kontant för en skiva med bara extranummer om leverans kan ske före frukost.
+[1648] Betalar kontant för ett kvitto på fyra timmars sömn om leverans kan ske före frukost.
 
 Köp och sälj
-91,6 MHz · +47 s · Ljus 1
+91,6 MHz · +48 s · Ljus 0
