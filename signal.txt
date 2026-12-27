@@ -1,4 +1,4 @@
-[9002] Att drömma om en handskriven väderprognos betyder att du har glömt tvättiden.
+[9003] Att drömma om ett vykort från nästa torsdag betyder att du har glömt tvättiden.
 
 Drömtydaren
-99,0 MHz · +02 s · Ljus 0
+99,0 MHz · +03 s · Ljus 1
