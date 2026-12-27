@@ -1,4 +1,4 @@
-[9179] Varje natt vid midnatt ställer någon ett stämpelkort för nattfjärilar utanför min dörr.
+[9180] Varje natt vid midnatt ställer någon en regnrock i barnstorlek utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +79 s · Ljus 2
+99,1 MHz · +80 s · Ljus 0
