@@ -1,4 +1,4 @@
-[7580] Piloten rapporterar att han delar luftrum med en metronom utan taktkänsla.
+[7581] Piloten rapporterar att han delar luftrum med ett däck från en radiobil.
 
 Flygledningen
-97,5 MHz · +80 s · Ljus 0
+97,5 MHz · +81 s · Ljus 0
