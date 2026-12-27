@@ -1,4 +1,4 @@
-[8613] I nästa modell hoppas vi kunna bygga in ett piano som saknar alla svarta tangenter.
+[8614] I nästa modell hoppas vi kunna bygga in ett oinspelat avsnitt av nyheterna.
 
 Teknikhörnan
-98,6 MHz · +13 s · Ljus 0
+98,6 MHz · +14 s · Ljus 0
