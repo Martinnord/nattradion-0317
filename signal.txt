@@ -1,4 +1,4 @@
-[8697] I nästa modell hoppas vi kunna bygga in en avgjutning av ett handslag.
+[8698] I nästa modell hoppas vi kunna bygga in en dammsugare med eget postnummer.
 
 Teknikhörnan
-98,6 MHz · +97 s · Ljus 0
+98,6 MHz · +98 s · Ljus 0
