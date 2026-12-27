@@ -1,4 +1,4 @@
-[3055] En lätt bris från sundet har hittills fört med sig en karta där alla vägar leder till Kirseberg.
+[3056] En lätt bris från sundet har hittills fört med sig en ficklampa som lyser bakåt.
 
 Sjörapporten
-93,0 MHz · +55 s · Ljus 0
+93,0 MHz · +56 s · Ljus 0
