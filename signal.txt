@@ -1,4 +1,4 @@
-[7484] Bil nio söker en passagerare som glömde ett förfalskat diplom i ärlighet i baksätet.
+[7485] Bil nio söker en passagerare som glömde en namnskylt där det står VIKARIE i baksätet.
 
 Taxiväxeln
-97,4 MHz · +84 s · Ljus 0
+97,4 MHz · +85 s · Ljus 0
