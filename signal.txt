@@ -1,4 +1,4 @@
-[7979] Lärlingen skulle hämta en hylsnyckel och kom tillbaka med en dammsugare med eget postnummer.
+[7980] Lärlingen skulle hämta en hylsnyckel och kom tillbaka med ett körkort för en kundvagn.
 
 Verkstadskaffe
-97,9 MHz · +79 s · Ljus 1
+97,9 MHz · +80 s · Ljus 0
