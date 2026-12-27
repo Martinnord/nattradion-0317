@@ -1,4 +1,4 @@
-[8041] En fullvuxen grävling kan lätt släpa hem en äggklocka som går på övertid.
+[8042] En fullvuxen grävling kan lätt släpa hem en sälformad badmössa.
 
 Nattens fakta
-98,0 MHz · +41 s · Ljus 3
+98,0 MHz · +42 s · Ljus 3
