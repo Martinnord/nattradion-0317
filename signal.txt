@@ -1,4 +1,4 @@
-[9726] Flaskposten innehöll vägbeskrivningen till en nummerlapp till en stängd kö.
+[9727] Flaskposten innehöll vägbeskrivningen till en signaturmelodi på burk.
 
 Brev från havet
-99,7 MHz · +26 s · Ljus 0
+99,7 MHz · +27 s · Ljus 0
