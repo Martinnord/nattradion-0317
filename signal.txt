@@ -1,4 +1,4 @@
-[9159] Varje natt vid midnatt ställer någon en påse skånsk luft utanför min dörr.
+[9160] Varje natt vid midnatt ställer någon en brödrost av förgylld mässing utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +59 s · Ljus 0
+99,1 MHz · +60 s · Ljus 1
