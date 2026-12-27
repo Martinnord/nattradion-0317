@@ -1,4 +1,4 @@
-[2038] Domaren bryter spelet sedan någon kastat in en trasig klocka som går rätt på söndagar på planen.
+[2039] Domaren bryter spelet sedan någon kastat in en fjäder från en mekanisk tupp på planen.
 
 Matchreferat
-92,0 MHz · +38 s · Ljus 0
+92,0 MHz · +39 s · Ljus 0
