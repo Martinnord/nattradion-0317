@@ -1,4 +1,4 @@
-[7005] Chauffören undrar om han får ta ut dubbel taxa för en bilradio som fångar tankar.
+[7006] Chauffören undrar om han får ta ut dubbel taxa för ett frikort till stadens alla tvättstugor.
 
 Nattbussen
-97,0 MHz · +05 s · Ljus 0
+97,0 MHz · +06 s · Ljus 0
