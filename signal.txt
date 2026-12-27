@@ -1,4 +1,4 @@
-[8693] I nästa modell hoppas vi kunna bygga in ett rörpostbrev adresserat till havet.
+[8694] I nästa modell hoppas vi kunna bygga in ett stämpelkort för nattfjärilar.
 
 Teknikhörnan
-98,6 MHz · +93 s · Ljus 0
+98,6 MHz · +94 s · Ljus 1
