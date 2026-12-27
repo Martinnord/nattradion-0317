@@ -1,4 +1,4 @@
-[9753] Flaskposten innehöll vägbeskrivningen till en flaska parfym som luktar buss.
+[9754] Flaskposten innehöll vägbeskrivningen till en metronom utan taktkänsla.
 
 Brev från havet
-99,7 MHz · +53 s · Ljus 0
+99,7 MHz · +54 s · Ljus 0
