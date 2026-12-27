@@ -1,4 +1,4 @@
-[5301] På blanketten ska man kryssa i om man har tillgång till en ensam rullskridsko.
+[5302] På blanketten ska man kryssa i om man har tillgång till en pälsfodrad brandsläckare.
 
 Väntrummet
-95,3 MHz · +01 s · Ljus 0
+95,3 MHz · +02 s · Ljus 3
