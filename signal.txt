@@ -1,4 +1,4 @@
-[8263] Astronauterna har begärt tillstånd att ta med en dykarklocka av papier-maché i kapseln.
+[8264] Astronauterna har begärt tillstånd att ta med en nalle med dansk brytning i kapseln.
 
 Rymdradion
-98,2 MHz · +63 s · Ljus 0
+98,2 MHz · +64 s · Ljus 1
