@@ -1,4 +1,4 @@
-[7430] Bil nio söker en passagerare som glömde en handskriven väderprognos i baksätet.
+[7431] Bil nio söker en passagerare som glömde ett vykort från nästa torsdag i baksätet.
 
 Taxiväxeln
-97,4 MHz · +30 s · Ljus 0
+97,4 MHz · +31 s · Ljus 1
