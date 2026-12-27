@@ -1,4 +1,4 @@
-[7088] Chauffören undrar om han får ta ut dubbel taxa för en trasig klocka som går rätt på söndagar.
+[7089] Chauffören undrar om han får ta ut dubbel taxa för en fjäder från en mekanisk tupp.
 
 Nattbussen
-97,0 MHz · +88 s · Ljus 0
+97,0 MHz · +89 s · Ljus 0
