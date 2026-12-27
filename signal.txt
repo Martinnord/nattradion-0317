@@ -1,4 +1,4 @@
-[0440] Konduktören vägrar stanna tåget en gång till för en handskriven väderprognos.
+[0441] Konduktören vägrar stanna tåget en gång till för ett vykort från nästa torsdag.
 
 Spår 4
-90,4 MHz · +40 s · Ljus 0
+90,4 MHz · +41 s · Ljus 0
