@@ -1,4 +1,4 @@
-[2481] Hela klacken reste sig när lagkaptenen höll upp ett vykort från nästa torsdag.
+[2482] Hela klacken reste sig när lagkaptenen höll upp en oanvänd parkeringsbot.
 
 Bortalaget
-92,4 MHz · +81 s · Ljus 1
+92,4 MHz · +82 s · Ljus 1
