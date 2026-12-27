@@ -1,4 +1,4 @@
-[2413] Hela klacken reste sig när lagkaptenen höll upp en metronom utan taktkänsla.
+[2414] Hela klacken reste sig när lagkaptenen höll upp ett däck från en radiobil.
 
 Bortalaget
-92,4 MHz · +13 s · Ljus 1
+92,4 MHz · +14 s · Ljus 2
