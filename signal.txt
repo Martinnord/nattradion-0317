@@ -1,4 +1,4 @@
-[1725] Min sista kund betalade med en dammsugare med eget postnummer och bad om växel i småmynt.
+[1726] Min sista kund betalade med ett körkort för en kundvagn och bad om växel i småmynt.
 
 Nattöppet
-91,7 MHz · +25 s · Ljus 1
+91,7 MHz · +26 s · Ljus 1
