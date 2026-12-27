@@ -1,4 +1,4 @@
-[8309] Under vintern bygger den här arten helst sitt bo kring en trasig klocka som går rätt på söndagar.
+[8310] Under vintern bygger den här arten helst sitt bo kring en fjäder från en mekanisk tupp.
 
 Naturmorgon
-98,3 MHz · +09 s · Ljus 1
+98,3 MHz · +10 s · Ljus 0
