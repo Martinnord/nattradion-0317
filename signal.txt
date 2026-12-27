@@ -1,4 +1,4 @@
-[7031] Chauffören undrar om han får ta ut dubbel taxa för ett komplett luciatåg i miniatyr.
+[7032] Chauffören undrar om han får ta ut dubbel taxa för ett par självlysande raggsockor.
 
 Nattbussen
-97,0 MHz · +31 s · Ljus 0
+97,0 MHz · +32 s · Ljus 0
