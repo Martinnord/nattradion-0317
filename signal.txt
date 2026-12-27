@@ -1,4 +1,4 @@
-[8197] Hur lång tid tar det att skicka en burk tystnad från biblioteket till månen?
+[8198] Hur lång tid tar det att skicka ett vykort med utsikt över en vägg till månen?
 
 Barnens frågor
-98,1 MHz · +97 s · Ljus 1
+98,1 MHz · +98 s · Ljus 0
