@@ -1,4 +1,4 @@
-[0341] Om någon saknar en bit av en spiraltrappa så vet vi nu vilken hund som tog grejerna.
+[0342] Om någon saknar en mörkläggningsgardin med titthål så vet vi nu vilken hund som tog grejerna.
 
 Fyndjouren
-90,3 MHz · +41 s · Ljus 0
+90,3 MHz · +42 s · Ljus 0
