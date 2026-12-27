@@ -1,4 +1,4 @@
-[8674] I nästa modell hoppas vi kunna bygga in en påse skånsk luft.
+[8675] I nästa modell hoppas vi kunna bygga in en brödrost av förgylld mässing.
 
 Teknikhörnan
-98,6 MHz · +74 s · Ljus 2
+98,6 MHz · +75 s · Ljus 2
