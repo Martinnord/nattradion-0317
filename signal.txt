@@ -1,4 +1,4 @@
-[8647] I nästa modell hoppas vi kunna bygga in ett armbandsur med fyra visare.
+[8648] I nästa modell hoppas vi kunna bygga in ett trasigt paraply från ett bröllop.
 
 Teknikhörnan
-98,6 MHz · +47 s · Ljus 1
+98,6 MHz · +48 s · Ljus 0
