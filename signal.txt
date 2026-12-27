@@ -1,4 +1,4 @@
-[0324] Om någon saknar ett vykort från nästa torsdag så vet vi nu vilken hund som tog grejerna.
+[0325] Om någon saknar en oanvänd parkeringsbot så vet vi nu vilken hund som tog grejerna.
 
 Fyndjouren
-90,3 MHz · +24 s · Ljus 0
+90,3 MHz · +25 s · Ljus 0
