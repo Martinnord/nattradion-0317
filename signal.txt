@@ -1,4 +1,4 @@
-[1665] Betalar kontant för en sänglampa från en sovvagn om leverans kan ske före frukost.
+[1666] Betalar kontant för en sovsäck sydd av gamla biobiljetter om leverans kan ske före frukost.
 
 Köp och sälj
-91,6 MHz · +65 s · Ljus 0
+91,6 MHz · +66 s · Ljus 3
