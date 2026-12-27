@@ -1,4 +1,4 @@
-[3892] På väderradarn har lågtrycket exakt samma form som en ficklampa som lyser bakåt.
+[3893] På väderradarn har lågtrycket exakt samma form som ett par armbågar i marsipan.
 
 Nattmolnet
-93,8 MHz · +92 s · Ljus 3
+93,8 MHz · +93 s · Ljus 0
