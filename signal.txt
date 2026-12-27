@@ -1,4 +1,4 @@
-[1224] Trettio spänn är ett skambud för en burk tystnad från biblioteket.
+[1225] Trettio spänn är ett skambud för ett vykort med utsikt över en vägg.
 
 Direktauktion
-91,2 MHz · +24 s · Ljus 0
+91,2 MHz · +25 s · Ljus 0
