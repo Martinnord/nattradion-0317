@@ -1,4 +1,4 @@
-[9185] Varje natt vid midnatt ställer någon ett fotografi av fotografen utanför min dörr.
+[9186] Varje natt vid midnatt ställer någon ett provrör med kvällssol utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +85 s · Ljus 0
+99,1 MHz · +86 s · Ljus 1
