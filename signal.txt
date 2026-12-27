@@ -1,4 +1,4 @@
-[1683] Betalar kontant för en oöppnad burk måndagsregn om leverans kan ske före frukost.
+[1684] Betalar kontant för en påse skånsk luft om leverans kan ske före frukost.
 
 Köp och sälj
-91,6 MHz · +83 s · Ljus 0
+91,6 MHz · +84 s · Ljus 0
