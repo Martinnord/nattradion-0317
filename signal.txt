@@ -1,4 +1,4 @@
-[7089] Chauffören undrar om han får ta ut dubbel taxa för en fjäder från en mekanisk tupp.
+[7090] Chauffören undrar om han får ta ut dubbel taxa för en ensam rullskridsko.
 
 Nattbussen
-97,0 MHz · +89 s · Ljus 0
+97,0 MHz · +90 s · Ljus 0
