@@ -1,4 +1,4 @@
-[4336] Vi börjar med att skissa konturerna av en metronom utan taktkänsla.
+[4337] Vi börjar med att skissa konturerna av ett däck från en radiobil.
 
 Målarstunden
-94,3 MHz · +36 s · Ljus 3
+94,3 MHz · +37 s · Ljus 0
