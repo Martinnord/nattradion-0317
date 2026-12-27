@@ -1,4 +1,4 @@
-[7403] Bil nio söker en passagerare som glömde en karta där alla vägar leder till Kirseberg i baksätet.
+[7404] Bil nio söker en passagerare som glömde en ficklampa som lyser bakåt i baksätet.
 
 Taxiväxeln
-97,4 MHz · +03 s · Ljus 3
+97,4 MHz · +04 s · Ljus 0
