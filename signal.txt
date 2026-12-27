@@ -1,4 +1,4 @@
-[1607] Betalar kontant för en avgjutning av ett handslag om leverans kan ske före frukost.
+[1608] Betalar kontant för en dammsugare med eget postnummer om leverans kan ske före frukost.
 
 Köp och sälj
-91,6 MHz · +07 s · Ljus 2
+91,6 MHz · +08 s · Ljus 2
