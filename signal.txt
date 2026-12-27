@@ -1,4 +1,4 @@
-[2132] Tränaren vägrar förklara varför han har en skiva med bara extranummer i sitt skåp.
+[2133] Tränaren vägrar förklara varför han har ett kvitto på fyra timmars sömn i sitt skåp.
 
 Omklädningsrummet
-92,1 MHz · +32 s · Ljus 1
+92,1 MHz · +33 s · Ljus 2
