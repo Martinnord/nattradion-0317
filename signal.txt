@@ -1,4 +1,4 @@
-[8269] Astronauterna har begärt tillstånd att ta med en skiva med bara extranummer i kapseln.
+[8270] Astronauterna har begärt tillstånd att ta med ett kvitto på fyra timmars sömn i kapseln.
 
 Rymdradion
-98,2 MHz · +69 s · Ljus 1
+98,2 MHz · +70 s · Ljus 0
