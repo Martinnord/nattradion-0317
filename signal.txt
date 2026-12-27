@@ -1,4 +1,4 @@
-[7436] Bil nio söker en passagerare som glömde en signaturmelodi på burk i baksätet.
+[7437] Bil nio söker en passagerare som glömde en dansk femkrona utan hål i baksätet.
 
 Taxiväxeln
-97,4 MHz · +36 s · Ljus 1
+97,4 MHz · +37 s · Ljus 1
