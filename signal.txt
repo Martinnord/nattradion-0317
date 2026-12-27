@@ -1,4 +1,4 @@
-[7537] Piloten rapporterar att han delar luftrum med ett vykort utan framsida.
+[7538] Piloten rapporterar att han delar luftrum med en termos med havsutsikt.
 
 Flygledningen
-97,5 MHz · +37 s · Ljus 1
+97,5 MHz · +38 s · Ljus 0
