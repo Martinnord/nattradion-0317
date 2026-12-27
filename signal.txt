@@ -1,4 +1,4 @@
-[1471] Tre banker har redan godkänt en regnrock i barnstorlek som säkerhet för lånet.
+[1472] Tre banker har redan godkänt en tom ram med ett fingeravtryck som säkerhet för lånet.
 
 Affärsnytt
-91,4 MHz · +71 s · Ljus 0
+91,4 MHz · +72 s · Ljus 0
