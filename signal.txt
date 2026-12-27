@@ -1,4 +1,4 @@
-[0479] Konduktören vägrar stanna tåget en gång till för en oöppnad burk måndagsregn.
+[0480] Konduktören vägrar stanna tåget en gång till för en påse skånsk luft.
 
 Spår 4
-90,4 MHz · +79 s · Ljus 0
+90,4 MHz · +80 s · Ljus 0
