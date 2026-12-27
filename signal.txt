@@ -1,4 +1,4 @@
-[8628] I nästa modell hoppas vi kunna bygga in en bucklig trumpet.
+[8629] I nästa modell hoppas vi kunna bygga in ett exemplar av telefonkatalogen på rim.
 
 Teknikhörnan
-98,6 MHz · +28 s · Ljus 2
+98,6 MHz · +29 s · Ljus 2
