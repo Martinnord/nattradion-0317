@@ -1,4 +1,4 @@
-[8242] Astronauterna har begärt tillstånd att ta med en helikopter av tändstickor i kapseln.
+[8243] Astronauterna har begärt tillstånd att ta med en slips med inbyggd kompass i kapseln.
 
 Rymdradion
-98,2 MHz · +42 s · Ljus 0
+98,2 MHz · +43 s · Ljus 0
