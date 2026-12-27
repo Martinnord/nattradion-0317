@@ -1,4 +1,4 @@
-[8614] I nästa modell hoppas vi kunna bygga in ett oinspelat avsnitt av nyheterna.
+[8615] I nästa modell hoppas vi kunna bygga in ett hopfällbart dansgolv.
 
 Teknikhörnan
-98,6 MHz · +14 s · Ljus 0
+98,6 MHz · +15 s · Ljus 0
