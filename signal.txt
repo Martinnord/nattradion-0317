@@ -1,4 +1,4 @@
-[8696] I nästa modell hoppas vi kunna bygga in en tom ram med ett fingeravtryck.
+[8697] I nästa modell hoppas vi kunna bygga in en avgjutning av ett handslag.
 
 Teknikhörnan
-98,6 MHz · +96 s · Ljus 0
+98,6 MHz · +97 s · Ljus 0
