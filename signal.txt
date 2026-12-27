@@ -1,4 +1,4 @@
-[5376] På blanketten ska man kryssa i om man har tillgång till en skiva med bara extranummer.
+[5377] På blanketten ska man kryssa i om man har tillgång till ett kvitto på fyra timmars sömn.
 
 Väntrummet
-95,3 MHz · +76 s · Ljus 0
+95,3 MHz · +77 s · Ljus 0
