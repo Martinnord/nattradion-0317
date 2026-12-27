@@ -1,4 +1,4 @@
-[7990] Lärlingen skulle hämta en hylsnyckel och kom tillbaka med ett par armbågar i marsipan.
+[7991] Lärlingen skulle hämta en hylsnyckel och kom tillbaka med en helikopter av tändstickor.
 
 Verkstadskaffe
-97,9 MHz · +90 s · Ljus 0
+97,9 MHz · +91 s · Ljus 0
