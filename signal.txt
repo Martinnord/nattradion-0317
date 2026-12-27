@@ -1,4 +1,4 @@
-[7870] Tullen vill veta hur man deklarerar en välstruken karta över Köpenhamn på danska.
+[7871] Tullen vill veta hur man deklarerar en karta där alla vägar leder till Kirseberg på danska.
 
 Färjeradion
-97,8 MHz · +70 s · Ljus 1
+97,8 MHz · +71 s · Ljus 1
