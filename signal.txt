@@ -1,4 +1,4 @@
-[8005] En fullvuxen grävling kan lätt släpa hem en karta där alla vägar leder till Kirseberg.
+[8006] En fullvuxen grävling kan lätt släpa hem en ficklampa som lyser bakåt.
 
 Nattens fakta
-98,0 MHz · +05 s · Ljus 3
+98,0 MHz · +06 s · Ljus 3
