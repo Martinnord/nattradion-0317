@@ -1,4 +1,4 @@
-[7509] Piloten rapporterar att han delar luftrum med en tom ram med ett fingeravtryck.
+[7510] Piloten rapporterar att han delar luftrum med en avgjutning av ett handslag.
 
 Flygledningen
-97,5 MHz · +09 s · Ljus 2
+97,5 MHz · +10 s · Ljus 0
