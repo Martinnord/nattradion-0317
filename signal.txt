@@ -1,4 +1,4 @@
-[5344] På blanketten ska man kryssa i om man har tillgång till en vas med vissna kvitton.
+[5345] På blanketten ska man kryssa i om man har tillgång till en välstruken karta över Köpenhamn.
 
 Väntrummet
-95,3 MHz · +44 s · Ljus 0
+95,3 MHz · +45 s · Ljus 0
