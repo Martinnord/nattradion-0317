@@ -1,4 +1,4 @@
-[7472] Bil nio söker en passagerare som glömde en biljett till gårdagens matiné i baksätet.
+[7473] Bil nio söker en passagerare som glömde en bilradio som fångar tankar i baksätet.
 
 Taxiväxeln
-97,4 MHz · +72 s · Ljus 0
+97,4 MHz · +73 s · Ljus 0
