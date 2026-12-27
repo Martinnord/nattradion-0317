@@ -1,4 +1,4 @@
-[8643] I nästa modell hoppas vi kunna bygga in en äggklocka som går på övertid.
+[8644] I nästa modell hoppas vi kunna bygga in en sälformad badmössa.
 
 Teknikhörnan
-98,6 MHz · +43 s · Ljus 0
+98,6 MHz · +44 s · Ljus 0
