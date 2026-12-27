@@ -1,4 +1,4 @@
-[0279] Kvar på bandet efter sista planet låg en karta där alla vägar leder till Kirseberg.
+[0280] Kvar på bandet efter sista planet låg en ficklampa som lyser bakåt.
 
 Väskbandet
-90,2 MHz · +79 s · Ljus 0
+90,2 MHz · +80 s · Ljus 0
