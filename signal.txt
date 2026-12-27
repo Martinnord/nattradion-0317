@@ -1,4 +1,4 @@
-[5332] På blanketten ska man kryssa i om man har tillgång till ett rörpostbrev adresserat till havet.
+[5333] På blanketten ska man kryssa i om man har tillgång till ett stämpelkort för nattfjärilar.
 
 Väntrummet
-95,3 MHz · +32 s · Ljus 0
+95,3 MHz · +33 s · Ljus 0
