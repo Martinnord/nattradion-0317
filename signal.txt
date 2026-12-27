@@ -1,4 +1,4 @@
-[7441] Bil nio söker en passagerare som glömde en tom chokladask med dubbla bottnar i baksätet.
+[7442] Bil nio söker en passagerare som glömde en cykel med två ringklockor i baksätet.
 
 Taxiväxeln
-97,4 MHz · +41 s · Ljus 1
+97,4 MHz · +42 s · Ljus 1
