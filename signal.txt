@@ -1,4 +1,4 @@
-[7579] Piloten rapporterar att han delar luftrum med en flaska parfym som luktar buss.
+[7580] Piloten rapporterar att han delar luftrum med en metronom utan taktkänsla.
 
 Flygledningen
-97,5 MHz · +79 s · Ljus 0
+97,5 MHz · +80 s · Ljus 0
