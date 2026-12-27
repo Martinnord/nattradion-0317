@@ -1,4 +1,4 @@
-[5373] På blanketten ska man kryssa i om man har tillgång till en handskriven väderprognos.
+[5374] På blanketten ska man kryssa i om man har tillgång till ett vykort från nästa torsdag.
 
 Väntrummet
-95,3 MHz · +73 s · Ljus 2
+95,3 MHz · +74 s · Ljus 3
