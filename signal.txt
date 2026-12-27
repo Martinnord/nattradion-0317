@@ -1,4 +1,4 @@
-[1248] Trettio spänn är ett skambud för en välstruken karta över Köpenhamn.
+[1249] Trettio spänn är ett skambud för en karta där alla vägar leder till Kirseberg.
 
 Direktauktion
-91,2 MHz · +48 s · Ljus 0
+91,2 MHz · +49 s · Ljus 0
