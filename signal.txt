@@ -1,4 +1,4 @@
-[9177] Varje natt vid midnatt ställer någon en bandspelare med scenskräck utanför min dörr.
+[9178] Varje natt vid midnatt ställer någon ett rörpostbrev adresserat till havet utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +77 s · Ljus 2
+99,1 MHz · +78 s · Ljus 0
