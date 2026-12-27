@@ -1,4 +1,4 @@
-[7488] Bil nio söker en passagerare som glömde en bandspelare med scenskräck i baksätet.
+[7489] Bil nio söker en passagerare som glömde ett rörpostbrev adresserat till havet i baksätet.
 
 Taxiväxeln
-97,4 MHz · +88 s · Ljus 0
+97,4 MHz · +89 s · Ljus 0
