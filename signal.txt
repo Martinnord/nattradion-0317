@@ -1,4 +1,4 @@
-[8229] Astronauterna har begärt tillstånd att ta med en avgjutning av ett handslag i kapseln.
+[8230] Astronauterna har begärt tillstånd att ta med en dammsugare med eget postnummer i kapseln.
 
 Rymdradion
-98,2 MHz · +29 s · Ljus 0
+98,2 MHz · +30 s · Ljus 1
