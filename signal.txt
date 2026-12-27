@@ -1,4 +1,4 @@
-[8058] En fullvuxen grävling kan lätt släpa hem en trasig klocka som går rätt på söndagar.
+[8059] En fullvuxen grävling kan lätt släpa hem en fjäder från en mekanisk tupp.
 
 Nattens fakta
-98,0 MHz · +58 s · Ljus 3
+98,0 MHz · +59 s · Ljus 3
