@@ -1,4 +1,4 @@
-[3101] Haglet över stan visade sig vid närmare granskning vara en oanvänd parkeringsbot.
+[3102] Haglet över stan visade sig vid närmare granskning vara en skiva med bara extranummer.
 
 Lokalt väder
-93,1 MHz · +01 s · Ljus 0
+93,1 MHz · +02 s · Ljus 3
