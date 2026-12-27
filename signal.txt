@@ -1,4 +1,4 @@
-[3990] Om ni hör ett brak är det bara vinden som har fått tag i en namnskylt där det står VIKARIE.
+[3991] Om ni hör ett brak är det bara vinden som har fått tag i en röd knapp med texten KANSKE.
 
 Stormvarning
-93,9 MHz · +90 s · Ljus 3
+93,9 MHz · +91 s · Ljus 3
