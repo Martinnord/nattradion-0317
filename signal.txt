@@ -1,4 +1,4 @@
-[9488] Hissen öppnades på en okänd våning där två män vaktade en bit av en spiraltrappa.
+[9489] Hissen öppnades på en okänd våning där två män vaktade en mörkläggningsgardin med titthål.
 
 Källarplanet
-99,4 MHz · +88 s · Ljus 0
+99,4 MHz · +89 s · Ljus 1
