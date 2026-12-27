@@ -1,4 +1,4 @@
-[5349] På blanketten ska man kryssa i om man har tillgång till en helikopter av tändstickor.
+[5350] På blanketten ska man kryssa i om man har tillgång till en slips med inbyggd kompass.
 
 Väntrummet
-95,3 MHz · +49 s · Ljus 0
+95,3 MHz · +50 s · Ljus 0
