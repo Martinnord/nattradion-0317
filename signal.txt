@@ -1,4 +1,4 @@
-[3970] Om ni hör ett brak är det bara vinden som har fått tag i en hel servis för en enda person.
+[3971] Om ni hör ett brak är det bara vinden som har fått tag i ett par otvättade målvaktshandskar.
 
 Stormvarning
-93,9 MHz · +70 s · Ljus 3
+93,9 MHz · +71 s · Ljus 0
