@@ -1,4 +1,4 @@
-[9120] Varje natt vid midnatt ställer någon ett vykort från nästa torsdag utanför min dörr.
+[9121] Varje natt vid midnatt ställer någon en oanvänd parkeringsbot utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +20 s · Ljus 2
+99,1 MHz · +21 s · Ljus 2
