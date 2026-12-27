@@ -1,4 +1,4 @@
-[2485] Hela klacken reste sig när lagkaptenen höll upp en nummerlapp till en stängd kö.
+[2486] Hela klacken reste sig när lagkaptenen höll upp en signaturmelodi på burk.
 
 Bortalaget
-92,4 MHz · +85 s · Ljus 1
+92,4 MHz · +86 s · Ljus 2
