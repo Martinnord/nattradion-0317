@@ -1,4 +1,4 @@
-[7038] Chauffören undrar om han får ta ut dubbel taxa för en helikopter av tändstickor.
+[7039] Chauffören undrar om han får ta ut dubbel taxa för en slips med inbyggd kompass.
 
 Nattbussen
-97,0 MHz · +38 s · Ljus 0
+97,0 MHz · +39 s · Ljus 0
