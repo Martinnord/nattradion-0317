@@ -1,4 +1,4 @@
-[5363] På blanketten ska man kryssa i om man har tillgång till ett vykort utan framsida.
+[5364] På blanketten ska man kryssa i om man har tillgång till en termos med havsutsikt.
 
 Väntrummet
-95,3 MHz · +63 s · Ljus 0
+95,3 MHz · +64 s · Ljus 0
