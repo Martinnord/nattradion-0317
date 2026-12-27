@@ -1,4 +1,4 @@
-[2444] Hela klacken reste sig när lagkaptenen höll upp en dammsugare med eget postnummer.
+[2445] Hela klacken reste sig när lagkaptenen höll upp ett körkort för en kundvagn.
 
 Bortalaget
-92,4 MHz · +44 s · Ljus 1
+92,4 MHz · +45 s · Ljus 1
