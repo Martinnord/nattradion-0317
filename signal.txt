@@ -1,4 +1,4 @@
-[8666] I nästa modell hoppas vi kunna bygga in en flaska parfym som luktar buss.
+[8667] I nästa modell hoppas vi kunna bygga in en metronom utan taktkänsla.
 
 Teknikhörnan
-98,6 MHz · +66 s · Ljus 0
+98,6 MHz · +67 s · Ljus 0
