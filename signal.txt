@@ -1,4 +1,4 @@
-[7991] Lärlingen skulle hämta en hylsnyckel och kom tillbaka med en helikopter av tändstickor.
+[7992] Lärlingen skulle hämta en hylsnyckel och kom tillbaka med en slips med inbyggd kompass.
 
 Verkstadskaffe
-97,9 MHz · +91 s · Ljus 0
+97,9 MHz · +92 s · Ljus 0
