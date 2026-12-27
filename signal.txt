@@ -1,4 +1,4 @@
-[3944] Om ni hör ett brak är det bara vinden som har fått tag i en äggklocka som går på övertid.
+[3945] Om ni hör ett brak är det bara vinden som har fått tag i en sälformad badmössa.
 
 Stormvarning
-93,9 MHz · +44 s · Ljus 3
+93,9 MHz · +45 s · Ljus 0
