@@ -1,4 +1,4 @@
-[8479] Det ryms faktiskt ett piano som saknar alla svarta tangenter i ett helt vanligt badkar.
+[8480] Det ryms faktiskt ett oinspelat avsnitt av nyheterna i ett helt vanligt badkar.
 
 Nattens experiment
-98,4 MHz · +79 s · Ljus 0
+98,4 MHz · +80 s · Ljus 0
