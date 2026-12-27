@@ -1,4 +1,4 @@
-[3910] Om ni hör ett brak är det bara vinden som har fått tag i ett par armbågar i marsipan.
+[3911] Om ni hör ett brak är det bara vinden som har fått tag i en helikopter av tändstickor.
 
 Stormvarning
-93,9 MHz · +10 s · Ljus 3
+93,9 MHz · +11 s · Ljus 3
