@@ -1,4 +1,4 @@
-[7903] Lärlingen skulle hämta en hylsnyckel och kom tillbaka med en plastros som behöver vatten.
+[7904] Lärlingen skulle hämta en hylsnyckel och kom tillbaka med ett frisörkvitto i en peruk.
 
 Verkstadskaffe
-97,9 MHz · +03 s · Ljus 3
+97,9 MHz · +04 s · Ljus 0
