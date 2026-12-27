@@ -1,4 +1,4 @@
-[8640] I nästa modell hoppas vi kunna bygga in en signaturmelodi på burk.
+[8641] I nästa modell hoppas vi kunna bygga in en dansk femkrona utan hål.
 
 Teknikhörnan
-98,6 MHz · +40 s · Ljus 0
+98,6 MHz · +41 s · Ljus 0
