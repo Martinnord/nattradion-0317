@@ -1,4 +1,4 @@
-[9727] Flaskposten innehöll vägbeskrivningen till en signaturmelodi på burk.
+[9728] Flaskposten innehöll vägbeskrivningen till en dansk femkrona utan hål.
 
 Brev från havet
-99,7 MHz · +27 s · Ljus 0
+99,7 MHz · +28 s · Ljus 0
