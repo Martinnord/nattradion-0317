@@ -1,4 +1,4 @@
-[9180] Varje natt vid midnatt ställer någon en regnrock i barnstorlek utanför min dörr.
+[9181] Varje natt vid midnatt ställer någon en tom ram med ett fingeravtryck utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +80 s · Ljus 0
+99,1 MHz · +81 s · Ljus 1
