@@ -1,4 +1,4 @@
-[0475] Konduktören vägrar stanna tåget en gång till för en hel servis för en enda person.
+[0476] Konduktören vägrar stanna tåget en gång till för ett par otvättade målvaktshandskar.
 
 Spår 4
-90,4 MHz · +75 s · Ljus 0
+90,4 MHz · +76 s · Ljus 0
