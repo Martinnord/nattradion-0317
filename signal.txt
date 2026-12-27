@@ -1,4 +1,4 @@
-[0485] Konduktören vägrar stanna tåget en gång till för ett glas vatten från ett isberg.
+[0486] Konduktören vägrar stanna tåget en gång till för ett kilo reservdelar till ett gökur.
 
 Spår 4
-90,4 MHz · +85 s · Ljus 1
+90,4 MHz · +86 s · Ljus 0
