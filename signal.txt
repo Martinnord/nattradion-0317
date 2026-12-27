@@ -1,4 +1,4 @@
-[2498] Hela klacken reste sig när lagkaptenen höll upp en bit av en spiraltrappa.
+[2499] Hela klacken reste sig när lagkaptenen höll upp en mörkläggningsgardin med titthål.
 
 Bortalaget
-92,4 MHz · +98 s · Ljus 1
+92,4 MHz · +99 s · Ljus 1
