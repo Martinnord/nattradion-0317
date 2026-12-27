@@ -1,4 +1,4 @@
-[5395] På blanketten ska man kryssa i om man har tillgång till en sovsäck sydd av gamla biobiljetter.
+[5396] På blanketten ska man kryssa i om man har tillgång till en blå termos med gängorna utåt.
 
 Väntrummet
-95,3 MHz · +95 s · Ljus 0
+95,3 MHz · +96 s · Ljus 3
