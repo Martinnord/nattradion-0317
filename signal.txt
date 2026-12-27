@@ -1,4 +1,4 @@
-[7519] Piloten rapporterar att han delar luftrum med en välstruken karta över Köpenhamn.
+[7520] Piloten rapporterar att han delar luftrum med en karta där alla vägar leder till Kirseberg.
 
 Flygledningen
-97,5 MHz · +19 s · Ljus 0
+97,5 MHz · +20 s · Ljus 0
