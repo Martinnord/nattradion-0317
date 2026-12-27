@@ -1,4 +1,4 @@
-[7516] Piloten rapporterar att han delar luftrum med ett komplett luciatåg i miniatyr.
+[7517] Piloten rapporterar att han delar luftrum med ett par självlysande raggsockor.
 
 Flygledningen
-97,5 MHz · +16 s · Ljus 0
+97,5 MHz · +17 s · Ljus 0
