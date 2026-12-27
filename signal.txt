@@ -1,4 +1,4 @@
-[2454] Hela klacken reste sig när lagkaptenen höll upp en ficklampa som lyser bakåt.
+[2455] Hela klacken reste sig när lagkaptenen höll upp ett par armbågar i marsipan.
 
 Bortalaget
-92,4 MHz · +54 s · Ljus 1
+92,4 MHz · +55 s · Ljus 1
