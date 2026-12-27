@@ -1,4 +1,4 @@
-[8630] I nästa modell hoppas vi kunna bygga in en mjukglass i en brevlåda.
+[8631] I nästa modell hoppas vi kunna bygga in en dykarklocka av papier-maché.
 
 Teknikhörnan
-98,6 MHz · +30 s · Ljus 0
+98,6 MHz · +31 s · Ljus 0
