@@ -1,4 +1,4 @@
-[8281] Astronauterna har begärt tillstånd att ta med ett dragspel med sjösjuka i kapseln.
+[8282] Astronauterna har begärt tillstånd att ta med en hemlig bilaga till tv-tablån i kapseln.
 
 Rymdradion
-98,2 MHz · +81 s · Ljus 0
+98,2 MHz · +82 s · Ljus 1
