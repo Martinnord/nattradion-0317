@@ -1,4 +1,4 @@
-[9722] Flaskposten innehöll vägbeskrivningen till ett vykort från nästa torsdag.
+[9723] Flaskposten innehöll vägbeskrivningen till en oanvänd parkeringsbot.
 
 Brev från havet
-99,7 MHz · +22 s · Ljus 0
+99,7 MHz · +23 s · Ljus 0
