@@ -1,4 +1,4 @@
-[8639] I nästa modell hoppas vi kunna bygga in en nummerlapp till en stängd kö.
+[8640] I nästa modell hoppas vi kunna bygga in en signaturmelodi på burk.
 
 Teknikhörnan
-98,6 MHz · +39 s · Ljus 0
+98,6 MHz · +40 s · Ljus 0
