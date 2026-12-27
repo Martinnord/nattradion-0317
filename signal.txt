@@ -1,4 +1,4 @@
-[4314] Vi börjar med att skissa konturerna av en tom chokladask med dubbla bottnar.
+[4315] Vi börjar med att skissa konturerna av en cykel med två ringklockor.
 
 Målarstunden
-94,3 MHz · +14 s · Ljus 3
+94,3 MHz · +15 s · Ljus 3
