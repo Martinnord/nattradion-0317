@@ -1,4 +1,4 @@
-[8034] En fullvuxen grävling kan lätt släpa hem en oanvänd parkeringsbot.
+[8035] En fullvuxen grävling kan lätt släpa hem en skiva med bara extranummer.
 
 Nattens fakta
-98,0 MHz · +34 s · Ljus 3
+98,0 MHz · +35 s · Ljus 3
