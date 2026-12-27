@@ -1,4 +1,4 @@
-[7575] Piloten rapporterar att han delar luftrum med en ensam rullskridsko.
+[7576] Piloten rapporterar att han delar luftrum med en pälsfodrad brandsläckare.
 
 Flygledningen
-97,5 MHz · +75 s · Ljus 1
+97,5 MHz · +76 s · Ljus 1
