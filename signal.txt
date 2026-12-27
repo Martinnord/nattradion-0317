@@ -1,4 +1,4 @@
-[9765] Flaskposten innehöll vägbeskrivningen till ett frikort till stadens alla tvättstugor.
+[9766] Flaskposten innehöll vägbeskrivningen till ett glas vatten från ett isberg.
 
 Brev från havet
-99,7 MHz · +65 s · Ljus 0
+99,7 MHz · +66 s · Ljus 2
