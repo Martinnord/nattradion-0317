@@ -1,4 +1,4 @@
-[9210] Ur kuvertet föll först ett hårstrå och sedan en ficklampa som lyser bakåt.
+[9211] Ur kuvertet föll först ett hårstrå och sedan ett par armbågar i marsipan.
 
 Okänd avsändare
-99,2 MHz · +10 s · Ljus 0
+99,2 MHz · +11 s · Ljus 1
