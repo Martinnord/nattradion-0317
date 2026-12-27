@@ -1,4 +1,4 @@
-[5372] På blanketten ska man kryssa i om man har tillgång till en väska full av hotelltvål.
+[5373] På blanketten ska man kryssa i om man har tillgång till en handskriven väderprognos.
 
 Väntrummet
-95,3 MHz · +72 s · Ljus 3
+95,3 MHz · +73 s · Ljus 2
