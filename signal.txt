@@ -1,4 +1,4 @@
-[1723] Min sista kund betalade med en tom ram med ett fingeravtryck och bad om växel i småmynt.
+[1724] Min sista kund betalade med en avgjutning av ett handslag och bad om växel i småmynt.
 
 Nattöppet
-91,7 MHz · +23 s · Ljus 0
+91,7 MHz · +24 s · Ljus 1
