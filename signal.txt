@@ -1,4 +1,4 @@
-[8661] I nästa modell hoppas vi kunna bygga in en fjäder från en mekanisk tupp.
+[8662] I nästa modell hoppas vi kunna bygga in en ensam rullskridsko.
 
 Teknikhörnan
-98,6 MHz · +61 s · Ljus 1
+98,6 MHz · +62 s · Ljus 0
