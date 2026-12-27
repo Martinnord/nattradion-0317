@@ -1,4 +1,4 @@
-[7405] Bil nio söker en passagerare som glömde ett par armbågar i marsipan i baksätet.
+[7406] Bil nio söker en passagerare som glömde en helikopter av tändstickor i baksätet.
 
 Taxiväxeln
-97,4 MHz · +05 s · Ljus 0
+97,4 MHz · +06 s · Ljus 0
