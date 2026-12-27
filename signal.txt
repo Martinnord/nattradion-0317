@@ -1,4 +1,4 @@
-[7479] Bil nio söker en passagerare som glömde ett vykort med utsikt över en vägg i baksätet.
+[7480] Bil nio söker en passagerare som glömde en påse omärkta husnycklar i baksätet.
 
 Taxiväxeln
-97,4 MHz · +79 s · Ljus 0
+97,4 MHz · +80 s · Ljus 0
