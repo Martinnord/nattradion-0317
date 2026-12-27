@@ -1,4 +1,4 @@
-[5328] På blanketten ska man kryssa i om man har tillgång till en namnskylt där det står VIKARIE.
+[5329] På blanketten ska man kryssa i om man har tillgång till en röd knapp med texten KANSKE.
 
 Väntrummet
-95,3 MHz · +28 s · Ljus 2
+95,3 MHz · +29 s · Ljus 3
