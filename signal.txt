@@ -1,4 +1,4 @@
-[2101] Tränaren vägrar förklara varför han har en välstruken karta över Köpenhamn i sitt skåp.
+[2102] Tränaren vägrar förklara varför han har en karta där alla vägar leder till Kirseberg i sitt skåp.
 
 Omklädningsrummet
-92,1 MHz · +01 s · Ljus 1
+92,1 MHz · +02 s · Ljus 1
