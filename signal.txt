@@ -1,4 +1,4 @@
-[7409] Bil nio söker en passagerare som glömde ett piano som saknar alla svarta tangenter i baksätet.
+[7410] Bil nio söker en passagerare som glömde ett oinspelat avsnitt av nyheterna i baksätet.
 
 Taxiväxeln
-97,4 MHz · +09 s · Ljus 0
+97,4 MHz · +10 s · Ljus 0
