@@ -1,4 +1,4 @@
-[1135] Min blivande man ska ha humor, körkort och en helikopter av tändstickor.
+[1136] Min blivande man ska ha humor, körkort och en slips med inbyggd kompass.
 
 Heta linjen
-91,1 MHz · +35 s · Ljus 0
+91,1 MHz · +36 s · Ljus 0
