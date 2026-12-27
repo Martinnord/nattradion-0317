@@ -1,4 +1,4 @@
-[4358] Vi börjar med att skissa konturerna av en namnskylt där det står VIKARIE.
+[4359] Vi börjar med att skissa konturerna av en röd knapp med texten KANSKE.
 
 Målarstunden
-94,3 MHz · +58 s · Ljus 0
+94,3 MHz · +59 s · Ljus 3
