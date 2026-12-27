@@ -1,4 +1,4 @@
-[1671] Betalar kontant för en fjäder från en mekanisk tupp om leverans kan ske före frukost.
+[1672] Betalar kontant för en ensam rullskridsko om leverans kan ske före frukost.
 
 Köp och sälj
-91,6 MHz · +71 s · Ljus 3
+91,6 MHz · +72 s · Ljus 0
