@@ -1,4 +1,4 @@
-[7563] Piloten rapporterar att han delar luftrum med en hemlig bilaga till tv-tablån.
+[7564] Piloten rapporterar att han delar luftrum med en trasig neonskylt där bara Ö lyser.
 
 Flygledningen
-97,5 MHz · +63 s · Ljus 0
+97,5 MHz · +64 s · Ljus 1
