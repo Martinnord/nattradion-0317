@@ -1,4 +1,4 @@
-[5302] På blanketten ska man kryssa i om man har tillgång till en pälsfodrad brandsläckare.
+[5303] På blanketten ska man kryssa i om man har tillgång till ett par glasögon för närsynta hästar.
 
 Väntrummet
-95,3 MHz · +02 s · Ljus 3
+95,3 MHz · +03 s · Ljus 3
