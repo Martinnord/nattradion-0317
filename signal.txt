@@ -1,4 +1,4 @@
-[7424] Bil nio söker en passagerare som glömde en bucklig trumpet i baksätet.
+[7425] Bil nio söker en passagerare som glömde ett exemplar av telefonkatalogen på rim i baksätet.
 
 Taxiväxeln
-97,4 MHz · +24 s · Ljus 1
+97,4 MHz · +25 s · Ljus 1
