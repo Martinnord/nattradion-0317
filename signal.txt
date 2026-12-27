@@ -1,4 +1,4 @@
-[1630] Betalar kontant för en ringmärkt badanka om leverans kan ske före frukost.
+[1631] Betalar kontant för en förlovningsring från en tuggummiautomat om leverans kan ske före frukost.
 
 Köp och sälj
-91,6 MHz · +30 s · Ljus 2
+91,6 MHz · +31 s · Ljus 2
