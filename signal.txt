@@ -1,4 +1,4 @@
-[8602] I nästa modell hoppas vi kunna bygga in en kastrull med ljuddämpare.
+[8603] I nästa modell hoppas vi kunna bygga in ett komplett luciatåg i miniatyr.
 
 Teknikhörnan
-98,6 MHz · +02 s · Ljus 0
+98,6 MHz · +03 s · Ljus 0
