@@ -1,4 +1,4 @@
-[8617] I nästa modell hoppas vi kunna bygga in ett gammalt pass för en undulat.
+[8618] I nästa modell hoppas vi kunna bygga in ett cykellås långt som en taxikö.
 
 Teknikhörnan
-98,6 MHz · +17 s · Ljus 2
+98,6 MHz · +18 s · Ljus 2
