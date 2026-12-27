@@ -1,4 +1,4 @@
-[8683] I nästa modell hoppas vi kunna bygga in ett vykort med utsikt över en vägg.
+[8684] I nästa modell hoppas vi kunna bygga in en påse omärkta husnycklar.
 
 Teknikhörnan
-98,6 MHz · +83 s · Ljus 0
+98,6 MHz · +84 s · Ljus 1
