@@ -1,4 +1,4 @@
-[3995] Om ni hör ett brak är det bara vinden som har fått tag i ett stämpelkort för nattfjärilar.
+[3996] Om ni hör ett brak är det bara vinden som har fått tag i en regnrock i barnstorlek.
 
 Stormvarning
-93,9 MHz · +95 s · Ljus 0
+93,9 MHz · +96 s · Ljus 3
