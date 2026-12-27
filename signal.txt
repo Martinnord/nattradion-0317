@@ -1,4 +1,4 @@
-[8601] I nästa modell hoppas vi kunna bygga in ett provrör med kvällssol.
+[8602] I nästa modell hoppas vi kunna bygga in en kastrull med ljuddämpare.
 
 Teknikhörnan
-98,6 MHz · +01 s · Ljus 0
+98,6 MHz · +02 s · Ljus 0
