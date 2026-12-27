@@ -1,4 +1,4 @@
-[3983] Om ni hör ett brak är det bara vinden som har fått tag i en burk tystnad från biblioteket.
+[3984] Om ni hör ett brak är det bara vinden som har fått tag i ett vykort med utsikt över en vägg.
 
 Stormvarning
-93,9 MHz · +83 s · Ljus 3
+93,9 MHz · +84 s · Ljus 3
