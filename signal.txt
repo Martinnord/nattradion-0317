@@ -1,4 +1,4 @@
-[9443] Hissen öppnades på en okänd våning där två män vaktade en karta där alla vägar leder till Kirseberg.
+[9444] Hissen öppnades på en okänd våning där två män vaktade en ficklampa som lyser bakåt.
 
 Källarplanet
-99,4 MHz · +43 s · Ljus 0
+99,4 MHz · +44 s · Ljus 0
