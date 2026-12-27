@@ -1,4 +1,4 @@
-[8644] I nästa modell hoppas vi kunna bygga in en sälformad badmössa.
+[8645] I nästa modell hoppas vi kunna bygga in en tom chokladask med dubbla bottnar.
 
 Teknikhörnan
-98,6 MHz · +44 s · Ljus 0
+98,6 MHz · +45 s · Ljus 0
