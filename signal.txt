@@ -1,4 +1,4 @@
-[1677] Betalar kontant för en metronom utan taktkänsla om leverans kan ske före frukost.
+[1678] Betalar kontant för ett däck från en radiobil om leverans kan ske före frukost.
 
 Köp och sälj
-91,6 MHz · +77 s · Ljus 0
+91,6 MHz · +78 s · Ljus 0
