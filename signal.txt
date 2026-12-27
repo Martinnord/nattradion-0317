@@ -1,4 +1,4 @@
-[8679] I nästa modell hoppas vi kunna bygga in ett glas vatten från ett isberg.
+[8680] I nästa modell hoppas vi kunna bygga in ett kilo reservdelar till ett gökur.
 
 Teknikhörnan
-98,6 MHz · +79 s · Ljus 0
+98,6 MHz · +80 s · Ljus 2
