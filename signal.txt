@@ -1,4 +1,4 @@
-[2463] Hela klacken reste sig när lagkaptenen höll upp ett gammalt pass för en undulat.
+[2464] Hela klacken reste sig när lagkaptenen höll upp ett cykellås långt som en taxikö.
 
 Bortalaget
-92,4 MHz · +63 s · Ljus 1
+92,4 MHz · +64 s · Ljus 1
