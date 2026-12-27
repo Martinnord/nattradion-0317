@@ -1,4 +1,4 @@
-[9182] Varje natt vid midnatt ställer någon en avgjutning av ett handslag utanför min dörr.
+[9183] Varje natt vid midnatt ställer någon en dammsugare med eget postnummer utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +82 s · Ljus 0
+99,1 MHz · +83 s · Ljus 1
