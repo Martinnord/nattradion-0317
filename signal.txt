@@ -1,4 +1,4 @@
-[1679] Betalar kontant för en hel servis för en enda person om leverans kan ske före frukost.
+[1680] Betalar kontant för ett par otvättade målvaktshandskar om leverans kan ske före frukost.
 
 Köp och sälj
-91,6 MHz · +79 s · Ljus 0
+91,6 MHz · +80 s · Ljus 0
