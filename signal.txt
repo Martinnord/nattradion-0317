@@ -1,4 +1,4 @@
-[9145] Varje natt vid midnatt ställer någon en trasig klocka som går rätt på söndagar utanför min dörr.
+[9146] Varje natt vid midnatt ställer någon en fjäder från en mekanisk tupp utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +45 s · Ljus 0
+99,1 MHz · +46 s · Ljus 0
