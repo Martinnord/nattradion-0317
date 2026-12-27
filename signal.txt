@@ -1,4 +1,4 @@
-[8268] Astronauterna har begärt tillstånd att ta med en oanvänd parkeringsbot i kapseln.
+[8269] Astronauterna har begärt tillstånd att ta med en skiva med bara extranummer i kapseln.
 
 Rymdradion
-98,2 MHz · +68 s · Ljus 0
+98,2 MHz · +69 s · Ljus 1
