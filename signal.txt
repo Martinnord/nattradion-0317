@@ -1,12 +1,4 @@
-[4630] Det sitter en biljett på insidan av rutan, med siffrorna vända mot havet.
+[4631] Trummisen ersatte sin virveltrumma med en slips med inbyggd kompass och ingen sa ett ord.
 
-Limhamn · biljettluckan
-94,6 MHz · +30 s · Ljus 3
-
-Du står inne i kuren. Från ditt håll läser du siffrorna i den här ordningen.
-
-2   6   0   8
-
-Under tejpen sitter en lapp. ”Ring numret som det ser ut från kajen. / Lo”
-
-Tips → Läs de fyra siffrorna från höger till vänster.
+Jazz på vinden
+94,6 MHz · +31 s · Ljus 3
