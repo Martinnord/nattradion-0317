@@ -1,4 +1,4 @@
-[7064] Chauffören undrar om han får ta ut dubbel taxa för en oanvänd parkeringsbot.
+[7065] Chauffören undrar om han får ta ut dubbel taxa för en skiva med bara extranummer.
 
 Nattbussen
-97,0 MHz · +64 s · Ljus 0
+97,0 MHz · +65 s · Ljus 0
