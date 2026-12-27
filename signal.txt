@@ -1,4 +1,4 @@
-[2415] Hela klacken reste sig när lagkaptenen höll upp en hel servis för en enda person.
+[2416] Hela klacken reste sig när lagkaptenen höll upp ett par otvättade målvaktshandskar.
 
 Bortalaget
-92,4 MHz · +15 s · Ljus 1
+92,4 MHz · +16 s · Ljus 1
