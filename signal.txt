@@ -1,4 +1,4 @@
-[8673] I nästa modell hoppas vi kunna bygga in en oöppnad burk måndagsregn.
+[8674] I nästa modell hoppas vi kunna bygga in en påse skånsk luft.
 
 Teknikhörnan
-98,6 MHz · +73 s · Ljus 1
+98,6 MHz · +74 s · Ljus 2
