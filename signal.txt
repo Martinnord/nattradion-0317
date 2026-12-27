@@ -1,4 +1,4 @@
-[1123] Min blivande man ska ha humor, körkort och en dammsugare med eget postnummer.
+[1124] Min blivande man ska ha humor, körkort och ett körkort för en kundvagn.
 
 Heta linjen
-91,1 MHz · +23 s · Ljus 0
+91,1 MHz · +24 s · Ljus 0
