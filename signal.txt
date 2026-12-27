@@ -1,4 +1,4 @@
-[1240] Trettio spänn är ett skambud för en dammsugare med eget postnummer.
+[1241] Trettio spänn är ett skambud för ett körkort för en kundvagn.
 
 Direktauktion
-91,2 MHz · +40 s · Ljus 2
+91,2 MHz · +41 s · Ljus 0
