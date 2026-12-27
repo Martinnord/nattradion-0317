@@ -1,4 +1,4 @@
-[0444] Konduktören vägrar stanna tåget en gång till för ett kvitto på fyra timmars sömn.
+[0445] Konduktören vägrar stanna tåget en gång till för en nummerlapp till en stängd kö.
 
 Spår 4
-90,4 MHz · +44 s · Ljus 0
+90,4 MHz · +45 s · Ljus 0
