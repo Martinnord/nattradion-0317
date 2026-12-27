@@ -1,4 +1,4 @@
-[8678] I nästa modell hoppas vi kunna bygga in ett frikort till stadens alla tvättstugor.
+[8679] I nästa modell hoppas vi kunna bygga in ett glas vatten från ett isberg.
 
 Teknikhörnan
-98,6 MHz · +78 s · Ljus 0
+98,6 MHz · +79 s · Ljus 0
