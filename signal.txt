@@ -1,4 +1,4 @@
-[9756] Flaskposten innehöll vägbeskrivningen till en hel servis för en enda person.
+[9757] Flaskposten innehöll vägbeskrivningen till ett par otvättade målvaktshandskar.
 
 Brev från havet
-99,7 MHz · +56 s · Ljus 0
+99,7 MHz · +57 s · Ljus 0
