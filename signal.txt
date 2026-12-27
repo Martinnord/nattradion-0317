@@ -1,4 +1,4 @@
-[2448] Hela klacken reste sig när lagkaptenen höll upp en kastrull med ljuddämpare.
+[2449] Hela klacken reste sig när lagkaptenen höll upp ett komplett luciatåg i miniatyr.
 
 Bortalaget
-92,4 MHz · +48 s · Ljus 1
+92,4 MHz · +49 s · Ljus 1
