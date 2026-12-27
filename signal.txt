@@ -1,4 +1,4 @@
-[8297] Astronauterna har begärt tillstånd att ta med en halv porslinshund i kapseln.
+[8298] Astronauterna har begärt tillstånd att ta med en flaska parfym som luktar buss i kapseln.
 
 Rymdradion
-98,2 MHz · +97 s · Ljus 0
+98,2 MHz · +98 s · Ljus 1
