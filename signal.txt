@@ -1,4 +1,4 @@
-[0191] Någon försökte lämna en oanvänd parkeringsbot i pant för en lyftkran.
+[0192] Någon försökte lämna en skiva med bara extranummer i pant för en lyftkran.
 
 Kajens nattvakt
-90,1 MHz · +91 s · Ljus 0
+90,1 MHz · +92 s · Ljus 0
