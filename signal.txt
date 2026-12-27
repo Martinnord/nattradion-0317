@@ -1,4 +1,4 @@
-[3972] Om ni hör ett brak är det bara vinden som har fått tag i ett pärlhalsband av socker.
+[3973] Om ni hör ett brak är det bara vinden som har fått tag i en fjärrkontroll till grannens hiss.
 
 Stormvarning
-93,9 MHz · +72 s · Ljus 0
+93,9 MHz · +73 s · Ljus 3
