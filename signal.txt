@@ -1,4 +1,4 @@
-[7810] Tullen vill veta hur man deklarerar en cykel med två ringklockor på danska.
+[7811] Tullen vill veta hur man deklarerar ett armbandsur med fyra visare på danska.
 
 Färjeradion
-97,8 MHz · +10 s · Ljus 0
+97,8 MHz · +11 s · Ljus 0
