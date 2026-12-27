@@ -1,4 +1,4 @@
-[0460] Konduktören vägrar stanna tåget en gång till för en gul telefonkatalog.
+[0461] Konduktören vägrar stanna tåget en gång till för en sänglampa från en sovvagn.
 
 Spår 4
-90,4 MHz · +60 s · Ljus 0
+90,4 MHz · +61 s · Ljus 0
