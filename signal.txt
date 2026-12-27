@@ -1,4 +1,4 @@
-[9137] Varje natt vid midnatt ställer någon en bit av en spiraltrappa utanför min dörr.
+[9138] Varje natt vid midnatt ställer någon en mörkläggningsgardin med titthål utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +37 s · Ljus 0
+99,1 MHz · +38 s · Ljus 1
