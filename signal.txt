@@ -1,4 +1,4 @@
-[7917] Lärlingen skulle hämta en hylsnyckel och kom tillbaka med en oanvänd parkeringsbot.
+[7918] Lärlingen skulle hämta en hylsnyckel och kom tillbaka med en skiva med bara extranummer.
 
 Verkstadskaffe
-97,9 MHz · +17 s · Ljus 0
+97,9 MHz · +18 s · Ljus 0
