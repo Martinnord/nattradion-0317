@@ -1,4 +1,4 @@
-[8611] I nästa modell hoppas vi kunna bygga in en slips med inbyggd kompass.
+[8612] I nästa modell hoppas vi kunna bygga in ett kassabiträde i naturlig storlek av papp.
 
 Teknikhörnan
-98,6 MHz · +11 s · Ljus 0
+98,6 MHz · +12 s · Ljus 0
