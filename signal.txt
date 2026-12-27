@@ -1,4 +1,4 @@
-[9793] Flaskposten innehöll vägbeskrivningen till en välstruken karta över Köpenhamn.
+[9794] Flaskposten innehöll vägbeskrivningen till en karta där alla vägar leder till Kirseberg.
 
 Brev från havet
-99,7 MHz · +93 s · Ljus 0
+99,7 MHz · +94 s · Ljus 0
