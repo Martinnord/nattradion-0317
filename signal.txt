@@ -1,4 +1,4 @@
-[0335] Om någon saknar en cykel med två ringklockor så vet vi nu vilken hund som tog grejerna.
+[0336] Om någon saknar ett armbandsur med fyra visare så vet vi nu vilken hund som tog grejerna.
 
 Fyndjouren
-90,3 MHz · +35 s · Ljus 0
+90,3 MHz · +36 s · Ljus 0
