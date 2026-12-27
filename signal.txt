@@ -1,4 +1,4 @@
-[8692] I nästa modell hoppas vi kunna bygga in en bandspelare med scenskräck.
+[8693] I nästa modell hoppas vi kunna bygga in ett rörpostbrev adresserat till havet.
 
 Teknikhörnan
-98,6 MHz · +92 s · Ljus 0
+98,6 MHz · +93 s · Ljus 0
