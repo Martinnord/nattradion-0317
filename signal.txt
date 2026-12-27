@@ -1,4 +1,4 @@
-[1685] Betalar kontant för en brödrost av förgylld mässing om leverans kan ske före frukost.
+[1686] Betalar kontant för en biljett till gårdagens matiné om leverans kan ske före frukost.
 
 Köp och sälj
-91,6 MHz · +85 s · Ljus 0
+91,6 MHz · +86 s · Ljus 0
