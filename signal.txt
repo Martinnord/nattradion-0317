@@ -1,4 +1,4 @@
-[1614] Betalar kontant för ett par självlysande raggsockor om leverans kan ske före frukost.
+[1615] Betalar kontant för en vas med vissna kvitton om leverans kan ske före frukost.
 
 Köp och sälj
-91,6 MHz · +14 s · Ljus 2
+91,6 MHz · +15 s · Ljus 2
