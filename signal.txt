@@ -1,4 +1,4 @@
-[4382] Vi börjar med att skissa konturerna av ett piano som saknar alla svarta tangenter.
+[4383] Vi börjar med att skissa konturerna av ett oinspelat avsnitt av nyheterna.
 
 Målarstunden
-94,3 MHz · +82 s · Ljus 3
+94,3 MHz · +83 s · Ljus 3
