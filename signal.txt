@@ -1,4 +1,4 @@
-[8284] Astronauterna har begärt tillstånd att ta med en bit av en spiraltrappa i kapseln.
+[8285] Astronauterna har begärt tillstånd att ta med en mörkläggningsgardin med titthål i kapseln.
 
 Rymdradion
-98,2 MHz · +84 s · Ljus 0
+98,2 MHz · +85 s · Ljus 1
