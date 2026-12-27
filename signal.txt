@@ -1,4 +1,4 @@
-[5980] Inspektören hittade en nummerlapp till en stängd kö där p-skivan borde ha legat.
+[5981] Inspektören hittade en signaturmelodi på burk där p-skivan borde ha legat.
 
 Parkeringstimmen
-95,9 MHz · +80 s · Ljus 2
+95,9 MHz · +81 s · Ljus 2
