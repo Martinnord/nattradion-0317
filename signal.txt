@@ -1,4 +1,4 @@
-[9794] Flaskposten innehöll vägbeskrivningen till en karta där alla vägar leder till Kirseberg.
+[9795] Flaskposten innehöll vägbeskrivningen till en ficklampa som lyser bakåt.
 
 Brev från havet
-99,7 MHz · +94 s · Ljus 0
+99,7 MHz · +95 s · Ljus 0
