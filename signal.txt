@@ -1,4 +1,4 @@
-[4375] Vi börjar med att skissa konturerna av en välstruken karta över Köpenhamn.
+[4376] Vi börjar med att skissa konturerna av en karta där alla vägar leder till Kirseberg.
 
 Målarstunden
-94,3 MHz · +75 s · Ljus 0
+94,3 MHz · +76 s · Ljus 0
