@@ -1,4 +1,4 @@
-[9786] Flaskposten innehöll vägbeskrivningen till ett körkort för en kundvagn.
+[9787] Flaskposten innehöll vägbeskrivningen till ett fotografi av fotografen.
 
 Brev från havet
-99,7 MHz · +86 s · Ljus 1
+99,7 MHz · +87 s · Ljus 0
