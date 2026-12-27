@@ -1,4 +1,4 @@
-[2492] Hela klacken reste sig när lagkaptenen höll upp en cykel med två ringklockor.
+[2493] Hela klacken reste sig när lagkaptenen höll upp ett armbandsur med fyra visare.
 
 Bortalaget
-92,4 MHz · +92 s · Ljus 1
+92,4 MHz · +93 s · Ljus 1
