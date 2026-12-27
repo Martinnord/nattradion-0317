@@ -1,4 +1,4 @@
-[7322] Kunden vill helst att vi monterar en äggklocka som går på övertid på pakethållaren.
+[7323] Kunden vill helst att vi monterar en sälformad badmössa på pakethållaren.
 
 Cykeljouren
-97,3 MHz · +22 s · Ljus 0
+97,3 MHz · +23 s · Ljus 1
