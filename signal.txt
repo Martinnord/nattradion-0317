@@ -1,4 +1,4 @@
-[9728] Flaskposten innehöll vägbeskrivningen till en dansk femkrona utan hål.
+[9729] Flaskposten innehöll vägbeskrivningen till en porträttmålning av en fiskpinne.
 
 Brev från havet
-99,7 MHz · +28 s · Ljus 0
+99,7 MHz · +29 s · Ljus 0
