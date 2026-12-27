@@ -1,4 +1,4 @@
-[1682] Betalar kontant för en fjärrkontroll till grannens hiss om leverans kan ske före frukost.
+[1683] Betalar kontant för en oöppnad burk måndagsregn om leverans kan ske före frukost.
 
 Köp och sälj
-91,6 MHz · +82 s · Ljus 0
+91,6 MHz · +83 s · Ljus 0
