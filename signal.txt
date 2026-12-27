@@ -1,4 +1,4 @@
-[7522] Piloten rapporterar att han delar luftrum med ett par armbågar i marsipan.
+[7523] Piloten rapporterar att han delar luftrum med en helikopter av tändstickor.
 
 Flygledningen
-97,5 MHz · +22 s · Ljus 1
+97,5 MHz · +23 s · Ljus 1
