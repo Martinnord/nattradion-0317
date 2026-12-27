@@ -1,4 +1,4 @@
-[5935] Inspektören hittade ett stämpelkort för nattfjärilar där p-skivan borde ha legat.
+[5936] Inspektören hittade en regnrock i barnstorlek där p-skivan borde ha legat.
 
 Parkeringstimmen
-95,9 MHz · +35 s · Ljus 0
+95,9 MHz · +36 s · Ljus 1
