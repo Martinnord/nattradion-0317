@@ -1,4 +1,4 @@
-[8681] I nästa modell hoppas vi kunna bygga in ett paket danska wienerbröd.
+[8682] I nästa modell hoppas vi kunna bygga in en burk tystnad från biblioteket.
 
 Teknikhörnan
-98,6 MHz · +81 s · Ljus 0
+98,6 MHz · +82 s · Ljus 0
