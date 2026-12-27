@@ -1,4 +1,4 @@
-[2438] Hela klacken reste sig när lagkaptenen höll upp en bandspelare med scenskräck.
+[2439] Hela klacken reste sig när lagkaptenen höll upp ett rörpostbrev adresserat till havet.
 
 Bortalaget
-92,4 MHz · +38 s · Ljus 1
+92,4 MHz · +39 s · Ljus 1
