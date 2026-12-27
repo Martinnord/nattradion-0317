@@ -1,4 +1,4 @@
-[0489] Konduktören vägrar stanna tåget en gång till för ett vykort med utsikt över en vägg.
+[0490] Konduktören vägrar stanna tåget en gång till för en påse omärkta husnycklar.
 
 Spår 4
-90,4 MHz · +89 s · Ljus 0
+90,4 MHz · +90 s · Ljus 0
