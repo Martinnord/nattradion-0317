@@ -1,4 +1,4 @@
-[7011] Chauffören undrar om han får ta ut dubbel taxa för ett vykort med utsikt över en vägg.
+[7012] Chauffören undrar om han får ta ut dubbel taxa för en påse omärkta husnycklar.
 
 Nattbussen
-97,0 MHz · +11 s · Ljus 0
+97,0 MHz · +12 s · Ljus 0
