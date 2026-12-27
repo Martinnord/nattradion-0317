@@ -1,4 +1,4 @@
-[8664] I nästa modell hoppas vi kunna bygga in ett par glasögon för närsynta hästar.
+[8665] I nästa modell hoppas vi kunna bygga in en halv porslinshund.
 
 Teknikhörnan
-98,6 MHz · +64 s · Ljus 0
+98,6 MHz · +65 s · Ljus 1
