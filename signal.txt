@@ -1,4 +1,4 @@
-[7503] Piloten rapporterar att han delar luftrum med en röd knapp med texten KANSKE.
+[7504] Piloten rapporterar att han delar luftrum med en hel årgång av en tidning som aldrig kom ut.
 
 Flygledningen
-97,5 MHz · +03 s · Ljus 3
+97,5 MHz · +04 s · Ljus 0
