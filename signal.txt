@@ -1,4 +1,4 @@
-[8265] Astronauterna har begärt tillstånd att ta med en väska full av hotelltvål i kapseln.
+[8266] Astronauterna har begärt tillstånd att ta med en handskriven väderprognos i kapseln.
 
 Rymdradion
-98,2 MHz · +65 s · Ljus 1
+98,2 MHz · +66 s · Ljus 0
