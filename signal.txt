@@ -1,4 +1,4 @@
-[8638] I nästa modell hoppas vi kunna bygga in ett kvitto på fyra timmars sömn.
+[8639] I nästa modell hoppas vi kunna bygga in en nummerlapp till en stängd kö.
 
 Teknikhörnan
-98,6 MHz · +38 s · Ljus 0
+98,6 MHz · +39 s · Ljus 0
