@@ -1,4 +1,4 @@
-[7429] Bil nio söker en passagerare som glömde en väska full av hotelltvål i baksätet.
+[7430] Bil nio söker en passagerare som glömde en handskriven väderprognos i baksätet.
 
 Taxiväxeln
-97,4 MHz · +29 s · Ljus 0
+97,4 MHz · +30 s · Ljus 0
