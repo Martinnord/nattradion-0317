@@ -1,4 +1,4 @@
-[9928] Det sista vi bär ut ur studion i natt är en karta där alla vägar leder till Kirseberg.
+[9929] Det sista vi bär ut ur studion i natt är en ficklampa som lyser bakåt.
 
 Stängningsdags
-99,9 MHz · +28 s · Ljus 0
+99,9 MHz · +29 s · Ljus 1
