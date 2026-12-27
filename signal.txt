@@ -1,4 +1,4 @@
-[7874] Tullen vill veta hur man deklarerar en helikopter av tändstickor på danska.
+[7875] Tullen vill veta hur man deklarerar en slips med inbyggd kompass på danska.
 
 Färjeradion
-97,8 MHz · +74 s · Ljus 1
+97,8 MHz · +75 s · Ljus 1
