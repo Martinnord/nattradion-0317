@@ -1,4 +1,4 @@
-[5393] På blanketten ska man kryssa i om man har tillgång till en gul telefonkatalog.
+[5394] På blanketten ska man kryssa i om man har tillgång till en sänglampa från en sovvagn.
 
 Väntrummet
-95,3 MHz · +93 s · Ljus 0
+95,3 MHz · +94 s · Ljus 0
