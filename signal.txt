@@ -1,4 +1,4 @@
-[5370] På blanketten ska man kryssa i om man har tillgång till en dykarklocka av papier-maché.
+[5371] På blanketten ska man kryssa i om man har tillgång till en nalle med dansk brytning.
 
 Väntrummet
-95,3 MHz · +70 s · Ljus 2
+95,3 MHz · +71 s · Ljus 3
