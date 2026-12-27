@@ -1,4 +1,4 @@
-[5335] På blanketten ska man kryssa i om man har tillgång till en tom ram med ett fingeravtryck.
+[5336] På blanketten ska man kryssa i om man har tillgång till en avgjutning av ett handslag.
 
 Väntrummet
-95,3 MHz · +35 s · Ljus 0
+95,3 MHz · +36 s · Ljus 0
