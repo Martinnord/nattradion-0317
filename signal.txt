@@ -1,4 +1,4 @@
-[7970] Lärlingen skulle hämta en hylsnyckel och kom tillbaka med en namnskylt där det står VIKARIE.
+[7971] Lärlingen skulle hämta en hylsnyckel och kom tillbaka med en röd knapp med texten KANSKE.
 
 Verkstadskaffe
-97,9 MHz · +70 s · Ljus 1
+97,9 MHz · +71 s · Ljus 1
