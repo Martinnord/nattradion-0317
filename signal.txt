@@ -1,4 +1,4 @@
-[4337] Vi börjar med att skissa konturerna av ett däck från en radiobil.
+[4338] Vi börjar med att skissa konturerna av en hel servis för en enda person.
 
 Målarstunden
-94,3 MHz · +37 s · Ljus 0
+94,3 MHz · +38 s · Ljus 0
