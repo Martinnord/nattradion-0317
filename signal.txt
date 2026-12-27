@@ -1,4 +1,4 @@
-[4303] Vi börjar med att skissa konturerna av en handskriven väderprognos.
+[4304] Vi börjar med att skissa konturerna av ett vykort från nästa torsdag.
 
 Målarstunden
-94,3 MHz · +03 s · Ljus 3
+94,3 MHz · +04 s · Ljus 0
