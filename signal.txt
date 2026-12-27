@@ -1,4 +1,4 @@
-[8221] Astronauterna har begärt tillstånd att ta med en namnskylt där det står VIKARIE i kapseln.
+[8222] Astronauterna har begärt tillstånd att ta med en röd knapp med texten KANSKE i kapseln.
 
 Rymdradion
-98,2 MHz · +21 s · Ljus 1
+98,2 MHz · +22 s · Ljus 0
