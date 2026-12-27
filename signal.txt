@@ -1,4 +1,4 @@
-[9167] Varje natt vid midnatt ställer någon en burk tystnad från biblioteket utanför min dörr.
+[9168] Varje natt vid midnatt ställer någon ett vykort med utsikt över en vägg utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +67 s · Ljus 1
+99,1 MHz · +68 s · Ljus 0
