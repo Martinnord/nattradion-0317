@@ -1,4 +1,4 @@
-[8238] Astronauterna har begärt tillstånd att ta med en välstruken karta över Köpenhamn i kapseln.
+[8239] Astronauterna har begärt tillstånd att ta med en karta där alla vägar leder till Kirseberg i kapseln.
 
 Rymdradion
-98,2 MHz · +38 s · Ljus 1
+98,2 MHz · +39 s · Ljus 1
