@@ -1,4 +1,4 @@
-[9746] Flaskposten innehöll vägbeskrivningen till en cykelsadel med säkerhetsbälte.
+[9747] Flaskposten innehöll vägbeskrivningen till en trasig klocka som går rätt på söndagar.
 
 Brev från havet
-99,7 MHz · +46 s · Ljus 0
+99,7 MHz · +47 s · Ljus 0
