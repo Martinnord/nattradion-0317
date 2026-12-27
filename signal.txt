@@ -1,4 +1,4 @@
-[5322] På blanketten ska man kryssa i om man har tillgång till ett vykort med utsikt över en vägg.
+[5323] På blanketten ska man kryssa i om man har tillgång till en påse omärkta husnycklar.
 
 Väntrummet
-95,3 MHz · +22 s · Ljus 0
+95,3 MHz · +23 s · Ljus 0
