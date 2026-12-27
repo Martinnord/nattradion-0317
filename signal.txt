@@ -1,4 +1,4 @@
-[5338] På blanketten ska man kryssa i om man har tillgång till ett körkort för en kundvagn.
+[5339] På blanketten ska man kryssa i om man har tillgång till ett fotografi av fotografen.
 
 Väntrummet
-95,3 MHz · +38 s · Ljus 0
+95,3 MHz · +39 s · Ljus 0
