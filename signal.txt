@@ -1,4 +1,4 @@
-[7521] Piloten rapporterar att han delar luftrum med en ficklampa som lyser bakåt.
+[7522] Piloten rapporterar att han delar luftrum med ett par armbågar i marsipan.
 
 Flygledningen
-97,5 MHz · +21 s · Ljus 0
+97,5 MHz · +22 s · Ljus 1
