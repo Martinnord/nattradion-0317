@@ -1,4 +1,4 @@
-[9139] Varje natt vid midnatt ställer någon en gul telefonkatalog utanför min dörr.
+[9140] Varje natt vid midnatt ställer någon en sänglampa från en sovvagn utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +39 s · Ljus 0
+99,1 MHz · +40 s · Ljus 1
