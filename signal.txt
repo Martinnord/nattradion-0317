@@ -1,4 +1,4 @@
-[9119] Varje natt vid midnatt ställer någon en handskriven väderprognos utanför min dörr.
+[9120] Varje natt vid midnatt ställer någon ett vykort från nästa torsdag utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +19 s · Ljus 2
+99,1 MHz · +20 s · Ljus 2
