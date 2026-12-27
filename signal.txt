@@ -1,4 +1,4 @@
-[8356] Under vintern bygger den här arten helst sitt bo kring en karta där alla vägar leder till Kirseberg.
+[8357] Under vintern bygger den här arten helst sitt bo kring en ficklampa som lyser bakåt.
 
 Naturmorgon
-98,3 MHz · +56 s · Ljus 0
+98,3 MHz · +57 s · Ljus 0
