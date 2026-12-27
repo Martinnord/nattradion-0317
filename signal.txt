@@ -1,4 +1,4 @@
-[1608] Betalar kontant för en dammsugare med eget postnummer om leverans kan ske före frukost.
+[1609] Betalar kontant för ett körkort för en kundvagn om leverans kan ske före frukost.
 
 Köp och sälj
-91,6 MHz · +08 s · Ljus 2
+91,6 MHz · +09 s · Ljus 2
