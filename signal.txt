@@ -1,4 +1,4 @@
-[7425] Bil nio söker en passagerare som glömde ett exemplar av telefonkatalogen på rim i baksätet.
+[7426] Bil nio söker en passagerare som glömde en mjukglass i en brevlåda i baksätet.
 
 Taxiväxeln
-97,4 MHz · +25 s · Ljus 1
+97,4 MHz · +26 s · Ljus 1
