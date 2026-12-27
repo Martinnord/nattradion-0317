@@ -1,4 +1,4 @@
-[5350] På blanketten ska man kryssa i om man har tillgång till en slips med inbyggd kompass.
+[5351] På blanketten ska man kryssa i om man har tillgång till ett kassabiträde i naturlig storlek av papp.
 
 Väntrummet
-95,3 MHz · +50 s · Ljus 0
+95,3 MHz · +51 s · Ljus 0
