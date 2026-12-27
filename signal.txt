@@ -1,4 +1,4 @@
-[8689] I nästa modell hoppas vi kunna bygga in en namnskylt där det står VIKARIE.
+[8690] I nästa modell hoppas vi kunna bygga in en röd knapp med texten KANSKE.
 
 Teknikhörnan
-98,6 MHz · +89 s · Ljus 0
+98,6 MHz · +90 s · Ljus 0
