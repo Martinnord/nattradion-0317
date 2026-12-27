@@ -1,4 +1,4 @@
-[5870] Sorteringsguiden saknar tyvärr ett kapitel om en cykel med två ringklockor.
+[5871] Sorteringsguiden saknar tyvärr ett kapitel om ett armbandsur med fyra visare.
 
 Renhållningen
-95,8 MHz · +70 s · Ljus 0
+95,8 MHz · +71 s · Ljus 0
