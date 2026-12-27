@@ -1,4 +1,4 @@
-[8648] I nästa modell hoppas vi kunna bygga in ett trasigt paraply från ett bröllop.
+[8649] I nästa modell hoppas vi kunna bygga in ett dragspel med sjösjuka.
 
 Teknikhörnan
-98,6 MHz · +48 s · Ljus 0
+98,6 MHz · +49 s · Ljus 1
