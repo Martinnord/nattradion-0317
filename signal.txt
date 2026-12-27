@@ -1,4 +1,4 @@
-[4379] Vi börjar med att skissa konturerna av en helikopter av tändstickor.
+[4380] Vi börjar med att skissa konturerna av en slips med inbyggd kompass.
 
 Målarstunden
-94,3 MHz · +79 s · Ljus 3
+94,3 MHz · +80 s · Ljus 3
