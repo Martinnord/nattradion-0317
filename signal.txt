@@ -1,4 +1,4 @@
-[8669] I nästa modell hoppas vi kunna bygga in en hel servis för en enda person.
+[8670] I nästa modell hoppas vi kunna bygga in ett par otvättade målvaktshandskar.
 
 Teknikhörnan
-98,6 MHz · +69 s · Ljus 1
+98,6 MHz · +70 s · Ljus 0
