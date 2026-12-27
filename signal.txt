@@ -1,4 +1,4 @@
-[5368] På blanketten ska man kryssa i om man har tillgång till ett exemplar av telefonkatalogen på rim.
+[5369] På blanketten ska man kryssa i om man har tillgång till en mjukglass i en brevlåda.
 
 Väntrummet
-95,3 MHz · +68 s · Ljus 0
+95,3 MHz · +69 s · Ljus 3
