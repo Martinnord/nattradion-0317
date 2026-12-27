@@ -1,4 +1,4 @@
-[0442] Konduktören vägrar stanna tåget en gång till för en oanvänd parkeringsbot.
+[0443] Konduktören vägrar stanna tåget en gång till för en skiva med bara extranummer.
 
 Spår 4
-90,4 MHz · +42 s · Ljus 0
+90,4 MHz · +43 s · Ljus 0
