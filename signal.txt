@@ -1,4 +1,4 @@
-[9183] Varje natt vid midnatt ställer någon en dammsugare med eget postnummer utanför min dörr.
+[9184] Varje natt vid midnatt ställer någon ett körkort för en kundvagn utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +83 s · Ljus 1
+99,1 MHz · +84 s · Ljus 0
