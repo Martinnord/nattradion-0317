@@ -1,4 +1,4 @@
-[9148] Varje natt vid midnatt ställer någon en pälsfodrad brandsläckare utanför min dörr.
+[9149] Varje natt vid midnatt ställer någon ett par glasögon för närsynta hästar utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +48 s · Ljus 0
+99,1 MHz · +49 s · Ljus 1
