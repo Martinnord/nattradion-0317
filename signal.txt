@@ -1,4 +1,4 @@
-[7987] Lärlingen skulle hämta en hylsnyckel och kom tillbaka med en välstruken karta över Köpenhamn.
+[7988] Lärlingen skulle hämta en hylsnyckel och kom tillbaka med en karta där alla vägar leder till Kirseberg.
 
 Verkstadskaffe
-97,9 MHz · +87 s · Ljus 0
+97,9 MHz · +88 s · Ljus 0
