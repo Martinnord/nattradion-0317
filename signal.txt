@@ -1,4 +1,4 @@
-[2429] Hela klacken reste sig när lagkaptenen höll upp ett vykort med utsikt över en vägg.
+[2430] Hela klacken reste sig när lagkaptenen höll upp en påse omärkta husnycklar.
 
 Bortalaget
-92,4 MHz · +29 s · Ljus 1
+92,4 MHz · +30 s · Ljus 1
