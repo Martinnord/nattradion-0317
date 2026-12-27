@@ -1,4 +1,4 @@
-[8605] I nästa modell hoppas vi kunna bygga in en vas med vissna kvitton.
+[8606] I nästa modell hoppas vi kunna bygga in en välstruken karta över Köpenhamn.
 
 Teknikhörnan
-98,6 MHz · +05 s · Ljus 1
+98,6 MHz · +06 s · Ljus 0
