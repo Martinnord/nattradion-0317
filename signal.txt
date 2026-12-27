@@ -1,4 +1,4 @@
-[8604] I nästa modell hoppas vi kunna bygga in ett par självlysande raggsockor.
+[8605] I nästa modell hoppas vi kunna bygga in en vas med vissna kvitton.
 
 Teknikhörnan
-98,6 MHz · +04 s · Ljus 0
+98,6 MHz · +05 s · Ljus 1
