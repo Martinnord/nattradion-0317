@@ -1,4 +1,4 @@
-[9754] Flaskposten innehöll vägbeskrivningen till en metronom utan taktkänsla.
+[9755] Flaskposten innehöll vägbeskrivningen till ett däck från en radiobil.
 
 Brev från havet
-99,7 MHz · +54 s · Ljus 0
+99,7 MHz · +55 s · Ljus 0
