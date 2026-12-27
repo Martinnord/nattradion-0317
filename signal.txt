@@ -1,4 +1,4 @@
-[1465] Tre banker har redan godkänt en namnskylt där det står VIKARIE som säkerhet för lånet.
+[1466] Tre banker har redan godkänt en röd knapp med texten KANSKE som säkerhet för lånet.
 
 Affärsnytt
-91,4 MHz · +65 s · Ljus 0
+91,4 MHz · +66 s · Ljus 3
