@@ -1,4 +1,4 @@
-[7523] Piloten rapporterar att han delar luftrum med en helikopter av tändstickor.
+[7524] Piloten rapporterar att han delar luftrum med en slips med inbyggd kompass.
 
 Flygledningen
-97,5 MHz · +23 s · Ljus 1
+97,5 MHz · +24 s · Ljus 1
