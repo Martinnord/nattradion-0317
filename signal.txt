@@ -1,4 +1,4 @@
-[7502] Piloten rapporterar att han delar luftrum med en namnskylt där det står VIKARIE.
+[7503] Piloten rapporterar att han delar luftrum med en röd knapp med texten KANSKE.
 
 Flygledningen
-97,5 MHz · +02 s · Ljus 3
+97,5 MHz · +03 s · Ljus 3
