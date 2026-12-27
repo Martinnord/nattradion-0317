@@ -1,4 +1,4 @@
-[2453] Hela klacken reste sig när lagkaptenen höll upp en karta där alla vägar leder till Kirseberg.
+[2454] Hela klacken reste sig när lagkaptenen höll upp en ficklampa som lyser bakåt.
 
 Bortalaget
-92,4 MHz · +53 s · Ljus 1
+92,4 MHz · +54 s · Ljus 1
