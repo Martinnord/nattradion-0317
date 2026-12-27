@@ -1,4 +1,4 @@
-[3962] Om ni hör ett brak är det bara vinden som har fått tag i en fjäder från en mekanisk tupp.
+[3963] Om ni hör ett brak är det bara vinden som har fått tag i en ensam rullskridsko.
 
 Stormvarning
-93,9 MHz · +62 s · Ljus 3
+93,9 MHz · +63 s · Ljus 3
