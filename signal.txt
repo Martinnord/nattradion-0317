@@ -1,4 +1,4 @@
-[7018] Chauffören undrar om han får ta ut dubbel taxa för en röd knapp med texten KANSKE.
+[7019] Chauffören undrar om han får ta ut dubbel taxa för en hel årgång av en tidning som aldrig kom ut.
 
 Nattbussen
-97,0 MHz · +18 s · Ljus 0
+97,0 MHz · +19 s · Ljus 0
