@@ -1,4 +1,4 @@
-[1603] Betalar kontant för ett rörpostbrev adresserat till havet om leverans kan ske före frukost.
+[1604] Betalar kontant för ett stämpelkort för nattfjärilar om leverans kan ske före frukost.
 
 Köp och sälj
-91,6 MHz · +03 s · Ljus 2
+91,6 MHz · +04 s · Ljus 2
