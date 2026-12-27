@@ -1,4 +1,4 @@
-[2150] Tränaren vägrar förklara varför han har en sänglampa från en sovvagn i sitt skåp.
+[2151] Tränaren vägrar förklara varför han har en sovsäck sydd av gamla biobiljetter i sitt skåp.
 
 Omklädningsrummet
-92,1 MHz · +50 s · Ljus 0
+92,1 MHz · +51 s · Ljus 0
