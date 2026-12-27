@@ -1,4 +1,4 @@
-[7846] Tullen vill veta hur man deklarerar en burk tystnad från biblioteket på danska.
+[7847] Tullen vill veta hur man deklarerar ett vykort med utsikt över en vägg på danska.
 
 Färjeradion
-97,8 MHz · +46 s · Ljus 1
+97,8 MHz · +47 s · Ljus 1
