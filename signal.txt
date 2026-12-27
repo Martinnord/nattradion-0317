@@ -1,4 +1,4 @@
-[8125] Hur lång tid tar det att skicka en helikopter av tändstickor till månen?
+[8126] Hur lång tid tar det att skicka en slips med inbyggd kompass till månen?
 
 Barnens frågor
-98,1 MHz · +25 s · Ljus 3
+98,1 MHz · +26 s · Ljus 3
