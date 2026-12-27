@@ -1,4 +1,4 @@
-[5868] Sorteringsguiden saknar tyvärr ett kapitel om en sälformad badmössa.
+[5869] Sorteringsguiden saknar tyvärr ett kapitel om en tom chokladask med dubbla bottnar.
 
 Renhållningen
-95,8 MHz · +68 s · Ljus 2
+95,8 MHz · +69 s · Ljus 0
