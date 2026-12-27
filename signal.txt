@@ -1,4 +1,4 @@
-[5831] Sorteringsguiden saknar tyvärr ett kapitel om en karta där alla vägar leder till Kirseberg.
+[5832] Sorteringsguiden saknar tyvärr ett kapitel om en ficklampa som lyser bakåt.
 
 Renhållningen
-95,8 MHz · +31 s · Ljus 3
+95,8 MHz · +32 s · Ljus 2
