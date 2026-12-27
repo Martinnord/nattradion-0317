@@ -1,4 +1,4 @@
-[7406] Bil nio söker en passagerare som glömde en helikopter av tändstickor i baksätet.
+[7407] Bil nio söker en passagerare som glömde en slips med inbyggd kompass i baksätet.
 
 Taxiväxeln
-97,4 MHz · +06 s · Ljus 0
+97,4 MHz · +07 s · Ljus 0
