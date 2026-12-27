@@ -1,4 +1,4 @@
-[1278] Trettio spänn är ett skambud för en oanvänd parkeringsbot.
+[1279] Trettio spänn är ett skambud för en skiva med bara extranummer.
 
 Direktauktion
-91,2 MHz · +78 s · Ljus 0
+91,2 MHz · +79 s · Ljus 0
