@@ -1,4 +1,4 @@
-[3175] Haglet över stan visade sig vid närmare granskning vara en helikopter av tändstickor.
+[3176] Haglet över stan visade sig vid närmare granskning vara en slips med inbyggd kompass.
 
 Lokalt väder
-93,1 MHz · +75 s · Ljus 3
+93,1 MHz · +76 s · Ljus 3
