@@ -1,10 +1,4 @@
-[1937] Har du kvar den lilla teven som vi kopplade till radion?
+[1938] En lyssnare undrar om öppet köp även gäller en bilradio som fångar tankar.
 
-Lo · mellan stationerna
-91,9 MHz · +37 s · Ljus 0
-
-”Du sa att man aldrig skulle kunna skicka bilder genom luften. Du var nio, men jävligt säker på din sak.”
-
-”En ljuspunkt i varje ruta. Hundra kanaler uppifrån och ner. Hundra sekunder från vänster till höger. Framkalla bilden och läs av de fyra siffrorna på etiketten.”
-
-Tips → Välj Visa bild på radion eller kör python3 radio.py bild. Bildtexten i webbläsaren kan också läsas upp.
+Konsumentkvarten
+91,9 MHz · +38 s · Ljus 0
