@@ -1,4 +1,4 @@
-[8691] I nästa modell hoppas vi kunna bygga in en hel årgång av en tidning som aldrig kom ut.
+[8692] I nästa modell hoppas vi kunna bygga in en bandspelare med scenskräck.
 
 Teknikhörnan
-98,6 MHz · +91 s · Ljus 0
+98,6 MHz · +92 s · Ljus 0
