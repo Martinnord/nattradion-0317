@@ -1,4 +1,4 @@
-[0477] Konduktören vägrar stanna tåget en gång till för ett pärlhalsband av socker.
+[0478] Konduktören vägrar stanna tåget en gång till för en fjärrkontroll till grannens hiss.
 
 Spår 4
-90,4 MHz · +77 s · Ljus 0
+90,4 MHz · +78 s · Ljus 0
