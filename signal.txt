@@ -1,4 +1,4 @@
-[7450] Bil nio söker en passagerare som glömde en gul telefonkatalog i baksätet.
+[7451] Bil nio söker en passagerare som glömde en sänglampa från en sovvagn i baksätet.
 
 Taxiväxeln
-97,4 MHz · +50 s · Ljus 1
+97,4 MHz · +51 s · Ljus 1
