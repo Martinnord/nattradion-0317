@@ -1,4 +1,4 @@
-[0384] Om någon saknar en regnrock i barnstorlek så vet vi nu vilken hund som tog grejerna.
+[0385] Om någon saknar en tom ram med ett fingeravtryck så vet vi nu vilken hund som tog grejerna.
 
 Fyndjouren
-90,3 MHz · +84 s · Ljus 0
+90,3 MHz · +85 s · Ljus 0
