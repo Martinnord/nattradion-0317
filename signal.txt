@@ -1,4 +1,4 @@
-[1202] Trettio spänn är ett skambud för en trasig klocka som går rätt på söndagar.
+[1203] Trettio spänn är ett skambud för en fjäder från en mekanisk tupp.
 
 Direktauktion
-91,2 MHz · +02 s · Ljus 0
+91,2 MHz · +03 s · Ljus 0
