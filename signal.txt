@@ -1,4 +1,4 @@
-[5369] På blanketten ska man kryssa i om man har tillgång till en mjukglass i en brevlåda.
+[5370] På blanketten ska man kryssa i om man har tillgång till en dykarklocka av papier-maché.
 
 Väntrummet
-95,3 MHz · +69 s · Ljus 3
+95,3 MHz · +70 s · Ljus 2
