@@ -1,4 +1,4 @@
-[7460] Bil nio söker en passagerare som glömde ett par glasögon för närsynta hästar i baksätet.
+[7461] Bil nio söker en passagerare som glömde en halv porslinshund i baksätet.
 
 Taxiväxeln
-97,4 MHz · +60 s · Ljus 1
+97,4 MHz · +61 s · Ljus 0
