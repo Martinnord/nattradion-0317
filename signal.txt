@@ -1,4 +1,4 @@
-[8473] Det ryms faktiskt en karta där alla vägar leder till Kirseberg i ett helt vanligt badkar.
+[8474] Det ryms faktiskt en ficklampa som lyser bakåt i ett helt vanligt badkar.
 
 Nattens experiment
-98,4 MHz · +73 s · Ljus 2
+98,4 MHz · +74 s · Ljus 0
