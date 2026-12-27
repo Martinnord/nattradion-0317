@@ -1,4 +1,4 @@
-[7024] Chauffören undrar om han får ta ut dubbel taxa för en tom ram med ett fingeravtryck.
+[7025] Chauffören undrar om han får ta ut dubbel taxa för en avgjutning av ett handslag.
 
 Nattbussen
-97,0 MHz · +24 s · Ljus 0
+97,0 MHz · +25 s · Ljus 0
