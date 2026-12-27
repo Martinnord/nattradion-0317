@@ -1,4 +1,4 @@
-[7548] Piloten rapporterar att han delar luftrum med ett vykort från nästa torsdag.
+[7549] Piloten rapporterar att han delar luftrum med en oanvänd parkeringsbot.
 
 Flygledningen
-97,5 MHz · +48 s · Ljus 1
+97,5 MHz · +49 s · Ljus 1
