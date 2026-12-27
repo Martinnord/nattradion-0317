@@ -1,4 +1,4 @@
-[7919] Lärlingen skulle hämta en hylsnyckel och kom tillbaka med ett kvitto på fyra timmars sömn.
+[7920] Lärlingen skulle hämta en hylsnyckel och kom tillbaka med en nummerlapp till en stängd kö.
 
 Verkstadskaffe
-97,9 MHz · +19 s · Ljus 0
+97,9 MHz · +20 s · Ljus 1
