@@ -1,4 +1,4 @@
-[5401] Ingen på mötet vill kännas vid beslutet att köpa in en tom chokladask med dubbla bottnar.
+[5402] Ingen på mötet vill kännas vid beslutet att köpa in en cykel med två ringklockor.
 
 Utredningen
-95,4 MHz · +01 s · Ljus 0
+95,4 MHz · +02 s · Ljus 3
