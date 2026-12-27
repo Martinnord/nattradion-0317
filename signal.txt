@@ -1,4 +1,4 @@
-[8671] I nästa modell hoppas vi kunna bygga in ett pärlhalsband av socker.
+[8672] I nästa modell hoppas vi kunna bygga in en fjärrkontroll till grannens hiss.
 
 Teknikhörnan
-98,6 MHz · +71 s · Ljus 0
+98,6 MHz · +72 s · Ljus 0
