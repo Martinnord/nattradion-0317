@@ -1,4 +1,4 @@
-[0162] Någon försökte lämna en karta där alla vägar leder till Kirseberg i pant för en lyftkran.
+[0163] Någon försökte lämna en ficklampa som lyser bakåt i pant för en lyftkran.
 
 Kajens nattvakt
-90,1 MHz · +62 s · Ljus 0
+90,1 MHz · +63 s · Ljus 0
