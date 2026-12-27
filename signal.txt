@@ -1,4 +1,4 @@
-[9166] Varje natt vid midnatt ställer någon ett paket danska wienerbröd utanför min dörr.
+[9167] Varje natt vid midnatt ställer någon en burk tystnad från biblioteket utanför min dörr.
 
 Spöktimmen
-99,1 MHz · +66 s · Ljus 0
+99,1 MHz · +67 s · Ljus 1
