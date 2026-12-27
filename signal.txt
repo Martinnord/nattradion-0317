@@ -1,4 +1,4 @@
-[7418] Bil nio söker en passagerare som glömde en plastros som behöver vatten i baksätet.
+[7419] Bil nio söker en passagerare som glömde ett frisörkvitto i en peruk i baksätet.
 
 Taxiväxeln
-97,4 MHz · +18 s · Ljus 0
+97,4 MHz · +19 s · Ljus 0
