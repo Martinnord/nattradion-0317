@@ -1,4 +1,4 @@
-[1621] Betalar kontant för en slips med inbyggd kompass om leverans kan ske före frukost.
+[1622] Betalar kontant för ett kassabiträde i naturlig storlek av papp om leverans kan ske före frukost.
 
 Köp och sälj
-91,6 MHz · +21 s · Ljus 2
+91,6 MHz · +22 s · Ljus 2
