@@ -1,4 +1,4 @@
-[8458] Det ryms faktiskt en bandspelare med scenskräck i ett helt vanligt badkar.
+[8459] Det ryms faktiskt ett rörpostbrev adresserat till havet i ett helt vanligt badkar.
 
 Nattens experiment
-98,4 MHz · +58 s · Ljus 1
+98,4 MHz · +59 s · Ljus 0
