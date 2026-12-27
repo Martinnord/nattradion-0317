@@ -1,4 +1,4 @@
-[7841] Tullen vill veta hur man deklarerar en bilradio som fångar tankar på danska.
+[7842] Tullen vill veta hur man deklarerar ett frikort till stadens alla tvättstugor på danska.
 
 Färjeradion
-97,8 MHz · +41 s · Ljus 1
+97,8 MHz · +42 s · Ljus 1
