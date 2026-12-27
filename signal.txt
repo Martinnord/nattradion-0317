@@ -1,4 +1,4 @@
-[3543] Solen går snart upp bakom vad som ser ut som en helikopter av tändstickor.
+[3544] Solen går snart upp bakom vad som ser ut som en slips med inbyggd kompass.
 
 Morgonrodnad
-93,5 MHz · +43 s · Ljus 0
+93,5 MHz · +44 s · Ljus 0
