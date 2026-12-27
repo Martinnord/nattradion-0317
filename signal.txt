@@ -1,4 +1,4 @@
-[8237] Astronauterna har begärt tillstånd att ta med en vas med vissna kvitton i kapseln.
+[8238] Astronauterna har begärt tillstånd att ta med en välstruken karta över Köpenhamn i kapseln.
 
 Rymdradion
-98,2 MHz · +37 s · Ljus 0
+98,2 MHz · +38 s · Ljus 1
