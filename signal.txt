@@ -1,4 +1,4 @@
-[7407] Bil nio söker en passagerare som glömde en slips med inbyggd kompass i baksätet.
+[7408] Bil nio söker en passagerare som glömde ett kassabiträde i naturlig storlek av papp i baksätet.
 
 Taxiväxeln
-97,4 MHz · +07 s · Ljus 0
+97,4 MHz · +08 s · Ljus 0
