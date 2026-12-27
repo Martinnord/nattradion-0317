@@ -1,4 +1,10 @@
-[0119] Någon försökte lämna ett par glasögon för närsynta hästar i pant för en lyftkran.
+[0120] Felet uppstår bara när den som talar i radion också står i rummet.
 
-Kajens nattvakt
-90,1 MHz · +19 s · Ljus 0
+Serviceprotokoll · studio 2
+90,1 MHz · +20 s · Ljus 0
+
+”Rösten på bandet och rösten i rummet släcker ut varandra. Har aldrig sett det hända med en hel människa förut.”
+
+Sune har ritat en pil från det första samtalet på 0317 till en kopia på samma kanal, exakt 27 sekunder senare.
+
+Tips → Utgå från kanal 03 och sekund 17. Lägg 27 till sekunden.
