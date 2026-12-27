@@ -1,4 +1,4 @@
-[5519] I den föreslagna hyran ingår varmvatten och en cykel med två ringklockor.
+[5520] I den föreslagna hyran ingår varmvatten och ett armbandsur med fyra visare.
 
 Bostadskön
-95,5 MHz · +19 s · Ljus 1
+95,5 MHz · +20 s · Ljus 0
