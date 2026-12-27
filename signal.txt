@@ -1,4 +1,4 @@
-[5307] På blanketten ska man kryssa i om man har tillgång till ett däck från en radiobil.
+[5308] På blanketten ska man kryssa i om man har tillgång till en hel servis för en enda person.
 
 Väntrummet
-95,3 MHz · +07 s · Ljus 0
+95,3 MHz · +08 s · Ljus 0
