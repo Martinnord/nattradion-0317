@@ -1,4 +1,4 @@
-[8310] Under vintern bygger den här arten helst sitt bo kring en fjäder från en mekanisk tupp.
+[8311] Under vintern bygger den här arten helst sitt bo kring en ensam rullskridsko.
 
 Naturmorgon
-98,3 MHz · +10 s · Ljus 0
+98,3 MHz · +11 s · Ljus 0
