@@ -1,4 +1,4 @@
-[8279] Astronauterna har begärt tillstånd att ta med ett armbandsur med fyra visare i kapseln.
+[8280] Astronauterna har begärt tillstånd att ta med ett trasigt paraply från ett bröllop i kapseln.
 
 Rymdradion
-98,2 MHz · +79 s · Ljus 0
+98,2 MHz · +80 s · Ljus 1
