@@ -1,4 +1,4 @@
-[8224] Astronauterna har begärt tillstånd att ta med en bandspelare med scenskräck i kapseln.
+[8225] Astronauterna har begärt tillstånd att ta med ett rörpostbrev adresserat till havet i kapseln.
 
 Rymdradion
-98,2 MHz · +24 s · Ljus 0
+98,2 MHz · +25 s · Ljus 0
