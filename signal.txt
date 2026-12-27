@@ -1,4 +1,4 @@
-[9716] Flaskposten innehöll vägbeskrivningen till ett exemplar av telefonkatalogen på rim.
+[9717] Flaskposten innehöll vägbeskrivningen till en mjukglass i en brevlåda.
 
 Brev från havet
-99,7 MHz · +16 s · Ljus 0
+99,7 MHz · +17 s · Ljus 1
