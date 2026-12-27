@@ -1,4 +1,4 @@
-[8245] Astronauterna har begärt tillstånd att ta med ett piano som saknar alla svarta tangenter i kapseln.
+[8246] Astronauterna har begärt tillstånd att ta med ett oinspelat avsnitt av nyheterna i kapseln.
 
 Rymdradion
-98,2 MHz · +45 s · Ljus 0
+98,2 MHz · +46 s · Ljus 1
