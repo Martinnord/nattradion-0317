@@ -1,4 +1,4 @@
-[8655] I nästa modell hoppas vi kunna bygga in en sänglampa från en sovvagn.
+[8656] I nästa modell hoppas vi kunna bygga in en sovsäck sydd av gamla biobiljetter.
 
 Teknikhörnan
-98,6 MHz · +55 s · Ljus 1
+98,6 MHz · +56 s · Ljus 0
