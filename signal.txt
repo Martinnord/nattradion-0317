@@ -1,4 +1,4 @@
-[2459] Hela klacken reste sig när lagkaptenen höll upp ett piano som saknar alla svarta tangenter.
+[2460] Hela klacken reste sig när lagkaptenen höll upp ett oinspelat avsnitt av nyheterna.
 
 Bortalaget
-92,4 MHz · +59 s · Ljus 1
+92,4 MHz · +60 s · Ljus 1
