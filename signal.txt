@@ -1,4 +1,4 @@
-[1131] Min blivande man ska ha humor, körkort och en välstruken karta över Köpenhamn.
+[1132] Min blivande man ska ha humor, körkort och en karta där alla vägar leder till Kirseberg.
 
 Heta linjen
-91,1 MHz · +31 s · Ljus 0
+91,1 MHz · +32 s · Ljus 0
