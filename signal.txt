@@ -1,4 +1,4 @@
-[7559] Piloten rapporterar att han delar luftrum med en cykel med två ringklockor.
+[7560] Piloten rapporterar att han delar luftrum med ett armbandsur med fyra visare.
 
 Flygledningen
-97,5 MHz · +59 s · Ljus 1
+97,5 MHz · +60 s · Ljus 1
