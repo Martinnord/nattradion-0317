@@ -1,4 +1,4 @@
-[3914] Om ni hör ett brak är det bara vinden som har fått tag i ett piano som saknar alla svarta tangenter.
+[3915] Om ni hör ett brak är det bara vinden som har fått tag i ett oinspelat avsnitt av nyheterna.
 
 Stormvarning
-93,9 MHz · +14 s · Ljus 3
+93,9 MHz · +15 s · Ljus 3
